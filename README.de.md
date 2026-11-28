@@ -10,14 +10,18 @@ Eine dezentrale Videoplattform: ansehen, veröffentlichen und live streamen – 
 
 PeerTube ist freie Software für Video-Hosting, entwickelt vom französischen Verein Framasoft. Statt eines einzigen Unternehmens, dem alles gehört, ist jede „Instanz“ ein unabhängiger Server – und alle können sich miteinander verbinden.
 
-peertube.ro ist eine solche Instanz für Rumänischsprachige: ein Ort, um Videos zu sehen, Kanälen zu folgen und zu veröffentlichen, ohne Aufmerksamkeit und Daten an einen kommerziellen Algorithmus abzugeben.
+peertube.ro ist ein Portal: Es bündelt die funktionierenden rumänischen PeerTube-Instanzen an einem Ort und zeigt täglich die neuesten und beliebtesten Videos auf Rumänisch.
 
 ## Live-Seite
 
-- https://peertube.ro/ — Eine einzige HTML-Datei ohne Cookies, Analyse oder Tracking; direkt im Browser zu öffnen.
+- https://peertube.ro/ — PeerTube.ro: funktionierende rumänische PeerTube-Instanzen sowie die neuesten und beliebtesten rumänischsprachigen Videos, täglich aktualisiert.
+
+## Tägliche Aktualisierung
+
+Die Daten (data.json) werden täglich von einer GitHub Action (.github/workflows/daily.yml) neu erzeugt. Sind sie älter als 48 Stunden, holt die Seite sie beim Besuch live aus dem Netz.
 
 ## Lizenz
 
 MIT · © Alexandru-Ionuț Chiuță (Alexio) · trade-free
 
-_Version: 1.0 · Zuletzt aktualisiert: 28.11.2026_
+_Version: 1.1 · Zuletzt aktualisiert: 28.11.2026_
