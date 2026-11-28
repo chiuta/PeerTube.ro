@@ -73,6 +73,7 @@ function normVideo(v, queriedHost) {
     id: v.uuid || url, title: String(v.name || '').slice(0, 160), url, thumb,
     duration: v.duration | 0, views: v.views | 0, likes: v.likes | 0,
     publishedAt: v.publishedAt || v.createdAt || null,
+    tags: (Array.isArray(v.tags) ? v.tags : []).map((x) => String(x).toLowerCase().replace(/\s+/g, '').slice(0, 40)).filter((x) => x.length >= 2).slice(0, 5),
     channel: String(v.channel?.displayName || v.channel?.name || '').slice(0, 80), host,
   };
 }
@@ -157,5 +158,8 @@ export async function collect(opts = {}) {
     popular = lists.filter((v) => !seen.has(v.url) && seen.add(v.url)).sort((a, b) => b.views - a.views).slice(0, CONFIG.popularCount);
   }
 
-  return { schema: 1, generatedAt: new Date(now).toISOString(), lang: CONFIG.lang, popularDays, instances, newest, popular, errors };
+  const tc = new Map();
+  for (const v of [...newest, ...popular]) for (const g of new Set(v.tags || [])) tc.set(g, (tc.get(g) || 0) + 1);
+  const tags = [...tc.entries()].sort((a, b) => b[1] - a[1]).slice(0, 24);
+  return { schema: 2, tags, generatedAt: new Date(now).toISOString(), lang: CONFIG.lang, popularDays, instances, newest, popular, errors };
 }
