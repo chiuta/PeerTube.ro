@@ -18,7 +18,7 @@ O peertube.ro é um portal: reúne num só lugar as instâncias PeerTube romenas
 
 ## Atualização diária
 
-Os dados (data.json) são regenerados diariamente por um GitHub Action (.github/workflows/daily.yml). Se tiverem mais de 48 horas, a página obtém-nos em direto da rede ao ser visitada.
+Os dados (data.json) são regenerados de 6 em 6 horas por um GitHub Action (.github/workflows/daily.yml). Se tiverem mais de 24 horas, a página obtém-nos em direto da rede ao ser visitada.
 
 ## Licença
 
