@@ -1,0 +1,27 @@
+[Română](README.ro.md) · [English](README.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · **Qırımtatarca** · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Čeština](README.cs.md) · [Polski](README.pl.md) · [Հայերեն](README.hy.md) · [Русиньскый](README.rue.md) · [Shqip](README.sq.md) · [Македонски](README.mk.md) · [Romani](README.rmy.md) · [Esperanto](README.eo.md) · [Latina](README.la.md)
+
+# PeerTube.ro
+
+**azat, birleşken, reklamasız video**
+
+Merkezsiz video platforması: manipulyativ algoritmalarsız ve reklamasız baqıñız, neşir etiñiz ve canlı yayın yapıñız.
+
+## PeerTube nedir?
+
+PeerTube — Fransiz qazançsız teşkilat Framasoft tarafından yaratılğan azat video saqlav yazılımıdır. Er şey bir şirketniñ olğanı yerine er “server” (instance) serbest olıp, episi bir-biri bilen bağlana bile.
+
+peertube.ro — portaldır: çalışqan Romen PeerTube serverlerini bir yerde toplay ve er kün Romence eñ yañı ve eñ meşur videolarnı köstere.
+
+## Canlı saife
+
+- https://peertube.ro/ — PeerTube.ro: çalışqan Romen PeerTube serverleri ve Romence eñ yañı ve eñ meşur videolar, er kün yañartıla.
+
+## Avtomatik yañartuv
+
+Malümat (data.json) er 6 saatte GitHub Action (.github/workflows/daily.yml) vasıtasınen yañıdan yapıla. 24 saattan eski olsa, saife ziyaret vaqtında malümatnı ağdan canlı ala.
+
+## Lisenziya
+
+MIT · © Alexandru-Ionuț Chiuță (Alexio) · trade-free
+
+_Versiya: 1.2 · Soñki yañartuv: 2026-11-28_
