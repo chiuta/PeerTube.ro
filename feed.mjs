@@ -11,6 +11,14 @@ export async function getJSON(url, timeout = 12000) {
   return r.json();
 }
 
+export async function postJSON(url, body, timeout = 12000) {
+  const headers = { accept: 'application/json', 'content-type': 'application/json' };
+  if (IS_NODE) headers['user-agent'] = 'RO-portal/1.0 (+https://github.com/chiuta)';
+  const r = await fetch(url, { method: 'POST', signal: AbortSignal.timeout(timeout), headers, body: JSON.stringify(body) });
+  if (!r.ok) throw new Error(r.status + ' ' + url);
+  return r.json();
+}
+
 export function hostOf(u) { try { return new URL(u).host.toLowerCase(); } catch { return ''; } }
 export function safeUrl(u) {
   try { const x = new URL(u); return x.protocol === 'https:' || x.protocol === 'http:' ? x.href : ''; } catch { return ''; }
