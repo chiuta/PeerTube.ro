@@ -1,0 +1,27 @@
+[Română](README.ro.md) · [English](README.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · **Українська** · [Türkçe](README.tr.md) · [Qırımtatarca](README.crh.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Čeština](README.cs.md) · [Polski](README.pl.md) · [Հայերեն](README.hy.md) · [Русиньскый](README.rue.md) · [Shqip](README.sq.md) · [Македонски](README.mk.md) · [Romani](README.rmy.md) · [Esperanto](README.eo.md) · [Latina](README.la.md)
+
+# PeerTube.ro
+
+**вільне федеративне відео без реклами**
+
+Децентралізована відеоплатформа: дивіться, публікуйте й транслюйте наживо без маніпулятивних алгоритмів і реклами.
+
+## Що таке PeerTube?
+
+PeerTube — це вільне програмне забезпечення для відеохостингу, створене французькою неприбутковою організацією Framasoft. Замість однієї компанії, що володіє всім, кожен «інстанс» — це незалежний сервер, і всі вони можуть з’єднуватися між собою.
+
+peertube.ro — це портал: він збирає в одному місці працюючі румунські інстанси PeerTube й щодня показує найновіші та найпопулярніші відео румунською мовою.
+
+## Жива сторінка
+
+- https://peertube.ro/ — PeerTube.ro: працюючі румунські інстанси PeerTube та найновіші й найпопулярніші відео румунською мовою, оновлюються щодня.
+
+## Автоматичне оновлення
+
+Дані (data.json) перегенеровує кожні 6 годин GitHub Action (.github/workflows/daily.yml). Якщо вони старші за 24 години, сторінка отримує їх наживо з мережі під час відвідування.
+
+## Ліцензія
+
+MIT · © Alexandru-Ionuț Chiuță (Alexio) · trade-free
+
+_Версія: 1.2 · Останнє оновлення: 2026-11-28_
