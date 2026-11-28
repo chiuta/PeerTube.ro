@@ -10,14 +10,18 @@ Decentralizált videóplatform: nézz, tölts fel és közvetíts élőben manip
 
 A PeerTube a francia Framasoft egyesület által létrehozott szabad videótárhely-szoftver. Ahelyett, hogy egyetlen cég birtokolna mindent, minden „példány” független szerver, és mind összekapcsolódhat egymással.
 
-A peertube.ro ilyen példány román nyelvűeknek: hely videók nézésére, csatornák követésére és közzétételre anélkül, hogy figyelmedet és adataidat egy kereskedelmi algoritmusnak adnád.
+A peertube.ro portál: egy helyen gyűjti a működő román PeerTube-példányokat, és naponta megmutatja a legújabb és legnépszerűbb román nyelvű videókat.
 
 ## Élő oldal
 
-- https://peertube.ro/ — Egyetlen HTML-fájl sütik, analitika és követés nélkül; közvetlenül megnyitható a böngészőben.
+- https://peertube.ro/ — PeerTube.ro: működő román PeerTube-példányok, valamint a legújabb és legnépszerűbb román nyelvű videók, naponta frissítve.
+
+## Napi frissítés
+
+Az adatokat (data.json) naponta újragenerálja egy GitHub Action (.github/workflows/daily.yml). Ha 48 óránál régebbiek, az oldal látogatáskor élőben kéri le őket a hálózatból.
 
 ## Licenc
 
 MIT · © Alexandru-Ionuț Chiuță (Alexio) · trade-free
 
-_Verzió: 1.0 · Utolsó frissítés: 2026. 11. 28._
+_Verzió: 1.1 · Utolsó frissítés: 2026. 11. 28._
