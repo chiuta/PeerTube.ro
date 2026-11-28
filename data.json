@@ -1,6 +1,32 @@
 {
- "schema": 1,
- "generatedAt": "2026-11-28T20:36:35.317Z",
+ "schema": 2,
+ "tags": [
+  [
+   "cruceainpustie",
+   1
+  ],
+  [
+   "cuvioasaparascheva",
+   1
+  ],
+  [
+   "filmortodox",
+   1
+  ],
+  [
+   "sfantaparascheva",
+   1
+  ],
+  [
+   "sfantapetka",
+   1
+  ],
+  [
+   "hotmendaily",
+   1
+  ]
+ ],
+ "generatedAt": "2026-11-28T20:42:08.551Z",
  "lang": "ro",
  "popularDays": 30,
  "instances": [
@@ -105,6 +131,13 @@
    "views": 0,
    "likes": 0,
    "publishedAt": "2026-11-27T11:52:40.383Z",
+   "tags": [
+    "cruceainpustie",
+    "cuvioasaparascheva",
+    "filmortodox",
+    "sfantaparascheva",
+    "sfantapetka"
+   ],
    "channel": "makki",
    "host": "clip.place"
   },
@@ -117,6 +150,9 @@
    "views": 0,
    "likes": 0,
    "publishedAt": "2026-11-26T18:53:11.246Z",
+   "tags": [
+    "hotmendaily"
+   ],
    "channel": "YakTube Müzik",
    "host": "yaktube.yakhub.com.tr"
   },
@@ -129,6 +165,7 @@
    "views": 1,
    "likes": 1,
    "publishedAt": "2026-11-26T09:39:56.825Z",
+   "tags": [],
    "channel": "drepturi_digitale",
    "host": "tube.flokinet.is"
   },
@@ -141,6 +178,7 @@
    "views": 0,
    "likes": 0,
    "publishedAt": "2026-11-23T15:57:20.361Z",
+   "tags": [],
    "channel": "lynx_lynx_",
    "host": "peertube.wtf"
   },
@@ -153,6 +191,7 @@
    "views": 3,
    "likes": 4,
    "publishedAt": "2026-11-23T06:52:14.799Z",
+   "tags": [],
    "channel": "drepturi_digitale",
    "host": "tube.flokinet.is"
   },
@@ -165,6 +204,7 @@
    "views": 0,
    "likes": 0,
    "publishedAt": "2026-11-20T17:18:00.702Z",
+   "tags": [],
    "channel": "Anime",
    "host": "video.taboulisme.com"
   },
@@ -177,6 +217,7 @@
    "views": 4,
    "likes": 1,
    "publishedAt": "2026-11-19T10:10:09.183Z",
+   "tags": [],
    "channel": "drepturi_digitale",
    "host": "tube.flokinet.is"
   },
@@ -189,6 +230,7 @@
    "views": 1,
    "likes": 0,
    "publishedAt": "2026-11-19T10:00:38.020Z",
+   "tags": [],
    "channel": "drepturi_digitale",
    "host": "tube.flokinet.is"
   },
@@ -201,6 +243,7 @@
    "views": 1,
    "likes": 0,
    "publishedAt": "2026-11-19T09:54:17.870Z",
+   "tags": [],
    "channel": "drepturi_digitale",
    "host": "tube.flokinet.is"
   },
@@ -213,6 +256,7 @@
    "views": 2,
    "likes": 0,
    "publishedAt": "2026-11-19T09:39:06.495Z",
+   "tags": [],
    "channel": "drepturi_digitale",
    "host": "tube.flokinet.is"
   },
@@ -225,6 +269,7 @@
    "views": 102,
    "likes": 0,
    "publishedAt": "2026-11-18T16:17:31.374Z",
+   "tags": [],
    "channel": "Shining Light Studios",
    "host": "clip.place"
   },
@@ -237,6 +282,7 @@
    "views": 9,
    "likes": 0,
    "publishedAt": "2026-11-17T11:35:27.184Z",
+   "tags": [],
    "channel": "drepturi_digitale",
    "host": "tube.flokinet.is"
   },
@@ -249,6 +295,7 @@
    "views": 1,
    "likes": 0,
    "publishedAt": "2026-11-16T20:46:16.667Z",
+   "tags": [],
    "channel": "Simpson Plays",
    "host": "blurt.media"
   },
@@ -261,6 +308,7 @@
    "views": 11,
    "likes": 0,
    "publishedAt": "2026-11-15T21:06:04.527Z",
+   "tags": [],
    "channel": "ODISEEA",
    "host": "videos.trom.tf"
   },
@@ -273,6 +321,7 @@
    "views": 1,
    "likes": 0,
    "publishedAt": "2026-11-14T01:55:07.693Z",
+   "tags": [],
    "channel": "Esperanto-USA",
    "host": "espertubo.eu"
   },
@@ -285,6 +334,7 @@
    "views": 0,
    "likes": 0,
    "publishedAt": "2026-11-14T01:48:22.749Z",
+   "tags": [],
    "channel": "Esperanto-USA",
    "host": "espertubo.eu"
   },
@@ -297,6 +347,7 @@
    "views": 0,
    "likes": 0,
    "publishedAt": "2026-11-14T01:35:15.654Z",
+   "tags": [],
    "channel": "Esperanto-USA",
    "host": "espertubo.eu"
   },
@@ -309,6 +360,7 @@
    "views": 0,
    "likes": 0,
    "publishedAt": "2026-11-14T01:33:23.841Z",
+   "tags": [],
    "channel": "Esperanto-USA",
    "host": "espertubo.eu"
   },
@@ -321,6 +373,7 @@
    "views": 395,
    "likes": 0,
    "publishedAt": "2026-11-01T11:32:55.574Z",
+   "tags": [],
    "channel": "Shining Light Studios",
    "host": "clip.place"
   },
@@ -333,6 +386,7 @@
    "views": 0,
    "likes": 0,
    "publishedAt": "2026-10-23T22:02:44.215Z",
+   "tags": [],
    "channel": "REDflix",
    "host": "videos.v4rg.io"
   },
@@ -345,6 +399,7 @@
    "views": 1,
    "likes": 0,
    "publishedAt": "2026-10-18T11:07:35.045Z",
+   "tags": [],
    "channel": "Matacabras R.C.",
    "host": "utube.ro"
   },
@@ -357,6 +412,7 @@
    "views": 1,
    "likes": 0,
    "publishedAt": "2026-10-18T11:01:59.972Z",
+   "tags": [],
    "channel": "Matacabras R.C.",
    "host": "utube.ro"
   },
@@ -369,6 +425,7 @@
    "views": 0,
    "likes": 0,
    "publishedAt": "2026-10-18T10:59:10.104Z",
+   "tags": [],
    "channel": "Matacabras R.C.",
    "host": "utube.ro"
   },
@@ -381,6 +438,7 @@
    "views": 1,
    "likes": 0,
    "publishedAt": "2026-10-18T10:58:54.601Z",
+   "tags": [],
    "channel": "Matacabras R.C.",
    "host": "utube.ro"
   }
@@ -395,6 +453,7 @@
    "views": 395,
    "likes": 0,
    "publishedAt": "2026-11-01T11:32:55.574Z",
+   "tags": [],
    "channel": "Shining Light Studios",
    "host": "clip.place"
   },
@@ -407,6 +466,7 @@
    "views": 102,
    "likes": 0,
    "publishedAt": "2026-11-18T16:17:31.374Z",
+   "tags": [],
    "channel": "Shining Light Studios",
    "host": "clip.place"
   },
@@ -419,6 +479,7 @@
    "views": 11,
    "likes": 0,
    "publishedAt": "2026-11-15T21:06:04.527Z",
+   "tags": [],
    "channel": "ODISEEA",
    "host": "videos.trom.tf"
   },
@@ -431,6 +492,7 @@
    "views": 9,
    "likes": 0,
    "publishedAt": "2026-11-17T11:35:27.184Z",
+   "tags": [],
    "channel": "drepturi_digitale",
    "host": "tube.flokinet.is"
   },
@@ -443,6 +505,7 @@
    "views": 4,
    "likes": 1,
    "publishedAt": "2026-11-19T10:10:09.183Z",
+   "tags": [],
    "channel": "drepturi_digitale",
    "host": "tube.flokinet.is"
   },
@@ -455,6 +518,7 @@
    "views": 3,
    "likes": 4,
    "publishedAt": "2026-11-23T06:52:14.799Z",
+   "tags": [],
    "channel": "drepturi_digitale",
    "host": "tube.flokinet.is"
   },
@@ -467,6 +531,7 @@
    "views": 2,
    "likes": 0,
    "publishedAt": "2026-11-19T09:39:06.495Z",
+   "tags": [],
    "channel": "drepturi_digitale",
    "host": "tube.flokinet.is"
   },
@@ -479,6 +544,7 @@
    "views": 1,
    "likes": 0,
    "publishedAt": "2026-11-14T01:55:07.693Z",
+   "tags": [],
    "channel": "Esperanto-USA",
    "host": "espertubo.eu"
   },
@@ -491,6 +557,7 @@
    "views": 1,
    "likes": 0,
    "publishedAt": "2026-11-19T10:00:38.020Z",
+   "tags": [],
    "channel": "drepturi_digitale",
    "host": "tube.flokinet.is"
   },
@@ -503,6 +570,7 @@
    "views": 1,
    "likes": 0,
    "publishedAt": "2026-11-19T09:54:17.870Z",
+   "tags": [],
    "channel": "drepturi_digitale",
    "host": "tube.flokinet.is"
   },
@@ -515,6 +583,7 @@
    "views": 1,
    "likes": 0,
    "publishedAt": "2026-11-16T20:46:16.667Z",
+   "tags": [],
    "channel": "Simpson Plays",
    "host": "blurt.media"
   },
@@ -527,6 +596,7 @@
    "views": 1,
    "likes": 1,
    "publishedAt": "2026-11-26T09:39:56.825Z",
+   "tags": [],
    "channel": "drepturi_digitale",
    "host": "tube.flokinet.is"
   }
