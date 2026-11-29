@@ -22,7 +22,7 @@
    2
   ]
  ],
- "generatedAt": "2026-11-29T11:25:34.933Z",
+ "generatedAt": "2026-11-29T11:28:41.375Z",
  "lang": "ro",
  "popularDays": 30,
  "instances": [
@@ -65,36 +65,6 @@
    "roVideos": 8,
    "up": true,
    "url": "https://tube-cycle-2.apps.education.fr/"
-  },
-  {
-   "host": "peertube.wtf",
-   "name": "PeerTube.wtf",
-   "software": "PeerTube",
-   "version": "8.2.0",
-   "signup": "approval",
-   "roVideos": 2,
-   "up": true,
-   "url": "https://peertube.wtf/"
-  },
-  {
-   "host": "makertube.net",
-   "name": "MakerTube",
-   "software": "PeerTube",
-   "version": "8.3.2",
-   "signup": "approval",
-   "roVideos": 2,
-   "up": true,
-   "url": "https://makertube.net/"
-  },
-  {
-   "host": "video.anartist.org",
-   "name": "Anartist Video",
-   "software": "PeerTube",
-   "version": "8.2.2",
-   "signup": "closed",
-   "roVideos": 2,
-   "up": true,
-   "url": "https://video.anartist.org/"
   }
  ],
  "newest": [
