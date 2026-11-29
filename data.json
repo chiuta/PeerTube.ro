@@ -3,42 +3,38 @@
  "tags": [
   [
    "cruceainpustie",
-   1
+   2
   ],
   [
    "cuvioasaparascheva",
-   1
+   2
   ],
   [
    "filmortodox",
-   1
+   2
   ],
   [
    "sfantaparascheva",
-   1
+   2
   ],
   [
    "sfantapetka",
-   1
-  ],
-  [
-   "hotmendaily",
-   1
+   2
   ]
  ],
- "generatedAt": "2026-11-29T07:28:11.012Z",
+ "generatedAt": "2026-11-29T11:25:34.933Z",
  "lang": "ro",
  "popularDays": 30,
  "instances": [
   {
-   "host": "videos.trom.tf",
-   "name": "videos.trom.tf",
+   "host": "tube.flokinet.is",
+   "name": "FlokiTube",
    "software": "PeerTube",
    "version": "8.3.2",
-   "signup": "approval",
-   "roVideos": 101,
+   "signup": "closed",
+   "roVideos": 48,
    "up": true,
-   "url": "https://videos.trom.tf/"
+   "url": "https://tube.flokinet.is/"
   },
   {
    "host": "clip.place",
@@ -46,29 +42,9 @@
    "software": "PeerTube",
    "version": "8.3.2",
    "signup": "open",
-   "roVideos": 60,
+   "roVideos": 44,
    "up": true,
    "url": "https://clip.place/"
-  },
-  {
-   "host": "espertubo.eu",
-   "name": "Espertubo",
-   "software": "PeerTube",
-   "version": "8.2.0",
-   "signup": "approval",
-   "roVideos": 18,
-   "up": true,
-   "url": "https://espertubo.eu/"
-  },
-  {
-   "host": "tube.flokinet.is",
-   "name": "FlokiTube",
-   "software": "PeerTube",
-   "version": "8.3.2",
-   "signup": "closed",
-   "roVideos": 13,
-   "up": true,
-   "url": "https://tube.flokinet.is/"
   },
   {
    "host": "utube.ro",
@@ -76,49 +52,49 @@
    "software": "PeerTube",
    "version": "9.0.0-rc.1",
    "signup": "closed",
-   "roVideos": 6,
+   "roVideos": 12,
    "up": true,
    "url": "https://utube.ro/"
   },
   {
-   "host": "yaktube.yakhub.com.tr",
-   "name": "YakTube",
+   "host": "tube-cycle-2.apps.education.fr",
+   "name": "Cycle-2 Éducatif",
    "software": "PeerTube",
-   "version": "8.3.1",
+   "version": "8.3.2",
    "signup": "closed",
-   "roVideos": 4,
+   "roVideos": 8,
    "up": true,
-   "url": "https://yaktube.yakhub.com.tr/"
+   "url": "https://tube-cycle-2.apps.education.fr/"
   },
   {
-   "host": "video.taboulisme.com",
-   "name": "La Confrérie du Taboulé",
+   "host": "peertube.wtf",
+   "name": "PeerTube.wtf",
    "software": "PeerTube",
-   "version": "8.2.4",
+   "version": "8.2.0",
+   "signup": "approval",
+   "roVideos": 2,
+   "up": true,
+   "url": "https://peertube.wtf/"
+  },
+  {
+   "host": "makertube.net",
+   "name": "MakerTube",
+   "software": "PeerTube",
+   "version": "8.3.2",
+   "signup": "approval",
+   "roVideos": 2,
+   "up": true,
+   "url": "https://makertube.net/"
+  },
+  {
+   "host": "video.anartist.org",
+   "name": "Anartist Video",
+   "software": "PeerTube",
+   "version": "8.2.2",
    "signup": "closed",
    "roVideos": 2,
    "up": true,
-   "url": "https://video.taboulisme.com/"
-  },
-  {
-   "host": "blurt.media",
-   "name": "Blurt.media",
-   "software": "PeerTube",
-   "version": "6.3.3",
-   "signup": "closed",
-   "roVideos": 2,
-   "up": true,
-   "url": "https://blurt.media/"
-  },
-  {
-   "host": "videos.v4rg.io",
-   "name": "REDflix",
-   "software": "PeerTube",
-   "version": "7.3.0",
-   "signup": "closed",
-   "roVideos": 1,
-   "up": true,
-   "url": "https://videos.v4rg.io/"
+   "url": "https://video.anartist.org/"
   }
  ],
  "newest": [
@@ -128,7 +104,7 @@
    "url": "https://clip.place/videos/watch/a3bd6ca8-6f2b-4026-a0c9-c25b71674a68",
    "thumb": "https://sepiasearch.org/images-proxy/Sgn5dqo-5eDO0ep6XmgSWg/aHR0cHM6Ly9jbGlwLnBsYWNlL2xhenktc3RhdGljL3RodW1ibmFpbHMvODFhYWJlYzUtYmU1Yi00NDIwLWFkOTUtOTExODM0NmZhZTI0LmpwZw",
    "duration": 6485,
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "publishedAt": "2026-11-27T11:52:40.383Z",
    "tags": [
@@ -140,21 +116,6 @@
    ],
    "channel": "makki",
    "host": "clip.place"
-  },
-  {
-   "id": "51d31050-7d21-4e51-b16f-26dda21a0582",
-   "title": "Spider-Man",
-   "url": "https://yaktube.yakhub.com.tr/videos/watch/51d31050-7d21-4e51-b16f-26dda21a0582",
-   "thumb": "https://sepiasearch.org/images-proxy/8pWKjGDoQSpVl-WseLEivg/aHR0cHM6Ly95YWt0dWJlLnlha2h1Yi5jb20udHIvbGF6eS1zdGF0aWMvdGh1bWJuYWlscy81ZDhiODZlMS0xZjA3LTQ5MzctODYzZS1kZmUwZDg1M2RhNTkuanBn",
-   "duration": 12,
-   "views": 0,
-   "likes": 0,
-   "publishedAt": "2026-11-26T18:53:11.246Z",
-   "tags": [
-    "hotmendaily"
-   ],
-   "channel": "YakTube Müzik",
-   "host": "yaktube.yakhub.com.tr"
   },
   {
    "id": "8c28fc3e-6a1a-49bd-b341-8763c4e3560f",
@@ -170,19 +131,6 @@
    "host": "tube.flokinet.is"
   },
   {
-   "id": "dc779cde-531f-4bbd-a26c-cb887f43774d",
-   "title": "gretel alex g",
-   "url": "https://peertube.wtf/videos/watch/dc779cde-531f-4bbd-a26c-cb887f43774d",
-   "thumb": "https://sepiasearch.org/images-proxy/OBfNJhSXw5zOOJ8c_l73aA/aHR0cHM6Ly9wZWVydHViZS53dGYvbGF6eS1zdGF0aWMvdGh1bWJuYWlscy8xMWNmZGRkNC1hZDM1LTRiZDEtYjZjNi0xODFkZmU4ZWU3ZjguanBn",
-   "duration": 134,
-   "views": 0,
-   "likes": 0,
-   "publishedAt": "2026-11-23T15:57:20.361Z",
-   "tags": [],
-   "channel": "lynx_lynx_",
-   "host": "peertube.wtf"
-  },
-  {
    "id": "84293c02-1b0c-45b7-8c79-9ce97fabdda7",
    "title": "O introducere în drepturi digitale: ce citim, ce facem și cum ne putem implica | ApTI | Podcast",
    "url": "https://tube.flokinet.is/videos/watch/84293c02-1b0c-45b7-8c79-9ce97fabdda7",
@@ -196,25 +144,12 @@
    "host": "tube.flokinet.is"
   },
   {
-   "id": "8bd4e91d-e68d-456e-ad6d-b9324cca9e2d",
-   "title": "TVアニメ『デカダンス』EDアニメ映像　伊東歌詞太郎「記憶の箱舟」",
-   "url": "https://video.taboulisme.com/videos/watch/8bd4e91d-e68d-456e-ad6d-b9324cca9e2d",
-   "thumb": "https://sepiasearch.org/images-proxy/PNUtCqdGJpVwL12PcgTCTQ/aHR0cHM6Ly92aWRlby50YWJvdWxpc21lLmNvbS9sYXp5LXN0YXRpYy90aHVtYm5haWxzL2U5YWJiMDU5LWU2MmEtNDRhYS04MmJkLTEyNzE4YjA0NjYxZC53ZWJw",
-   "duration": 90,
-   "views": 0,
-   "likes": 0,
-   "publishedAt": "2026-11-20T17:18:00.702Z",
-   "tags": [],
-   "channel": "Anime",
-   "host": "video.taboulisme.com"
-  },
-  {
    "id": "632cf381-9b47-4360-a823-b1f63eb73499",
    "title": "5 filme de văzut dacă te-ai săturat de AI slop",
    "url": "https://tube.flokinet.is/videos/watch/632cf381-9b47-4360-a823-b1f63eb73499",
    "thumb": "https://sepiasearch.org/images-proxy/eDtZp_-ph_sqZtJ2jF0gJg/aHR0cHM6Ly90dWJlLmZsb2tpbmV0LmlzL2xhenktc3RhdGljL3RodW1ibmFpbHMvODg2NzgzMTctMTYyMy00NGNlLWE2MTYtNDJjY2U1NTJiOWRiLmpwZw",
    "duration": 87,
-   "views": 4,
+   "views": 5,
    "likes": 1,
    "publishedAt": "2026-11-19T10:10:09.183Z",
    "tags": [],
@@ -240,7 +175,7 @@
    "url": "https://tube.flokinet.is/videos/watch/d90ea0d3-4c96-4347-a3cd-4f8df7731430",
    "thumb": "https://sepiasearch.org/images-proxy/3czhintcmAdxvL1B9BbFlw/aHR0cHM6Ly90dWJlLmZsb2tpbmV0LmlzL2xhenktc3RhdGljL3RodW1ibmFpbHMvOTU5ZGMyNzUtOThmYS00NDI2LTg4NWMtYTVlYzYxZWMxNjQ1LmpwZw",
    "duration": 89,
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "publishedAt": "2026-11-19T09:54:17.870Z",
    "tags": [],
@@ -266,7 +201,7 @@
    "url": "https://clip.place/videos/watch/2c998548-5777-4230-8d3a-4cbde9492496",
    "thumb": "https://sepiasearch.org/images-proxy/J5KeVlFtV1tdn0HrUikTew/aHR0cHM6Ly9jbGlwLnBsYWNlL2xhenktc3RhdGljL3RodW1ibmFpbHMvYWFhZWM3YWEtNjE5OS00ZjE1LTkzY2MtMGUxM2RmMzFkNDhjLnBuZw",
    "duration": 1488,
-   "views": 102,
+   "views": 103,
    "likes": 0,
    "publishedAt": "2026-11-18T16:17:31.374Z",
    "tags": [],
@@ -287,108 +222,17 @@
    "host": "tube.flokinet.is"
   },
   {
-   "id": "e1ea50da-a8c7-4f42-ae81-91dae97266e6",
-   "title": "My First Experience On The New Map (Verdansk) And New Movement Animation On Call of Duty Mobile 🔫",
-   "url": "https://blurt.media/videos/watch/e1ea50da-a8c7-4f42-ae81-91dae97266e6",
-   "thumb": "https://sepiasearch.org/images-proxy/MZu31yxpNrvpdQjQccZ3cA/aHR0cHM6Ly9ibHVydC5tZWRpYS9sYXp5LXN0YXRpYy90aHVtYm5haWxzLzQzNjY3OTc3LWNlODQtNDEyNC1iMDI2LTc5M2IxNzM4OTAwYS5qcGc",
-   "duration": 256,
-   "views": 1,
-   "likes": 0,
-   "publishedAt": "2026-11-16T20:46:16.667Z",
-   "tags": [],
-   "channel": "Simpson Plays",
-   "host": "blurt.media"
-  },
-  {
-   "id": "5b367a30-0fa9-4b61-a670-a8419326276c",
-   "title": "Voyager - Mesagerii spre stele 2D",
-   "url": "https://videos.trom.tf/videos/watch/5b367a30-0fa9-4b61-a670-a8419326276c",
-   "thumb": "https://sepiasearch.org/images-proxy/eG-kalzgmEz5LD5GnguRUg/aHR0cHM6Ly92aWRlb3MudHJvbS50Zi9sYXp5LXN0YXRpYy90aHVtYm5haWxzL2M5MDFkODNjLTgwNWItNDlkMC04ZTYyLWQyODBmNDdkMzRjNS5qcGc",
-   "duration": 383,
-   "views": 11,
-   "likes": 0,
-   "publishedAt": "2026-11-15T21:06:04.527Z",
-   "tags": [],
-   "channel": "ODISEEA",
-   "host": "videos.trom.tf"
-  },
-  {
-   "id": "a76d90da-fa12-42a4-be1a-0404f67016d1",
-   "title": "Joel kaj Ĵenja Amos ĉe la E-USA 2013 Landa Kongreso",
-   "url": "https://espertubo.eu/videos/watch/a76d90da-fa12-42a4-be1a-0404f67016d1",
-   "thumb": "https://sepiasearch.org/images-proxy/Xhj8Ri3W0xxOk-WdRdr5Jg/aHR0cHM6Ly9lc3BlcnR1Ym8uZXUvbGF6eS1zdGF0aWMvdGh1bWJuYWlscy9lOTI4YzAyYS0wNTdkLTQ3YjYtOTYyNS0xZDBhMjcwOTZiNzEuanBn",
-   "duration": 522,
-   "views": 1,
-   "likes": 0,
-   "publishedAt": "2026-11-14T01:55:07.693Z",
-   "tags": [],
-   "channel": "Esperanto-USA",
-   "host": "espertubo.eu"
-  },
-  {
-   "id": "0fa5b90d-31b4-4337-ab55-ab9db70cf75e",
-   "title": "E-USA Landa Kongreso 2020 - La Montreala UK Renaskiĝonta",
-   "url": "https://espertubo.eu/videos/watch/0fa5b90d-31b4-4337-ab55-ab9db70cf75e",
-   "thumb": "https://sepiasearch.org/images-proxy/rOyP6Kqk_ukqbEp7Kou4oA/aHR0cHM6Ly9lc3BlcnR1Ym8uZXUvbGF6eS1zdGF0aWMvdGh1bWJuYWlscy82MzNjMTJhNy0yODlkLTRmMjQtYTU5My1hNmRmYmYzNmZlODQuanBn",
-   "duration": 3464,
-   "views": 0,
-   "likes": 0,
-   "publishedAt": "2026-11-14T01:48:22.749Z",
-   "tags": [],
-   "channel": "Esperanto-USA",
-   "host": "espertubo.eu"
-  },
-  {
-   "id": "05146388-38fa-46c3-975a-58ac76f92a02",
-   "title": "La Maljuna Avo Kaj Nepo #esperanto #shortfilm #conlang #animated #brothersgrimm #fairytales #film",
-   "url": "https://espertubo.eu/videos/watch/05146388-38fa-46c3-975a-58ac76f92a02",
-   "thumb": "https://sepiasearch.org/images-proxy/Ob1aYyOjBDTs9Sz4HcEYEQ/aHR0cHM6Ly9lc3BlcnR1Ym8uZXUvbGF6eS1zdGF0aWMvdGh1bWJuYWlscy8wZTA3Y2UwOC01ZmZlLTQ2M2EtOTRiNi1iNzIxZDRkYzA3NWIuanBn",
-   "duration": 174,
-   "views": 0,
-   "likes": 0,
-   "publishedAt": "2026-11-14T01:35:15.654Z",
-   "tags": [],
-   "channel": "Esperanto-USA",
-   "host": "espertubo.eu"
-  },
-  {
-   "id": "4e2e1970-2a36-46b4-a043-301be8393fa7",
-   "title": "Blua Horizonto #esperanto #shortfilm #ubff #beach #conlang #ocean #kongreso #cinematic #film",
-   "url": "https://espertubo.eu/videos/watch/4e2e1970-2a36-46b4-a043-301be8393fa7",
-   "thumb": "https://sepiasearch.org/images-proxy/gqfVPkeUFgjmB-lIBQ3ESg/aHR0cHM6Ly9lc3BlcnR1Ym8uZXUvbGF6eS1zdGF0aWMvdGh1bWJuYWlscy8wYzU0OThmMC04MDA3LTQzZDAtYWFlZC02Yjc4ZWY3OWJmZWYuanBn",
-   "duration": 70,
-   "views": 0,
-   "likes": 0,
-   "publishedAt": "2026-11-14T01:33:23.841Z",
-   "tags": [],
-   "channel": "Esperanto-USA",
-   "host": "espertubo.eu"
-  },
-  {
    "id": "c340b607-00d6-4898-95e2-06bc85f79a04",
    "title": "Death Note (Caietul morții) - Sezonul 1 Episodul 1 - RENAȘTERE (DUBLAT ÎN ROMÂNĂ)",
    "url": "https://clip.place/videos/watch/c340b607-00d6-4898-95e2-06bc85f79a04",
    "thumb": "https://sepiasearch.org/images-proxy/IpAz44FysPePpldZdEiOpA/aHR0cHM6Ly9jbGlwLnBsYWNlL2xhenktc3RhdGljL3RodW1ibmFpbHMvNzhiZDU1NjItYmY2Yi00YmI1LTk5YzYtZmI0Zjk1MzAzODAyLmpwZw",
    "duration": 1296,
-   "views": 395,
+   "views": 400,
    "likes": 0,
    "publishedAt": "2026-11-01T11:32:55.574Z",
    "tags": [],
    "channel": "Shining Light Studios",
    "host": "clip.place"
-  },
-  {
-   "id": "69ee3ff0-4040-49b0-97f0-a3b0e1ee7d93",
-   "title": "PAIGC, mouvement de libération de la Guinée-Bissau et du Cap-Vert",
-   "url": "https://videos.v4rg.io/videos/watch/69ee3ff0-4040-49b0-97f0-a3b0e1ee7d93",
-   "thumb": "https://sepiasearch.org/images-proxy/xYlvsWlvNwuPHBk_BdJipA/aHR0cHM6Ly92aWRlb3MudjRyZy5pby9sYXp5LXN0YXRpYy90aHVtYm5haWxzL2UwNzIwNjE0LWEwNzUtNDc3Yi1iM2I0LWYyODU3ODU0ZjI3ZC5qcGc",
-   "duration": 2679,
-   "views": 0,
-   "likes": 0,
-   "publishedAt": "2026-10-23T22:02:44.215Z",
-   "tags": [],
-   "channel": "REDflix",
-   "host": "videos.v4rg.io"
   },
   {
    "id": "8d138006-11a9-4b96-b004-df52c71aef3f",
@@ -441,6 +285,136 @@
    "tags": [],
    "channel": "Matacabras R.C.",
    "host": "utube.ro"
+  },
+  {
+   "id": "1f408bb4-2a76-499b-ac66-8cf5a880dd3a",
+   "title": "Amintiri din 2023, de pe drumuri adunate.",
+   "url": "https://utube.ro/videos/watch/1f408bb4-2a76-499b-ac66-8cf5a880dd3a",
+   "thumb": "https://sepiasearch.org/images-proxy/oOvRcDPv6MWVjSQwZdcv8g/aHR0cHM6Ly91dHViZS5yby9sYXp5LXN0YXRpYy90aHVtYm5haWxzLzlhMTExNjg0LThlMmEtNDAwOS04MzYyLTg1NTQyYTk0MThjMS5qcGc",
+   "duration": 165,
+   "views": 0,
+   "likes": 0,
+   "publishedAt": "2026-10-18T10:58:08.644Z",
+   "tags": [],
+   "channel": "Matacabras R.C.",
+   "host": "utube.ro"
+  },
+  {
+   "id": "3beda51e-4a32-436e-9e94-d3f19924753c",
+   "title": "Tura Septembrie 2021 Transalpina",
+   "url": "https://utube.ro/videos/watch/3beda51e-4a32-436e-9e94-d3f19924753c",
+   "thumb": "https://sepiasearch.org/images-proxy/uoNc7jeZpgRtzp7cwHBnlA/aHR0cHM6Ly91dHViZS5yby9sYXp5LXN0YXRpYy90aHVtYm5haWxzLzc0MjJkZjA4LTUzMzUtNDQ0Mi04YjZjLWE5NTM0NzJkY2M3Mi5qcGc",
+   "duration": 218,
+   "views": 0,
+   "likes": 0,
+   "publishedAt": "2026-10-18T10:29:49.433Z",
+   "tags": [],
+   "channel": "Matacabras R.C.",
+   "host": "utube.ro"
+  },
+  {
+   "id": "8f49d27a-b8e4-40da-9b0b-fe2a29f7c607",
+   "title": "Maria Angele - I'll Miss You When I Scroll & Marafeturi Digitale #2",
+   "url": "https://tube.flokinet.is/videos/watch/8f49d27a-b8e4-40da-9b0b-fe2a29f7c607",
+   "thumb": "https://sepiasearch.org/images-proxy/6_weetWDn1zQDSAfzSyHtA/aHR0cHM6Ly90dWJlLmZsb2tpbmV0LmlzL2xhenktc3RhdGljL3RodW1ibmFpbHMvZWM3ZTNmMDItMGNhNi00NGYxLWIxYmItYTgxNDQ1NjllZWE3LmpwZw",
+   "duration": 76,
+   "views": 6,
+   "likes": 2,
+   "publishedAt": "2026-08-19T09:25:24.314Z",
+   "tags": [],
+   "channel": "drepturi_digitale",
+   "host": "tube.flokinet.is"
+  },
+  {
+   "id": "44fee531-a935-4cc4-8dbe-e9c146ed9a33",
+   "title": "Maria Angele - Who Will Remember Us When The Servers Go Dark?",
+   "url": "https://tube.flokinet.is/videos/watch/44fee531-a935-4cc4-8dbe-e9c146ed9a33",
+   "thumb": "https://sepiasearch.org/images-proxy/o4EjmnwEsX0Nhb1TvvKvqA/aHR0cHM6Ly90dWJlLmZsb2tpbmV0LmlzL2xhenktc3RhdGljL3RodW1ibmFpbHMvMzA1MGQyZmEtMmRmYS00YjhmLWI3YzEtNzZhMzBiZGVjZDAyLmpwZw",
+   "duration": 171,
+   "views": 36,
+   "likes": 1,
+   "publishedAt": "2026-08-11T08:09:41.819Z",
+   "tags": [],
+   "channel": "drepturi_digitale",
+   "host": "tube.flokinet.is"
+  },
+  {
+   "id": "212e701e-14dd-4e36-b33a-19ddfa8b0065",
+   "title": "Bogdan Manolea - Dacă nu verificarea vârstei online, atunci ce? (Explicativ)",
+   "url": "https://tube.flokinet.is/videos/watch/212e701e-14dd-4e36-b33a-19ddfa8b0065",
+   "thumb": "https://sepiasearch.org/images-proxy/FcVde9p3lvTVgOfEpaGdkQ/aHR0cHM6Ly90dWJlLmZsb2tpbmV0LmlzL2xhenktc3RhdGljL3RodW1ibmFpbHMvNjhlMDcwZTktZThkYy00OGViLWFiMzUtMjQzZjU5NGJiNGIzLmpwZw",
+   "duration": 76,
+   "views": 2,
+   "likes": 0,
+   "publishedAt": "2026-08-11T08:04:18.579Z",
+   "tags": [],
+   "channel": "drepturi_digitale",
+   "host": "tube.flokinet.is"
+  },
+  {
+   "id": "22a17844-82e1-4552-8105-0216f4c21bc2",
+   "title": "Maria Angele - Raftul pentru Drepturi digitale",
+   "url": "https://tube.flokinet.is/videos/watch/22a17844-82e1-4552-8105-0216f4c21bc2",
+   "thumb": "https://sepiasearch.org/images-proxy/kvdsKGCCsFBPojiQPzKE_g/aHR0cHM6Ly90dWJlLmZsb2tpbmV0LmlzL2xhenktc3RhdGljL3RodW1ibmFpbHMvMGQ1MDlhZTctZGQwMi00NDAyLWI3ZTQtNDBjYWM5YTcwNDRkLmpwZw",
+   "duration": 122,
+   "views": 5,
+   "likes": 0,
+   "publishedAt": "2026-08-11T07:59:33.886Z",
+   "tags": [],
+   "channel": "drepturi_digitale",
+   "host": "tube.flokinet.is"
+  },
+  {
+   "id": "150f9548-fcf8-4225-8831-7e2082cbf9fb",
+   "title": "Bogdan Manolea - Tehnologie centrară pe cetățean",
+   "url": "https://tube.flokinet.is/videos/watch/150f9548-fcf8-4225-8831-7e2082cbf9fb",
+   "thumb": "https://sepiasearch.org/images-proxy/5uUO7dnrPbbWwcmsrIPGYw/aHR0cHM6Ly90dWJlLmZsb2tpbmV0LmlzL2xhenktc3RhdGljL3RodW1ibmFpbHMvNmQ2M2UzOTAtNmUzMC00OTdjLTg4N2ItNGUzMTI2NDhjZDYxLmpwZw",
+   "duration": 64,
+   "views": 5,
+   "likes": 0,
+   "publishedAt": "2026-08-11T07:46:22.735Z",
+   "tags": [],
+   "channel": "drepturi_digitale",
+   "host": "tube.flokinet.is"
+  },
+  {
+   "id": "115fff90-ce17-4b74-96e1-58395c56f12d",
+   "title": "HELLUVA BOSS — MISIUNE: ZERO - ⌈DUBLAT ÎN ROMÂNĂ⌋",
+   "url": "https://clip.place/videos/watch/115fff90-ce17-4b74-96e1-58395c56f12d",
+   "thumb": "https://sepiasearch.org/images-proxy/K71r3R7_93Jd1je-PlZfeg/aHR0cHM6Ly9jbGlwLnBsYWNlL2xhenktc3RhdGljL3RodW1ibmFpbHMvNzI1Nzk2MzQtYThhOC00MTY4LWIxMWItMzU3MTI5ZTVkNTg4LmpwZw",
+   "duration": 707,
+   "views": 455,
+   "likes": 0,
+   "publishedAt": "2026-08-01T15:00:04.694Z",
+   "tags": [],
+   "channel": "Shining Light Studios",
+   "host": "clip.place"
+  },
+  {
+   "id": "7ee48a7a-7fb0-4b95-b41c-510ea1cc1aee",
+   "title": "Winx Club S08E02 - Regatul Lumenelor",
+   "url": "https://clip.place/videos/watch/7ee48a7a-7fb0-4b95-b41c-510ea1cc1aee",
+   "thumb": "https://sepiasearch.org/images-proxy/AT95Uk94rgjh5NVrABzsDQ/aHR0cHM6Ly9jbGlwLnBsYWNlL2xhenktc3RhdGljL3RodW1ibmFpbHMvMjBkY2RiMTItOTJlMS00YmRkLWFkY2EtYWJiNTE0Mjk0ZGY0LmpwZw",
+   "duration": 1411,
+   "views": 9,
+   "likes": 0,
+   "publishedAt": "2026-07-25T03:02:03.118Z",
+   "tags": [],
+   "channel": "Shining Light Studios",
+   "host": "clip.place"
+  },
+  {
+   "id": "32609357-0877-4160-9810-a8dfff74ff2c",
+   "title": "Winx Club S08E01 - Noaptea stelelor",
+   "url": "https://clip.place/videos/watch/32609357-0877-4160-9810-a8dfff74ff2c",
+   "thumb": "https://sepiasearch.org/images-proxy/twzwb8yBx8CMPHqvxfAAiQ/aHR0cHM6Ly9jbGlwLnBsYWNlL2xhenktc3RhdGljL3RodW1ibmFpbHMvNjFjNTE2N2ItYzg1Yi00ODAwLWI0MzYtMjYwYTA4ZmI1MDNmLmpwZw",
+   "duration": 1411,
+   "views": 7,
+   "likes": 0,
+   "publishedAt": "2026-07-25T02:53:12.024Z",
+   "tags": [],
+   "channel": "Shining Light Studios",
+   "host": "clip.place"
   }
  ],
  "popular": [
@@ -450,7 +424,7 @@
    "url": "https://clip.place/videos/watch/c340b607-00d6-4898-95e2-06bc85f79a04",
    "thumb": "https://sepiasearch.org/images-proxy/IpAz44FysPePpldZdEiOpA/aHR0cHM6Ly9jbGlwLnBsYWNlL2xhenktc3RhdGljL3RodW1ibmFpbHMvNzhiZDU1NjItYmY2Yi00YmI1LTk5YzYtZmI0Zjk1MzAzODAyLmpwZw",
    "duration": 1296,
-   "views": 395,
+   "views": 400,
    "likes": 0,
    "publishedAt": "2026-11-01T11:32:55.574Z",
    "tags": [],
@@ -463,25 +437,12 @@
    "url": "https://clip.place/videos/watch/2c998548-5777-4230-8d3a-4cbde9492496",
    "thumb": "https://sepiasearch.org/images-proxy/J5KeVlFtV1tdn0HrUikTew/aHR0cHM6Ly9jbGlwLnBsYWNlL2xhenktc3RhdGljL3RodW1ibmFpbHMvYWFhZWM3YWEtNjE5OS00ZjE1LTkzY2MtMGUxM2RmMzFkNDhjLnBuZw",
    "duration": 1488,
-   "views": 102,
+   "views": 103,
    "likes": 0,
    "publishedAt": "2026-11-18T16:17:31.374Z",
    "tags": [],
    "channel": "Shining Light Studios",
    "host": "clip.place"
-  },
-  {
-   "id": "5b367a30-0fa9-4b61-a670-a8419326276c",
-   "title": "Voyager - Mesagerii spre stele 2D",
-   "url": "https://videos.trom.tf/videos/watch/5b367a30-0fa9-4b61-a670-a8419326276c",
-   "thumb": "https://sepiasearch.org/images-proxy/eG-kalzgmEz5LD5GnguRUg/aHR0cHM6Ly92aWRlb3MudHJvbS50Zi9sYXp5LXN0YXRpYy90aHVtYm5haWxzL2M5MDFkODNjLTgwNWItNDlkMC04ZTYyLWQyODBmNDdkMzRjNS5qcGc",
-   "duration": 383,
-   "views": 11,
-   "likes": 0,
-   "publishedAt": "2026-11-15T21:06:04.527Z",
-   "tags": [],
-   "channel": "ODISEEA",
-   "host": "videos.trom.tf"
   },
   {
    "id": "a04a6c86-641a-4a67-a87a-ca7b6c35b6a3",
@@ -502,7 +463,7 @@
    "url": "https://tube.flokinet.is/videos/watch/632cf381-9b47-4360-a823-b1f63eb73499",
    "thumb": "https://sepiasearch.org/images-proxy/eDtZp_-ph_sqZtJ2jF0gJg/aHR0cHM6Ly90dWJlLmZsb2tpbmV0LmlzL2xhenktc3RhdGljL3RodW1ibmFpbHMvODg2NzgzMTctMTYyMy00NGNlLWE2MTYtNDJjY2U1NTJiOWRiLmpwZw",
    "duration": 87,
-   "views": 4,
+   "views": 5,
    "likes": 1,
    "publishedAt": "2026-11-19T10:10:09.183Z",
    "tags": [],
@@ -523,6 +484,19 @@
    "host": "tube.flokinet.is"
   },
   {
+   "id": "d90ea0d3-4c96-4347-a3cd-4f8df7731430",
+   "title": "Bogdan Lungu la Starea Nației: Nația la stânga, despre apocalipsa AI",
+   "url": "https://tube.flokinet.is/videos/watch/d90ea0d3-4c96-4347-a3cd-4f8df7731430",
+   "thumb": "https://sepiasearch.org/images-proxy/3czhintcmAdxvL1B9BbFlw/aHR0cHM6Ly90dWJlLmZsb2tpbmV0LmlzL2xhenktc3RhdGljL3RodW1ibmFpbHMvOTU5ZGMyNzUtOThmYS00NDI2LTg4NWMtYTVlYzYxZWMxNjQ1LmpwZw",
+   "duration": 89,
+   "views": 2,
+   "likes": 0,
+   "publishedAt": "2026-11-19T09:54:17.870Z",
+   "tags": [],
+   "channel": "drepturi_digitale",
+   "host": "tube.flokinet.is"
+  },
+  {
    "id": "dca8b7a0-5549-4d1d-96d8-d37537d1c7fe",
    "title": "Bogdan Lungu la Euronews despre Inteligența artificială în educație",
    "url": "https://tube.flokinet.is/videos/watch/dca8b7a0-5549-4d1d-96d8-d37537d1c7fe",
@@ -536,17 +510,23 @@
    "host": "tube.flokinet.is"
   },
   {
-   "id": "a76d90da-fa12-42a4-be1a-0404f67016d1",
-   "title": "Joel kaj Ĵenja Amos ĉe la E-USA 2013 Landa Kongreso",
-   "url": "https://espertubo.eu/videos/watch/a76d90da-fa12-42a4-be1a-0404f67016d1",
-   "thumb": "https://sepiasearch.org/images-proxy/Xhj8Ri3W0xxOk-WdRdr5Jg/aHR0cHM6Ly9lc3BlcnR1Ym8uZXUvbGF6eS1zdGF0aWMvdGh1bWJuYWlscy9lOTI4YzAyYS0wNTdkLTQ3YjYtOTYyNS0xZDBhMjcwOTZiNzEuanBn",
-   "duration": 522,
+   "id": "a3bd6ca8-6f2b-4026-a0c9-c25b71674a68",
+   "title": "☦️ FILM NOU: SFÂNTA CUVIOASĂ PARASCHEVA – CRUCEA ÎN PUSTIE | TRADUS DIN SÂRBĂ ÎN ROMÂNĂ",
+   "url": "https://clip.place/videos/watch/a3bd6ca8-6f2b-4026-a0c9-c25b71674a68",
+   "thumb": "https://sepiasearch.org/images-proxy/Sgn5dqo-5eDO0ep6XmgSWg/aHR0cHM6Ly9jbGlwLnBsYWNlL2xhenktc3RhdGljL3RodW1ibmFpbHMvODFhYWJlYzUtYmU1Yi00NDIwLWFkOTUtOTExODM0NmZhZTI0LmpwZw",
+   "duration": 6485,
    "views": 1,
    "likes": 0,
-   "publishedAt": "2026-11-14T01:55:07.693Z",
-   "tags": [],
-   "channel": "Esperanto-USA",
-   "host": "espertubo.eu"
+   "publishedAt": "2026-11-27T11:52:40.383Z",
+   "tags": [
+    "cruceainpustie",
+    "cuvioasaparascheva",
+    "filmortodox",
+    "sfantaparascheva",
+    "sfantapetka"
+   ],
+   "channel": "makki",
+   "host": "clip.place"
   },
   {
    "id": "c56a056f-5744-4fc9-aa34-06f187934952",
@@ -560,32 +540,6 @@
    "tags": [],
    "channel": "drepturi_digitale",
    "host": "tube.flokinet.is"
-  },
-  {
-   "id": "d90ea0d3-4c96-4347-a3cd-4f8df7731430",
-   "title": "Bogdan Lungu la Starea Nației: Nația la stânga, despre apocalipsa AI",
-   "url": "https://tube.flokinet.is/videos/watch/d90ea0d3-4c96-4347-a3cd-4f8df7731430",
-   "thumb": "https://sepiasearch.org/images-proxy/3czhintcmAdxvL1B9BbFlw/aHR0cHM6Ly90dWJlLmZsb2tpbmV0LmlzL2xhenktc3RhdGljL3RodW1ibmFpbHMvOTU5ZGMyNzUtOThmYS00NDI2LTg4NWMtYTVlYzYxZWMxNjQ1LmpwZw",
-   "duration": 89,
-   "views": 1,
-   "likes": 0,
-   "publishedAt": "2026-11-19T09:54:17.870Z",
-   "tags": [],
-   "channel": "drepturi_digitale",
-   "host": "tube.flokinet.is"
-  },
-  {
-   "id": "e1ea50da-a8c7-4f42-ae81-91dae97266e6",
-   "title": "My First Experience On The New Map (Verdansk) And New Movement Animation On Call of Duty Mobile 🔫",
-   "url": "https://blurt.media/videos/watch/e1ea50da-a8c7-4f42-ae81-91dae97266e6",
-   "thumb": "https://sepiasearch.org/images-proxy/MZu31yxpNrvpdQjQccZ3cA/aHR0cHM6Ly9ibHVydC5tZWRpYS9sYXp5LXN0YXRpYy90aHVtYm5haWxzLzQzNjY3OTc3LWNlODQtNDEyNC1iMDI2LTc5M2IxNzM4OTAwYS5qcGc",
-   "duration": 256,
-   "views": 1,
-   "likes": 0,
-   "publishedAt": "2026-11-16T20:46:16.667Z",
-   "tags": [],
-   "channel": "Simpson Plays",
-   "host": "blurt.media"
   },
   {
    "id": "8c28fc3e-6a1a-49bd-b341-8763c4e3560f",
