@@ -205,6 +205,7 @@ export async function collect(opts = {}) {
 
   // instances: directory + seeds + hosts that actually publish Romanian videos
   const hosts = await discoverHosts(errors);
+  for (const h of opts.prevHosts || []) { const x = cleanHost(h); if (x && !hosts.has(x)) hosts.set(x, 3); }
   for (const v of [...newest, ...popular]) if (v.host) hosts.set(v.host, Math.min(hosts.get(v.host) ?? 9, 2));
   const list = [...hosts.entries()].sort((a, b) => a[1] - b[1]).slice(0, CONFIG.maxInstances).map(([h]) => h);
   const checked = (await pool(list, 8, checkInstance)).filter(Boolean);
@@ -222,7 +223,7 @@ export async function collect(opts = {}) {
   newest = dedupe(newest).slice(0, CONFIG.newestCount); popular = dedupe(popular).slice(0, CONFIG.popularCount);
   const instances = checked
     .map((i) => ({ ...i, roVideos: verified.get(i.host) || 0 }))
-    .filter((i) => i.roVideos >= 2 || tldRo(i.host) || CONFIG.seeds.includes(i.host))
+    .filter((i) => i.roVideos >= 3 || tldRo(i.host) || CONFIG.seeds.includes(i.host))
     .sort((a, b) => b.roVideos - a.roVideos);
 
   // fallback when the search index is unavailable: ask the working instances directly
