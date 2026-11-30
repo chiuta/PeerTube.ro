@@ -14,14 +14,16 @@ peertube.ro je portál: na jednom mieste zhromažďuje fungujúce rumunské inš
 
 ## Živá stránka
 
-- https://peertube.ro/ — PeerTube.ro: fungujúce rumunské inštancie PeerTube a najnovšie a najpopulárnejšie videá v rumunčine, aktualizované denne.
+- https://peertube.ro/ — PeerTube.ro: fungujúce rumunské inštancie PeerTube a najnovšie a najpopulárnejšie videá v rumunčine, obnovované každých 6 hodín.
 
 ## Automatická aktualizácia
 
-Údaje (data.json) každých 6 hodín znovu generuje GitHub Action (.github/workflows/daily.yml). Ak sú staršie ako 24 hodín, stránka si ich pri návšteve načíta naživo zo siete.
+Údaje (data.json) sa prestavujú približne každých 6 hodín pomocou GitHub Action (.github/workflows/daily.yml). Každé video či príspevok sa kontroluje aj podľa vlastného textu, takže obsah, ktorý nie je v rumunčine, sa vyradí, nech jazyková značka alebo doména tvrdia čokoľvek. Ak sú údaje staršie než 24 hodín, stránka ich pri návšteve načíta priamo zo siete.
 
 ## Licencia
 
 MIT · © Alexandru-Ionuț Chiuță (Alexio) · trade-free
 
-_Verzia: 1.2 · Posledná aktualizácia: 2026-11-28_
+_Verzia: 1.3 · Posledná aktualizácia: 2026-11-30_
+
+> Tento preklad je strojový a zatiaľ ho neskontroloval rodený hovorca. Opravy sú vítané prostredníctvom pull requestu.

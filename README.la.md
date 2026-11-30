@@ -14,14 +14,16 @@ peertube.ro est porta: instantias PeerTube Romanicas operantes in uno loco colli
 
 ## Pagina viva
 
-- https://peertube.ro/ — PeerTube.ro: instantiae PeerTube Romanicae operantes et recentissimae celeberrimaeque pelliculae Romanice, cotidie renovatae.
+- https://peertube.ro/ — PeerTube.ro: instantiae PeerTube Romanicae operantes et pelliculae Romanice recentissimae maximeque populares, omnibus sex horis renovatae.
 
 ## Renovatio automatica
 
-Data (data.json) singulis 6 horis a GitHub Action (.github/workflows/daily.yml) regenerantur. Si plus quam 24 horas vetera sunt, pagina ea in visitatione directe ex rete accipit.
+Data (data.json) circiter omnibus sex horis a GitHub Action (.github/workflows/daily.yml) denuo aedificantur. Quaeque pellicula vel nuntium etiam ex suo textu examinatur, itaque contentum non Romanice scriptum reicitur, quidquid index linguae vel dominium dicit. Si data plus quam 24 horas vetera sunt, pagina ea in visitatione vivo ex rete capit.
 
 ## Licentia
 
 MIT · © Alexandru-Ionuț Chiuță (Alexio) · trade-free
 
-_Versio: 1.2 · Ultima renovatio: 2026-11-28_
+_Versio: 1.3 · Ultima renovatio: 2026-11-30_
+
+> Haec translatio machinalis est nec adhuc a locutore nativo examinata. Correctiones per pull request grate accipiuntur.

@@ -14,14 +14,14 @@ peertube.ro es un portal: reúne en un solo lugar las instancias PeerTube rumana
 
 ## Página en línea
 
-- https://peertube.ro/ — PeerTube.ro: instancias PeerTube rumanas en funcionamiento y los vídeos en rumano más recientes y populares, actualizados a diario.
+- https://peertube.ro/ — PeerTube.ro: instancias PeerTube rumanas en funcionamiento y vídeos en rumano más recientes y populares, actualizados cada 6 horas.
 
-## Actualización diaria
+## Actualización automática
 
-Los datos (data.json) los regenera cada 6 horas un GitHub Action (.github/workflows/daily.yml). Si tienen más de 24 horas, la página los obtiene en directo de la red al visitarla.
+Los datos (data.json) se regeneran aproximadamente cada 6 horas mediante un GitHub Action (.github/workflows/daily.yml). Cada vídeo o publicación se comprueba también por su propio texto, así que el contenido que no está en rumano se descarta, diga lo que diga su etiqueta de idioma o su dominio. Si los datos tienen más de 24 horas, la página los obtiene en directo al visitarla.
 
 ## Licencia
 
 MIT · © Alexandru-Ionuț Chiuță (Alexio) · trade-free
 
-_Versión: 1.2 · Última actualización: 28/11/2026_
+_Versión: 1.3 · Última actualización: 2026-11-30_

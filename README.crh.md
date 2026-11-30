@@ -14,14 +14,16 @@ peertube.ro — portaldır: çalışqan Romen PeerTube serverlerini bir yerde to
 
 ## Canlı saife
 
-- https://peertube.ro/ — PeerTube.ro: çalışqan Romen PeerTube serverleri ve Romence eñ yañı ve eñ meşur videolar, er kün yañartıla.
+- https://peertube.ro/ — PeerTube.ro: çalışqan Romen PeerTube serverleri ile Romence eñ yañı ve eñ meşhur videolar, her 6 saatte yañartıla.
 
 ## Avtomatik yañartuv
 
-Malümat (data.json) er 6 saatte GitHub Action (.github/workflows/daily.yml) vasıtasınen yañıdan yapıla. 24 saattan eski olsa, saife ziyaret vaqtında malümatnı ağdan canlı ala.
+Malümat (data.json) taqriben her 6 saatte GitHub Action (.github/workflows/daily.yml) tarafından yañıdan yapıla. Er video yaki yazı ayrıca öz metnine köre de teşkerile; til işareti yaki domen ne olsa olsun Romence olmağan mezmun çıqarıla. Malümat 24 saattan eski olsa, saife ziyaret vaqtında olarnı doğrudan tarmaqtan ala.
 
 ## Lisenziya
 
 MIT · © Alexandru-Ionuț Chiuță (Alexio) · trade-free
 
-_Versiya: 1.2 · Soñki yañartuv: 2026-11-28_
+_Versiya: 1.3 · Soñki yañartuv: 2026-11-30_
+
+> Bu tercime maşina tercimesidir ve daa ana tilini bilgen kişi tarafından közden keçirilmedi. Tüzetmeler pull request vastasınen qabul etile.
