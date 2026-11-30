@@ -1,31 +1,113 @@
 // feed.mjs — PeerTube.ro collector. Finds Romanian-language videos and working Romanian PeerTube instances.
-// Used both by the daily GitHub Action (scripts/update.mjs) and, as a live fallback, by the page itself.
+// Used both by the 6-hourly GitHub Action (scripts/update.mjs) and, as a live fallback, by the page itself.
 // ---- shared helpers (no dependencies; Node >= 24 and modern browsers) ----
 const IS_NODE = typeof window === 'undefined';
 
-export async function getJSON(url, timeout = 12000) {
+// Network policy (exported so tests can tune it): bounded body size, bounded retries, global deadline.
+export const NET = { retries: 2, backoffMs: 700, maxBytes: 4_000_000, maxRedirects: 3, deadline: 0, now: () => Date.now() };
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+// A host we are willing to contact: a public-looking DNS name (no IP literals, ports, userinfo, localhost/internal suffixes).
+export function isPublicHost(h) {
+  h = String(h || '').trim().toLowerCase().replace(/\.$/, '');
+  if (!h || h.length > 253 || !h.includes('.')) return false;
+  if (!/^[a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?(\.[a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?)+$/.test(h)) return false;
+  const tld = h.slice(h.lastIndexOf('.') + 1);
+  if (!/^([a-z]{2,63}|xn--[a-z0-9-]{1,59})$/.test(tld)) return false;   // numeric TLD ⇒ IPv4 literal
+  if (/(^|\.)(localhost|local|internal|intranet|lan|home|corp|localdomain|test|invalid|example|onion)$/.test(h)) return false;
+  return true;
+}
+export function cleanHost(h) { h = String(h || '').trim().toLowerCase().replace(/\.$/, ''); return isPublicHost(h) ? h : ''; }
+export function hostOf(u) { try { return new URL(u).host.toLowerCase(); } catch { return ''; } }
+
+// http(s) URL without credentials, with a public host, of sane length
+export function safeUrl(u, httpsOnly = false) {
+  try {
+    const s = String(u ?? ''); if (!s || s.length > 2000) return '';
+    const x = new URL(s);
+    if (!(x.protocol === 'https:' || (!httpsOnly && x.protocol === 'http:'))) return '';
+    if (x.username || x.password || !isPublicHost(x.hostname)) return '';
+    return x.href;
+  } catch { return ''; }
+}
+
+// Remove control characters, bidi overrides/isolates, zero-width and tag characters, lone surrogates; clip by code points
+const BAD = /[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F-\u009F\u00AD\u061C\u180E\u200B-\u200F\u2028\u2029\u202A-\u202E\u2060-\u206F\uFEFF\uFFF9-\uFFFB\u{E0000}-\u{E007F}]/gu;
+export function cleanText(s, max = 500) {
+  s = String(s ?? '').slice(0, max * 4 + 16).replace(BAD, '').replace(/[\uD800-\uDBFF](?![\uDC00-\uDFFF])|(?<![\uD800-\uDBFF])[\uDC00-\uDFFF]/g, '');
+  const a = Array.from(s); return (a.length > max ? a.slice(0, max).join('') : s).trim();
+}
+// counters: finite, non-negative, bounded (a hostile server cannot buy the top of the popular list)
+export function num(x, max = 100000) { const n = typeof x === 'number' ? x : typeof x === 'string' && /^\d{1,12}$/.test(x) ? +x : 0; return Number.isFinite(n) ? Math.min(Math.max(Math.trunc(n), 0), max) : 0; }
+// timestamps: ISO string or null (invalid, in the future, or older than ~13 months)
+export function isoDate(x, now = NET.now()) {
+  if (typeof x !== 'string' && typeof x !== 'number') return null;
+  let v = x;
+  if (typeof v === 'string') { v = v.trim(); if (/^\d{4}-\d\d-\d\d[T ]\d\d:\d\d(:\d\d(\.\d+)?)?$/.test(v)) v = v.replace(' ', 'T') + 'Z'; }
+  const t = typeof v === 'number' ? v : Date.parse(v);
+  if (!Number.isFinite(t) || t > now + 10 * 60e3 || t < now - 400 * 864e5) return null;
+  return new Date(t).toISOString();
+}
+
+async function readBody(r, maxBytes) {
+  const len = +r.headers?.get?.('content-length');
+  if (len > maxBytes) throw Object.assign(new Error('too large'), { noRetry: true });
+  if (!r.body?.getReader) return r.json();   // minimal fetch implementations
+  const rd = r.body.getReader(), parts = []; let n = 0;
+  for (;;) {
+    const { done, value } = await rd.read(); if (done) break;
+    n += value.length; if (n > maxBytes) { try { await rd.cancel(); } catch {} throw Object.assign(new Error('too large'), { noRetry: true }); }
+    parts.push(value);
+  }
+  const buf = new Uint8Array(n); let o = 0; for (const p of parts) { buf.set(p, o); o += p.length; }
+  return JSON.parse(new TextDecoder().decode(buf));
+}
+
+async function request(url, init, timeout, o = {}) {
+  const retries = o.retries ?? NET.retries, maxBytes = o.maxBytes ?? NET.maxBytes;
+  let lastErr;
+  for (let attempt = 0; attempt <= retries; attempt++) {
+    try {
+      if (NET.deadline && NET.now() > NET.deadline) throw Object.assign(new Error('deadline'), { noRetry: true });
+      let u = String(url), method = init.method || 'GET', body = init.body, hops = 0, r;
+      for (;;) {
+        const x = new URL(u);
+        if (x.protocol !== 'https:' || x.username || x.password || (x.port && x.port !== '443') || !isPublicHost(x.hostname))
+          throw Object.assign(new Error('blocked url ' + x.host), { noRetry: true });
+        r = await fetch(u, { ...init, method, body, redirect: IS_NODE ? 'manual' : 'follow', signal: AbortSignal.timeout(timeout) });
+        if (IS_NODE && [301, 302, 303, 307, 308].includes(r.status) && r.headers?.get?.('location')) {
+          if (++hops > NET.maxRedirects) throw Object.assign(new Error('too many redirects'), { noRetry: true });
+          u = new URL(r.headers.get('location'), u).href;
+          if (r.status !== 307 && r.status !== 308) { method = 'GET'; body = undefined; }
+          continue;
+        }
+        break;
+      }
+      if (!r.ok) {
+        const e = new Error(r.status + ' ' + url);
+        if (r.status === 429 || r.status >= 500) { e.retryAfter = Math.min(8000, (+r.headers?.get?.('retry-after') || 0) * 1000); }
+        else e.noRetry = true;
+        throw e;
+      }
+      return await readBody(r, maxBytes);
+    } catch (e) {
+      lastErr = e;
+      if (e.noRetry || e.name === 'TimeoutError' || e.name === 'AbortError' || e instanceof SyntaxError || attempt === retries) break;
+      await sleep(e.retryAfter || NET.backoffMs * 2 ** attempt);
+    }
+  }
+  throw lastErr;
+}
+
+export function getJSON(url, timeout = 12000, o = {}) {
   const headers = { accept: 'application/json' };
   if (IS_NODE) headers['user-agent'] = 'RO-portal/1.0 (+https://github.com/chiuta)';
-  const r = await fetch(url, { signal: AbortSignal.timeout(timeout), headers });
-  if (!r.ok) throw new Error(r.status + ' ' + url);
-  return r.json();
+  return request(url, { headers }, timeout, o);
 }
-
-export async function postJSON(url, body, timeout = 12000) {
+export function postJSON(url, body, timeout = 12000, o = {}) {
   const headers = { accept: 'application/json', 'content-type': 'application/json' };
   if (IS_NODE) headers['user-agent'] = 'RO-portal/1.0 (+https://github.com/chiuta)';
-  const r = await fetch(url, { method: 'POST', signal: AbortSignal.timeout(timeout), headers, body: JSON.stringify(body) });
-  if (!r.ok) throw new Error(r.status + ' ' + url);
-  return r.json();
-}
-
-export function hostOf(u) { try { return new URL(u).host.toLowerCase(); } catch { return ''; } }
-export function safeUrl(u) {
-  try { const x = new URL(u); return x.protocol === 'https:' || x.protocol === 'http:' ? x.href : ''; } catch { return ''; }
-}
-export function cleanHost(h) {
-  h = String(h || '').trim().toLowerCase();
-  return /^[a-z0-9]([a-z0-9.-]*[a-z0-9])?$/.test(h) && h.includes('.') ? h : '';
+  return request(url, { method: 'POST', headers, body: JSON.stringify(body) }, timeout, o);
 }
 
 export async function pool(items, n, fn) {
@@ -40,16 +122,23 @@ export async function pool(items, n, fn) {
   return out;
 }
 
+const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', '#39': "'", apos: "'", nbsp: ' ' };
 export function htmlToText(html) {
-  const ent = { amp: '&', lt: '<', gt: '>', quot: '"', '#39': "'", apos: "'", nbsp: ' ' };
-  return String(html || '')
+  return String(html ?? '').slice(0, 20000)
     .replace(/<br\s*\/?>/gi, '\n')
     .replace(/<\/p>\s*<p[^>]*>/gi, '\n\n')
     .replace(/<[^>]*>/g, '')
-    .replace(/&(amp|lt|gt|quot|#39|apos|nbsp);/g, (m, e) => ent[e])
-    .replace(/&#(\d+);/g, (m, n) => { try { return String.fromCodePoint(+n); } catch { return ''; } })
+    .replace(/&(amp|lt|gt|quot|#39|apos|nbsp);/g, (m, e) => ENT[e])
+    .replace(/&#(\d{1,7});/g, (m, n) => { try { return String.fromCodePoint(+n); } catch { return ''; } })
+    .replace(/&#x([0-9a-f]{1,6});/gi, (m, n) => { try { return String.fromCodePoint(parseInt(n, 16)); } catch { return ''; } })
     .replace(/\n{3,}/g, '\n\n')
     .trim();
+}
+// Markdown (Lemmy/Mbin bodies) → plain text
+export function mdToText(md) {
+  return htmlToText(String(md ?? '').slice(0, 20000)
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, '').replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
+    .replace(/^\s{0,3}#{1,6}\s+/gm, '').replace(/^\s{0,3}>\s?/gm, '').replace(/(\*\*|__|~~|`{1,3})/g, ''));
 }
 
 // ---------- Romanian-language detection from text (declared language tags are unreliable) ----------
@@ -124,123 +213,212 @@ export const CONFIG = {
   index: 'https://instances.joinpeertube.org', // public instance directory
   newestCount: 24,
   popularCount: 12,
-  popularDays: [30, 365],                      // widen the window when too few results
-  maxInstances: 40,
-  seeds: [],                                   // add known Romanian PeerTube hosts here, e.g. 'video.example.ro'
+  popularDays: [30, 365],                      // widen the window when too few (verified) results
+  maxInstances: 120,
+  sepiaPages: 3,                               // pages of 100 results for the "newest" list
+  perChannelNewest: 4,                         // one channel cannot flood a list
+  perChannelPopular: 3,
+  minVerified: 3,                              // a non-.ro host is listed only with this many verified Romanian videos
+  budgetMs: 9 * 60e3,                          // soft time budget for the optional phases
+  directoryQueries: ['', 'search=.ro', 'search=romania', 'search=romanian', 'search=român', 'search=romana'],
+  seeds: ['utube.ro'],                         // known Romanian PeerTube hosts (still verified every run)
 };
 
+const BROWSER = typeof window !== 'undefined';
+const CTRL = /[\u{0}-\u{1f}\u{7f}-\u{9f}\u{200b}-\u{200f}\u{2028}-\u{202e}\u{2066}-\u{2069}\u{feff}]/gu; // control + bidi/zero-width spoofing characters
+const clean = (s, n) => String(s ?? '').replace(CTRL, ' ').replace(/\s+/g, ' ').trim().slice(0, n);
+const arr = (x) => (Array.isArray(x) ? x : []);
+
+// A host we are willing to contact: no IP literals, no ports, no local/internal names (the collector runs inside CI).
+function publicHost(h) {
+  h = cleanHost(h);
+  if (!h || h.length > 253 || h.split('.').some((l) => !l || l.length > 63)) return '';
+  if (/^[\d.]+$/.test(h)) return '';
+  if (/(^|\.)(localhost|local|localdomain|internal|lan|intranet|corp|home|private|test|invalid|example)$/.test(h)) return '';
+  return h;
+}
+const tldRo = (h) => h.endsWith('.ro');
+const toHttps = (u) => (u && u.startsWith('http://') ? 'https://' + u.slice(7) : u);
+function plainUrl(s) { // http(s) URL without embedded credentials
+  const x = safeUrl(s); if (!x) return '';
+  try { const u = new URL(x); return u.username || u.password ? '' : u.href; } catch { return ''; }
+}
+
 function normVideo(v, queriedHost) {
-  const host = cleanHost(v.channel?.host || v.account?.host) || hostOf(v.url) || queriedHost || '';
-  const url = safeUrl(v.url) || (host && v.shortUUID ? `https://${host}/w/${v.shortUUID}` : '');
-  const thumb = safeUrl(v.thumbnailUrl) || (queriedHost && v.thumbnailPath ? safeUrl(`https://${queriedHost}${v.thumbnailPath}`) : '');
+  if (!v || typeof v !== 'object') return null;
+  const raw = plainUrl(v.url);
+  const urlHost = raw ? new URL(raw).host.toLowerCase() : '';
+  // the video's own URL decides the origin host; channel/account host are only fallbacks (a hostile instance can claim anything there)
+  const host = publicHost(urlHost) || publicHost(v.channel?.host) || publicHost(v.account?.host) || publicHost(queriedHost);
+  if (!host) return null;
+  const short = String(v.shortUUID || '');
+  const url = (raw && urlHost === host) ? raw : (/^[\w-]{6,40}$/.test(short) ? `https://${host}/w/${short}` : '');
   if (!url) return null;
+  const qh = publicHost(queriedHost);
+  const thumb = toHttps(plainUrl(v.thumbnailUrl)) || (qh && typeof v.thumbnailPath === 'string' && v.thumbnailPath.startsWith('/') ? plainUrl(`https://${qh}${v.thumbnailPath}`) : '');
+  const t = Date.parse(v.publishedAt || v.createdAt || '');
+  const lang = v.language && typeof v.language === 'object' ? v.language.id : null;
+  const uuid = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(String(v.uuid)) ? String(v.uuid).toLowerCase() : '';
+  const chanName = clean(v.channel?.name, 80).toLowerCase();
   return {
-    id: v.uuid || url, title: String(v.name || '').slice(0, 160), url, thumb,
-    duration: v.duration | 0, views: v.views | 0, likes: v.likes | 0,
-    publishedAt: v.publishedAt || v.createdAt || null,
-    tags: (Array.isArray(v.tags) ? v.tags : []).map((x) => String(x).toLowerCase().replace(/\s+/g, '').slice(0, 40)).filter((x) => x.length >= 2).slice(0, 5),
-    desc: String(v.description || '').slice(0, 300),
-    channel: String(v.channel?.displayName || v.channel?.name || '').slice(0, 80), host,
+    id: uuid || url, title: clean(v.name, 160), url, thumb,
+    duration: num(v.duration), views: num(v.views), likes: num(v.likes),
+    publishedAt: Number.isFinite(t) ? new Date(t).toISOString() : null,
+    tags: arr(v.tags).map((x) => String(x).toLowerCase().replace(/[^\p{L}\p{N}_]+/gu, '').slice(0, 40)).filter((x) => x.length >= 2).slice(0, 5),
+    desc: clean(v.description, 300),
+    channel: clean(v.channel?.displayName || v.channel?.name, 80), host,
+    chan: `${chanName}@${host}`,
+    declared: lang === null ? null : lang === CONFIG.lang,
   };
 }
-const okVideo = (v) => v && !v.isLive && !v.nsfw;
+// public, published, non-live, non-sensitive, not blocked
+const okVideo = (v) => v && typeof v === 'object' && !v.isLive && !v.nsfw && !v.nsfwFlags && !v.blacklisted
+  && (v.privacy?.id === undefined || v.privacy.id === 1) && (v.state?.id === undefined || v.state.id === 1);
 
-async function sepia(params) {
-  const u = new URL('/api/v1/search/videos', CONFIG.sepia);
-  const q = { languageOneOf: CONFIG.lang, nsfw: 'false', count: 50, ...params };
-  for (const [k, v] of Object.entries(q)) u.searchParams.set(k, v);
-  const j = await getJSON(u.href);
-  return (j.data || []).filter(okVideo).map((v) => normVideo(v)).filter(Boolean);
+function mapVideos(j, queriedHost, declared) {
+  return arr(j?.data).filter(okVideo).map((v) => normVideo(v, queriedHost)).filter(Boolean).map((v) => (declared ? { ...v, declared: true } : v));
 }
 
-async function instanceVideos(host, sort) {
+async function sepia(params, start = 0) {
+  const u = new URL('/api/v1/search/videos', CONFIG.sepia);
+  const q = { languageOneOf: CONFIG.lang, nsfw: 'false', count: 100, start, ...params };
+  for (const [k, v] of Object.entries(q)) u.searchParams.set(k, v);
+  return mapVideos(await getJSON(u.href, 20000), '', true);
+}
+async function sepiaPages(params, pages, errors, label) {
+  const out = [];
+  for (let p = 0; p < pages; p++) {
+    try { const r = await sepia(params, p * 100); out.push(...r); if (r.length < 20) break; }
+    catch (e) { errors.push(`sepia ${label}#${p}: ${e.message}`); break; }
+  }
+  return out;
+}
+
+async function instanceVideos(host, sort, { tagged = true, count = 30 } = {}) {
   const u = new URL(`https://${host}/api/v1/videos`);
-  for (const [k, v] of Object.entries({ languageOneOf: CONFIG.lang, nsfw: 'false', count: 30, sort })) u.searchParams.set(k, v);
-  const j = await getJSON(u.href, 10000);
-  return (j.data || []).filter(okVideo).map((v) => normVideo(v, host)).filter(Boolean);
+  const q = { nsfw: 'false', isLocal: 'true', count, sort };
+  if (tagged) q.languageOneOf = CONFIG.lang;
+  for (const [k, v] of Object.entries(q)) u.searchParams.set(k, v);
+  return mapVideos(await getJSON(u.href, 10000), host, tagged);
 }
 
 async function checkInstance(host) {
   const c = await getJSON(`https://${host}/api/v1/config`, 8000);
-  let roVideos = null;
-  try {
-    const j = await getJSON(`https://${host}/api/v1/videos?count=1&languageOneOf=${CONFIG.lang}&nsfw=false&isLocal=true`, 8000);
-    roVideos = j.total | 0;
-  } catch { /* optional */ }
+  if (!c || typeof c !== 'object' || typeof c.serverVersion !== 'string') throw new Error('not a PeerTube instance');
+  let roVideos = null, localTotal = null;
+  try { roVideos = num((await getJSON(`https://${host}/api/v1/videos?count=1&languageOneOf=${CONFIG.lang}&nsfw=false&isLocal=true`, 8000)).total); } catch { /* optional */ }
+  try { localTotal = num((await getJSON(`https://${host}/api/v1/videos?count=1&nsfw=false&isLocal=true`, 8000)).total); } catch { /* optional */ }
   return {
-    host, name: String(c.instance?.name || host).slice(0, 80), software: 'PeerTube', version: c.serverVersion || '',
+    host, name: clean(c.instance?.name || host, 80), software: 'PeerTube', version: clean(c.serverVersion, 30),
     signup: c.signup?.allowed ? (c.signup?.requiresApproval ? 'approval' : 'open') : 'closed',
-    roVideos, up: true, url: `https://${host}/`,
+    roVideos, localTotal, up: true, url: `https://${host}/`,
   };
 }
 
+const RO_HINT = /rom[aâ]n|\.ro\b|\bromania\b|\brou?\b/i;
 async function discoverHosts(errors) {
   const hosts = new Map(); // host -> priority (lower first)
-  for (const h of CONFIG.seeds) { const x = cleanHost(h); if (x) hosts.set(x, 0); }
-  try {
-    const j = await getJSON(`${CONFIG.index}/api/v1/instances?start=0&count=1000&healthy=true`, 20000);
-    for (const i of j.data || []) {
-      const h = cleanHost(i.host);
-      if (!h) continue;
-      if ((i.languages || []).includes(CONFIG.lang) || h.endsWith('.ro')) hosts.set(h, Math.min(hosts.get(h) ?? 9, 1));
+  const put = (h, p) => { const x = publicHost(h); if (x) hosts.set(x, Math.min(hosts.get(x) ?? 9, p)); };
+  for (const h of CONFIG.seeds) put(h, 0);
+  const queries = BROWSER ? CONFIG.directoryQueries.slice(0, 2) : CONFIG.directoryQueries;
+  await pool(queries, 3, async (qs) => {
+    for (let start = 0; start < 1500; start += 100) {
+      let j;
+      try { j = await getJSON(`${CONFIG.index}/api/v1/instances?healthy=true&count=100&start=${start}${qs ? '&' + qs : ''}`, 20000); }
+      catch (e) { errors.push(`index[${qs || 'all'}]@${start}: ${e.message}`); return; }
+      const data = arr(j?.data);
+      for (const i of data) {
+        if (!i || typeof i !== 'object') continue;
+        const h = publicHost(i.host); if (!h) continue;
+        const langs = arr(i.languages);
+        if (langs.includes(CONFIG.lang) || tldRo(h)) put(h, 1);
+        else if (qs && RO_HINT.test(`${i.name || ''} ${i.shortDescription || ''}`)) put(h, 4);
+      }
+      if (data.length < 100 || (qs && start >= 200)) break;
     }
-  } catch (e) { errors.push('index: ' + e.message); }
+  });
   return hosts;
+}
+
+const ts = (v) => { const t = Date.parse(v.publishedAt || ''); return Number.isFinite(t) ? t : 0; };
+const score = (v) => v.views + 25 * v.likes;
+function capPerChannel(list, cap) {
+  const c = new Map();
+  return list.filter((v) => { const n = (c.get(v.chan) || 0) + 1; c.set(v.chan, n); return n <= cap; });
 }
 
 export async function collect(opts = {}) {
   const errors = [];
-  const now = Date.now();
+  const now = Date.now(), T0 = now;
+  const left = () => CONFIG.budgetMs - (Date.now() - T0);
   const iso = (days) => new Date(now - days * 864e5).toISOString();
-  let newest = [], popular = [], popularDays = CONFIG.popularDays[0];
+  const maxInst = BROWSER ? Math.min(CONFIG.maxInstances, 25) : CONFIG.maxInstances;
+  const notFuture = (v) => !v.publishedAt || Date.parse(v.publishedAt) <= now + 36e5;
 
-  try { newest = await sepia({ sort: '-publishedAt', count: 100 }); } catch (e) { errors.push('sepia new: ' + e.message); }
-  for (const d of CONFIG.popularDays) {
-    try {
-      popular = (await sepia({ sort: '-views', startDate: iso(d), count: 100 }));
-      popularDays = d;
-      if (popular.length >= 12) break;
-    } catch (e) { errors.push('sepia pop: ' + e.message); break; }
-  }
+  // 1) search index: newest (several pages) and most viewed, per window (the window is chosen after language verification)
+  const newestRaw = await sepiaPages({ sort: '-publishedAt' }, BROWSER ? 1 : CONFIG.sepiaPages, errors, 'new');
+  const popRaw = new Map();
+  for (const d of CONFIG.popularDays) popRaw.set(d, await sepiaPages({ sort: '-views', startDate: iso(d) }, 1, errors, 'pop' + d));
 
-  // instances: directory + seeds + hosts that actually publish Romanian videos
+  // 2) instances: directory + seeds + previously working hosts + hosts seen in search results
   const hosts = await discoverHosts(errors);
-  for (const h of opts.prevHosts || []) { const x = cleanHost(h); if (x && !hosts.has(x)) hosts.set(x, 3); }
-  for (const v of [...newest, ...popular]) if (v.host) hosts.set(v.host, Math.min(hosts.get(v.host) ?? 9, 2));
-  const list = [...hosts.entries()].sort((a, b) => a[1] - b[1]).slice(0, CONFIG.maxInstances).map(([h]) => h);
+  for (const h of opts.prevHosts || []) { const x = publicHost(h); if (x && !hosts.has(x)) hosts.set(x, 3); }
+  for (const v of [...newestRaw, ...[...popRaw.values()].flat()]) hosts.set(v.host, Math.min(hosts.get(v.host) ?? 9, 2));
+  const list = [...hosts.entries()].sort((a, b) => a[1] - b[1]).slice(0, maxInst).map(([h]) => h);
   const checked = (await pool(list, 8, checkInstance)).filter(Boolean);
 
-  // language verification: the language tag set by uploaders/instances is unreliable, so every video is also judged by its own text
+  // 3) per-instance samples (local videos only, so a federated copy is never credited to the wrong host)
   const sample = (await pool(checked, 8, (i) => instanceVideos(i.host, '-publishedAt'))).filter(Boolean).flat();
   const judge = (v) => { v.r = detectLang(`${v.title}. ${v.desc} ${(v.tags || []).join(' ')}`); return v; };
-  const everything = [...newest, ...popular, ...sample].map(judge);
-  const { trusted } = trustedHosts(everything, (v) => v.host, (v) => v.r.ro);
-  const tldRo = (h) => h.endsWith('.ro');
-  const keep = (v) => acceptRo(v.r, true, trusted.has(v.host) || tldRo(v.host));
+  const dedupe = (a) => { const s = new Set(); return a.filter((v) => !s.has(v.id) && !s.has(v.url) && s.add(v.id) && s.add(v.url)); };
+  let everything = dedupe([...newestRaw, ...[...popRaw.values()].flat(), ...sample]).map(judge);
+  let { trusted } = trustedHosts(everything, (v) => v.host, (v) => v.r.ro);
+
+  // 4) videos nobody tagged with a language: look at them on Romanian hosts only; the text decides (declared language must be Romanian or strictly detected)
+  let extra = [];
+  if (!BROWSER && left() > 60e3) {
+    const targets = checked.filter((i) => tldRo(i.host) || trusted.has(i.host) || CONFIG.seeds.includes(i.host));
+    extra = (await pool(targets, 6, (i) => instanceVideos(i.host, '-publishedAt', { tagged: false }))).filter(Boolean).flat();
+    const seen = new Set(everything.map((v) => v.id));
+    const fresh = dedupe(extra).filter((v) => !seen.has(v.id) && !seen.has(v.url)).map(judge);
+    everything = everything.concat(fresh); extra = fresh;
+    ({ trusted } = trustedHosts(everything, (v) => v.host, (v) => v.r.ro));
+  }
+  const keep = (v) => notFuture(v) && acceptRo(v.r, v.declared === true, trusted.has(v.host) || tldRo(v.host));
   const verified = new Map();
   for (const v of everything) if (keep(v)) verified.set(v.host, (verified.get(v.host) || 0) + 1);
-  const dedupe = (a) => { const s = new Set(); return a.filter((v) => keep(v) && !s.has(v.url) && s.add(v.url)); };
-  newest = dedupe(newest).slice(0, CONFIG.newestCount); popular = dedupe(popular).slice(0, CONFIG.popularCount);
+
   const instances = checked
     .map((i) => ({ ...i, roVideos: verified.get(i.host) || 0 }))
-    .filter((i) => i.roVideos >= 3 || tldRo(i.host) || CONFIG.seeds.includes(i.host))
+    .filter((i) => i.roVideos >= CONFIG.minVerified || CONFIG.seeds.includes(i.host)
+      || (tldRo(i.host) && (i.roVideos >= 1 || (i.localTotal !== null && i.localTotal <= 3))))
     .sort((a, b) => b.roVideos - a.roVideos);
+  const listed = new Set(instances.map((i) => i.host));
 
-  // fallback when the search index is unavailable: ask the working instances directly
-  if (!newest.length && instances.length) {
-    const lists = (await pool(instances.slice(0, 12), 6, (i) => instanceVideos(i.host, '-publishedAt'))).filter(Boolean).flat();
-    const seen = new Set();
-    newest = lists.map(judge).filter((v) => keep(v) && !seen.has(v.url) && seen.add(v.url)).sort((a, b) => new Date(b.publishedAt) - new Date(a.publishedAt)).slice(0, CONFIG.newestCount);
+  // 5) lists. Candidates = search results + samples of listed instances, all verified by text.
+  const pickable = (v) => keep(v) && (listed.has(v.host) || newestRaw.includes(v) || [...popRaw.values()].some((l) => l.includes(v)));
+  const pool_ = everything.filter(pickable);
+  const newest = capPerChannel(pool_.slice().sort((a, b) => ts(b) - ts(a)), CONFIG.perChannelNewest).slice(0, CONFIG.newestCount);
+
+  // most-viewed videos of the best hosts (used to complete the popular list, e.g. when the search index is down)
+  let viewed = [];
+  if (!BROWSER && left() > 30e3) {
+    const best = instances.filter((i) => i.roVideos >= 1).slice(0, 12);
+    viewed = dedupe((await pool(best, 6, (i) => instanceVideos(i.host, '-views', { count: 20 }))).filter(Boolean).flat()).map(judge)
+      .filter((v) => keep(v) && !everything.some((e) => e.id === v.id));
   }
-  if (!popular.length && instances.length) {
-    const lists = (await pool(instances.slice(0, 12), 6, (i) => instanceVideos(i.host, '-trending'))).filter(Boolean).flat();
-    const seen = new Set();
-    popular = lists.map(judge).filter((v) => keep(v) && !seen.has(v.url) && seen.add(v.url)).sort((a, b) => b.views - a.views).slice(0, CONFIG.popularCount);
+  const candidates = pool_.concat(viewed);
+  let popular = [], popularDays = CONFIG.popularDays[0];
+  for (const d of CONFIG.popularDays) {
+    popularDays = d;
+    const since = now - d * 864e5;
+    popular = capPerChannel(candidates.filter((v) => ts(v) >= since && v.views > 0).sort((a, b) => score(b) - score(a)), CONFIG.perChannelPopular).slice(0, CONFIG.popularCount);
+    if (popular.length >= CONFIG.popularCount) break;
   }
 
   const tc = new Map();
   for (const v of [...newest, ...popular]) for (const g of new Set(v.tags || [])) tc.set(g, (tc.get(g) || 0) + 1);
   const tags = [...tc.entries()].sort((a, b) => b[1] - a[1]).slice(0, 24);
-  for (const v of [...newest, ...popular]) { delete v.r; delete v.desc; }
-  return { schema: 2, tags, generatedAt: new Date(now).toISOString(), lang: CONFIG.lang, popularDays, instances, newest, popular, errors };
+  for (const v of [...newest, ...popular]) { delete v.r; delete v.desc; delete v.chan; delete v.declared; }
+  return { schema: 2, tags, generatedAt: new Date(now).toISOString(), lang: CONFIG.lang, popularDays, instances: instances.map(({ localTotal, ...i }) => i), newest, popular, errors };
 }
