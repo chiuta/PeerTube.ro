@@ -42,7 +42,7 @@
    1
   ]
  ],
- "generatedAt": "2026-11-30T11:45:16.080Z",
+ "generatedAt": "2026-12-01T02:05:23.663Z",
  "lang": "ro",
  "popularDays": 365,
  "instances": [
@@ -52,7 +52,7 @@
    "software": "PeerTube",
    "version": "8.3.2",
    "signup": "open",
-   "roVideos": 47,
+   "roVideos": 41,
    "up": true,
    "url": "https://clip.place/"
   },
@@ -72,7 +72,7 @@
    "software": "PeerTube",
    "version": "9.0.0-rc.1",
    "signup": "closed",
-   "roVideos": 17,
+   "roVideos": 16,
    "up": true,
    "url": "https://utube.ro/"
   },
@@ -223,19 +223,6 @@
    "host": "clip.place"
   },
   {
-   "id": "49699693-ab21-4fdc-89bf-01668c27cef6",
-   "title": "Dr. Peter Glidden: Ce s-ar întâmpla cu sistemul medical actual dacă s-ar produce o schimbare reală?",
-   "url": "https://clip.place/videos/watch/49699693-ab21-4fdc-89bf-01668c27cef6",
-   "thumb": "https://clip.place/lazy-static/thumbnails/806a309f-dd21-4a40-be21-b8b57ff8b293.jpg",
-   "duration": 439,
-   "views": 8,
-   "likes": 0,
-   "publishedAt": "2026-11-17T19:06:52.887Z",
-   "tags": [],
-   "channel": "Nicolae Fericitu",
-   "host": "clip.place"
-  },
-  {
    "id": "5b367a30-0fa9-4b61-a670-a8419326276c",
    "title": "Voyager - Mesagerii spre stele 2D",
    "url": "https://videos.trom.tf/videos/watch/5b367a30-0fa9-4b61-a670-a8419326276c",
@@ -247,45 +234,6 @@
    "tags": [],
    "channel": "ODISEEA",
    "host": "videos.trom.tf"
-  },
-  {
-   "id": "2efa4e9a-d27d-4c79-bea4-fe2fc471e801",
-   "title": "Ce se află cu adevărat în vaccinuri: mercur, MSG, formaldehidă, aluminiu – adevărul șocant!",
-   "url": "https://clip.place/videos/watch/2efa4e9a-d27d-4c79-bea4-fe2fc471e801",
-   "thumb": "https://clip.place/lazy-static/thumbnails/347cf108-ea7f-4d2a-90e1-a4a02057b8d6.jpg",
-   "duration": 663,
-   "views": 13,
-   "likes": 0,
-   "publishedAt": "2026-11-15T07:07:00.171Z",
-   "tags": [],
-   "channel": "Nicolae Fericitu",
-   "host": "clip.place"
-  },
-  {
-   "id": "71342cfd-4967-497c-a3bd-400fcb4ca2e7",
-   "title": "Dr. Peter Glidden: În 97% din cazuri, chimioterapia nu funcționează",
-   "url": "https://clip.place/videos/watch/71342cfd-4967-497c-a3bd-400fcb4ca2e7",
-   "thumb": "https://clip.place/lazy-static/thumbnails/276d02d6-a370-4c73-b786-28105353b6af.jpg",
-   "duration": 319,
-   "views": 2,
-   "likes": 0,
-   "publishedAt": "2026-11-13T15:43:50.443Z",
-   "tags": [],
-   "channel": "Nicolae Fericitu",
-   "host": "clip.place"
-  },
-  {
-   "id": "9f59bc6d-d223-4911-89c7-d8b86bf6255a",
-   "title": "Cancerul nu este o boală, ci un simptom – Dr. Leonard Coldwell",
-   "url": "https://clip.place/videos/watch/9f59bc6d-d223-4911-89c7-d8b86bf6255a",
-   "thumb": "https://clip.place/lazy-static/thumbnails/8347a593-2bdf-4cdb-b906-3c438e5744d6.jpg",
-   "duration": 273,
-   "views": 9,
-   "likes": 0,
-   "publishedAt": "2026-11-13T00:26:17.911Z",
-   "tags": [],
-   "channel": "Nicolae Fericitu",
-   "host": "clip.place"
   },
   {
    "id": "c340b607-00d6-4898-95e2-06bc85f79a04",
@@ -461,6 +409,58 @@
    ],
    "channel": "Embassy of Connection",
    "host": "videos.trom.tf"
+  },
+  {
+   "id": "ff907599-ec86-4062-9ea2-fb0b5e1a4a4e",
+   "title": "romani 2018page 6",
+   "url": "https://tube-cycle-2.apps.education.fr/videos/watch/ff907599-ec86-4062-9ea2-fb0b5e1a4a4e",
+   "thumb": "https://sepiasearch.org/images-proxy/bUCQ32rt8PTapL7O11UB3w/aHR0cHM6Ly90dWJlLWN5Y2xlLTIuYXBwcy5lZHVjYXRpb24uZnIvbGF6eS1zdGF0aWMvdGh1bWJuYWlscy9iMWIzYTIxNy1jZTcwLTQ5NDQtOTYxMy01YWJkZWRmMjY2MDQuanBn",
+   "duration": 221,
+   "views": 1,
+   "likes": 0,
+   "publishedAt": "2026-02-27T11:56:57.521Z",
+   "tags": [],
+   "channel": "Brian FLE/FLS",
+   "host": "tube-cycle-2.apps.education.fr"
+  },
+  {
+   "id": "9860b8dd-603d-4c0e-8781-809659d88ad6",
+   "title": "romani 2018 page 5",
+   "url": "https://tube-cycle-2.apps.education.fr/videos/watch/9860b8dd-603d-4c0e-8781-809659d88ad6",
+   "thumb": "https://sepiasearch.org/images-proxy/ImQHr2dZinwj6qelhj6qhA/aHR0cHM6Ly90dWJlLWN5Y2xlLTIuYXBwcy5lZHVjYXRpb24uZnIvbGF6eS1zdGF0aWMvdGh1bWJuYWlscy9lZWQ4MDE5OC1iNjcwLTQ5NGItYmVhNS0yYWUwYTE5NWUxNWIuanBn",
+   "duration": 277,
+   "views": 2,
+   "likes": 0,
+   "publishedAt": "2026-02-27T11:55:54.254Z",
+   "tags": [],
+   "channel": "Brian FLE/FLS",
+   "host": "tube-cycle-2.apps.education.fr"
+  },
+  {
+   "id": "e119eace-e2ec-47db-a9c9-a6382e86d326",
+   "title": "romani 2018 page 3",
+   "url": "https://tube-cycle-2.apps.education.fr/videos/watch/e119eace-e2ec-47db-a9c9-a6382e86d326",
+   "thumb": "https://sepiasearch.org/images-proxy/Pcr1U8S1r8mquWB50KHF_w/aHR0cHM6Ly90dWJlLWN5Y2xlLTIuYXBwcy5lZHVjYXRpb24uZnIvbGF6eS1zdGF0aWMvdGh1bWJuYWlscy9hMGM5OTg0Zi01MmFmLTRlYzUtOWI0MC1kOThhNDgzYTc0NjkuanBn",
+   "duration": 170,
+   "views": 2,
+   "likes": 0,
+   "publishedAt": "2026-02-27T11:53:45.600Z",
+   "tags": [],
+   "channel": "Brian FLE/FLS",
+   "host": "tube-cycle-2.apps.education.fr"
+  },
+  {
+   "id": "f15726ed-f270-402e-a114-94c4ee3c2834",
+   "title": "romani 2018 page 2",
+   "url": "https://tube-cycle-2.apps.education.fr/videos/watch/f15726ed-f270-402e-a114-94c4ee3c2834",
+   "thumb": "https://sepiasearch.org/images-proxy/oXpjSqSe7nDuFy0DY1ihLw/aHR0cHM6Ly90dWJlLWN5Y2xlLTIuYXBwcy5lZHVjYXRpb24uZnIvbGF6eS1zdGF0aWMvdGh1bWJuYWlscy9kMGJlOWM0ZC1iZDg2LTQzYzktYTJhNC01OTFkN2QxYTNmM2UuanBn",
+   "duration": 193,
+   "views": 3,
+   "likes": 0,
+   "publishedAt": "2026-02-27T11:50:30.051Z",
+   "tags": [],
+   "channel": "Brian FLE/FLS",
+   "host": "tube-cycle-2.apps.education.fr"
   }
  ],
  "popular": [
@@ -588,32 +588,6 @@
    "host": "videos.trom.tf"
   },
   {
-   "id": "9f59bc6d-d223-4911-89c7-d8b86bf6255a",
-   "title": "Cancerul nu este o boală, ci un simptom – Dr. Leonard Coldwell",
-   "url": "https://clip.place/videos/watch/9f59bc6d-d223-4911-89c7-d8b86bf6255a",
-   "thumb": "https://clip.place/lazy-static/thumbnails/8347a593-2bdf-4cdb-b906-3c438e5744d6.jpg",
-   "duration": 273,
-   "views": 9,
-   "likes": 0,
-   "publishedAt": "2026-11-13T00:26:17.911Z",
-   "tags": [],
-   "channel": "Nicolae Fericitu",
-   "host": "clip.place"
-  },
-  {
-   "id": "49699693-ab21-4fdc-89bf-01668c27cef6",
-   "title": "Dr. Peter Glidden: Ce s-ar întâmpla cu sistemul medical actual dacă s-ar produce o schimbare reală?",
-   "url": "https://clip.place/videos/watch/49699693-ab21-4fdc-89bf-01668c27cef6",
-   "thumb": "https://clip.place/lazy-static/thumbnails/806a309f-dd21-4a40-be21-b8b57ff8b293.jpg",
-   "duration": 439,
-   "views": 8,
-   "likes": 0,
-   "publishedAt": "2026-11-17T19:06:52.887Z",
-   "tags": [],
-   "channel": "Nicolae Fericitu",
-   "host": "clip.place"
-  },
-  {
    "id": "3d25072a-2383-4499-9d91-a98548e357b5",
    "title": "roumain",
    "url": "https://tube-numerique-educatif.apps.education.fr/videos/watch/3d25072a-2383-4499-9d91-a98548e357b5",
@@ -625,6 +599,32 @@
    "tags": [],
    "channel": "Main soniaremaud channel",
    "host": "tube-numerique-educatif.apps.education.fr"
+  },
+  {
+   "id": "1d11a64c-97a9-4466-a6a7-9a41b1d8bad5",
+   "title": "Snops - Sam - Boh - Bul - Tajfl - Ve - Roz - Podjuna - Zila - Rock",
+   "url": "https://makertube.net/videos/watch/1d11a64c-97a9-4466-a6a7-9a41b1d8bad5",
+   "thumb": "https://sepiasearch.org/images-proxy/bwkE1rmRPQSCFH641qL4wg/aHR0cHM6Ly9tYWtlcnR1YmUubmV0L2xhenktc3RhdGljL3RodW1ibmFpbHMvNzQ0MWZmN2MtMDZmOC00YTc2LWEyN2MtYmE2MmMwZTQyMWExLmpwZw",
+   "duration": 396,
+   "views": 3,
+   "likes": 0,
+   "publishedAt": "2026-05-16T12:44:14.689Z",
+   "tags": [],
+   "channel": "VIŽE ZA LAJNE IN HARMONIJ (2000-2014) audio",
+   "host": "makertube.net"
+  },
+  {
+   "id": "f15726ed-f270-402e-a114-94c4ee3c2834",
+   "title": "romani 2018 page 2",
+   "url": "https://tube-cycle-2.apps.education.fr/videos/watch/f15726ed-f270-402e-a114-94c4ee3c2834",
+   "thumb": "https://sepiasearch.org/images-proxy/oXpjSqSe7nDuFy0DY1ihLw/aHR0cHM6Ly90dWJlLWN5Y2xlLTIuYXBwcy5lZHVjYXRpb24uZnIvbGF6eS1zdGF0aWMvdGh1bWJuYWlscy9kMGJlOWM0ZC1iZDg2LTQzYzktYTJhNC01OTFkN2QxYTNmM2UuanBn",
+   "duration": 193,
+   "views": 3,
+   "likes": 0,
+   "publishedAt": "2026-02-27T11:50:30.051Z",
+   "tags": [],
+   "channel": "Brian FLE/FLS",
+   "host": "tube-cycle-2.apps.education.fr"
   }
  ],
  "errors": []
