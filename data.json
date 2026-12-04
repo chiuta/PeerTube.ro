@@ -2,26 +2,6 @@
  "schema": 2,
  "tags": [
   [
-   "colectiv",
-   2
-  ],
-  [
-   "comunitate",
-   2
-  ],
-  [
-   "impreuna",
-   2
-  ],
-  [
-   "solidaritate",
-   2
-  ],
-  [
-   "uniune",
-   2
-  ],
-  [
    "cruceainpustie",
    1
   ],
@@ -40,9 +20,49 @@
   [
    "sfantapetka",
    1
+  ],
+  [
+   "bališ",
+   1
+  ],
+  [
+   "medley",
+   1
+  ],
+  [
+   "rožpodjunazila",
+   1
+  ],
+  [
+   "sambohbultajflve",
+   1
+  ],
+  [
+   "unplugged",
+   1
+  ],
+  [
+   "colectiv",
+   1
+  ],
+  [
+   "comunitate",
+   1
+  ],
+  [
+   "impreuna",
+   1
+  ],
+  [
+   "solidaritate",
+   1
+  ],
+  [
+   "uniune",
+   1
   ]
  ],
- "generatedAt": "2026-12-03T07:22:39.907Z",
+ "generatedAt": "2026-12-04T07:57:01.853Z",
  "lang": "ro",
  "popularDays": 365,
  "instances": [
@@ -67,12 +87,22 @@
    "url": "https://makertube.net/"
   },
   {
+   "host": "peertube.wtf",
+   "name": "PeerTube.wtf",
+   "software": "PeerTube",
+   "version": "8.2.0",
+   "signup": "approval",
+   "roVideos": 19,
+   "up": true,
+   "url": "https://peertube.wtf/"
+  },
+  {
    "host": "utube.ro",
    "name": "UTube",
    "software": "PeerTube",
-   "version": "9.0.0-rc.1",
+   "version": "9.0.0",
    "signup": "closed",
-   "roVideos": 16,
+   "roVideos": 17,
    "up": true,
    "url": "https://utube.ro/"
   },
@@ -110,7 +140,7 @@
    "host": "peertube.mesnumeriques.fr",
    "name": "Mes Numériques",
    "software": "PeerTube",
-   "version": "8.3.2",
+   "version": "9.0.0",
    "signup": "open",
    "roVideos": 7,
    "up": true,
@@ -212,7 +242,7 @@
    "url": "https://tube.flokinet.is/videos/watch/84293c02-1b0c-45b7-8c79-9ce97fabdda7",
    "thumb": "https://sepiasearch.org/images-proxy/wZ9iIICL-LNJYIfVuv16Ng/dHViZS5mbG9raW5ldC5pcw/aHR0cHM6Ly90dWJlLmZsb2tpbmV0LmlzL2xhenktc3RhdGljL3RodW1ibmFpbHMvMDZjYTA5MTEtY2YyYS00Y2NhLWE0NDItOWFhZDdmOTFiNmMxLmpwZw",
    "duration": 3957,
-   "views": 3,
+   "views": 4,
    "likes": 4,
    "publishedAt": "2026-11-23T06:52:14.799Z",
    "tags": [],
@@ -303,7 +333,7 @@
    "url": "https://clip.place/videos/watch/c340b607-00d6-4898-95e2-06bc85f79a04",
    "thumb": "https://sepiasearch.org/images-proxy/AUTCQPCfsQFT7CVnUM8N2Q/Y2xpcC5wbGFjZQ/aHR0cHM6Ly9jbGlwLnBsYWNlL2xhenktc3RhdGljL3RodW1ibmFpbHMvNzhiZDU1NjItYmY2Yi00YmI1LTk5YzYtZmI0Zjk1MzAzODAyLmpwZw",
    "duration": 1296,
-   "views": 424,
+   "views": 436,
    "likes": 0,
    "publishedAt": "2026-11-01T11:32:55.574Z",
    "tags": [],
@@ -368,7 +398,7 @@
    "url": "https://clip.place/videos/watch/115fff90-ce17-4b74-96e1-58395c56f12d",
    "thumb": "https://sepiasearch.org/images-proxy/cukfiv6uI0yEPEc4KszHbg/Y2xpcC5wbGFjZQ/aHR0cHM6Ly9jbGlwLnBsYWNlL2xhenktc3RhdGljL3RodW1ibmFpbHMvNzI1Nzk2MzQtYThhOC00MTY4LWIxMWItMzU3MTI5ZTVkNTg4LmpwZw",
    "duration": 707,
-   "views": 457,
+   "views": 461,
    "likes": 0,
    "publishedAt": "2026-08-01T15:00:04.694Z",
    "tags": [],
@@ -415,6 +445,19 @@
    "host": "clip.place"
   },
   {
+   "id": "994803e9-6c10-43fd-ba13-cd97dd4ac862",
+   "title": "Seminee Suceava: caldura si eleganta pentru un camin primitor",
+   "url": "https://peertube.wtf/videos/watch/994803e9-6c10-43fd-ba13-cd97dd4ac862",
+   "thumb": "https://sepiasearch.org/images-proxy/bpvOQ9d2lzhunFfvecvXHQ/cGVlcnR1YmUud3Rm/aHR0cHM6Ly9wZWVydHViZS53dGYvbGF6eS1zdGF0aWMvdGh1bWJuYWlscy80NTdjMzA4OC1mZGZlLTQzOGMtODNhOC0zZTJmNGIwZTMwOTIuanBn",
+   "duration": 44,
+   "views": 1,
+   "likes": 0,
+   "publishedAt": "2026-05-27T06:36:02.527Z",
+   "tags": [],
+   "channel": "clipuri",
+   "host": "peertube.wtf"
+  },
+  {
    "id": "1d11a64c-97a9-4466-a6a7-9a41b1d8bad5",
    "title": "Snops - Sam - Boh - Bul - Tajfl - Ve - Roz - Podjuna - Zila - Rock",
    "url": "https://makertube.net/videos/watch/1d11a64c-97a9-4466-a6a7-9a41b1d8bad5",
@@ -423,7 +466,13 @@
    "views": 3,
    "likes": 0,
    "publishedAt": "2026-05-16T12:44:14.689Z",
-   "tags": [],
+   "tags": [
+    "bališ",
+    "medley",
+    "rožpodjunazila",
+    "sambohbultajflve",
+    "unplugged"
+   ],
    "channel": "VIŽE ZA LAJNE IN HARMONIJ (2000-2014) audio",
    "host": "makertube.net"
   },
@@ -452,25 +501,6 @@
    "tags": [],
    "channel": "clipuri",
    "host": "clip.place"
-  },
-  {
-   "id": "615ac92f-8ff0-42a7-b1c4-69a3f08490f2",
-   "title": "Ambasada pentru conexiune - S.O.S, apel la Umanitate",
-   "url": "https://videos.trom.tf/videos/watch/615ac92f-8ff0-42a7-b1c4-69a3f08490f2",
-   "thumb": "https://sepiasearch.org/images-proxy/5ZjMyt3Db6jBUgQ4H_Jmeg/dmlkZW9zLnRyb20udGY/aHR0cHM6Ly92aWRlb3MudHJvbS50Zi9sYXp5LXN0YXRpYy90aHVtYm5haWxzLzAyMDQ0ZGZlLTg0MTYtNDQ4NS05MzAyLTg1MTIyYzQ0ZDZjOS5qcGc",
-   "duration": 1617,
-   "views": 14,
-   "likes": 1,
-   "publishedAt": "2026-03-29T22:23:46.103Z",
-   "tags": [
-    "colectiv",
-    "comunitate",
-    "impreuna",
-    "solidaritate",
-    "uniune"
-   ],
-   "channel": "Embassy of Connection",
-   "host": "videos.trom.tf"
   }
  ],
  "popular": [
@@ -493,7 +523,7 @@
    "url": "https://clip.place/videos/watch/85090652-d90d-4348-8f0f-f812989a7a0a",
    "thumb": "https://sepiasearch.org/images-proxy/y9oVsHuouRrs3H0BMvatNQ/Y2xpcC5wbGFjZQ/aHR0cHM6Ly9jbGlwLnBsYWNlL2xhenktc3RhdGljL3RodW1ibmFpbHMvN2VkZGMxNjktYTI0ZC00ODM5LTk0YWYtMDY2YzQzMzA5OGNhLmpwZw",
    "duration": 1400,
-   "views": 958,
+   "views": 987,
    "likes": 0,
    "publishedAt": "2026-07-25T02:28:31.200Z",
    "tags": [],
@@ -506,7 +536,7 @@
    "url": "https://clip.place/videos/watch/115fff90-ce17-4b74-96e1-58395c56f12d",
    "thumb": "https://sepiasearch.org/images-proxy/cukfiv6uI0yEPEc4KszHbg/Y2xpcC5wbGFjZQ/aHR0cHM6Ly9jbGlwLnBsYWNlL2xhenktc3RhdGljL3RodW1ibmFpbHMvNzI1Nzk2MzQtYThhOC00MTY4LWIxMWItMzU3MTI5ZTVkNTg4LmpwZw",
    "duration": 707,
-   "views": 457,
+   "views": 461,
    "likes": 0,
    "publishedAt": "2026-08-01T15:00:04.694Z",
    "tags": [],
@@ -519,7 +549,7 @@
    "url": "https://tube.flokinet.is/videos/watch/84293c02-1b0c-45b7-8c79-9ce97fabdda7",
    "thumb": "https://sepiasearch.org/images-proxy/wZ9iIICL-LNJYIfVuv16Ng/dHViZS5mbG9raW5ldC5pcw/aHR0cHM6Ly90dWJlLmZsb2tpbmV0LmlzL2xhenktc3RhdGljL3RodW1ibmFpbHMvMDZjYTA5MTEtY2YyYS00Y2NhLWE0NDItOWFhZDdmOTFiNmMxLmpwZw",
    "duration": 3957,
-   "views": 3,
+   "views": 4,
    "likes": 4,
    "publishedAt": "2026-11-23T06:52:14.799Z",
    "tags": [],
