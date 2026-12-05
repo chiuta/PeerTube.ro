@@ -2,6 +2,26 @@
  "schema": 2,
  "tags": [
   [
+   "colectiv",
+   2
+  ],
+  [
+   "comunitate",
+   2
+  ],
+  [
+   "impreuna",
+   2
+  ],
+  [
+   "solidaritate",
+   2
+  ],
+  [
+   "uniune",
+   2
+  ],
+  [
    "cruceainpustie",
    1
   ],
@@ -20,29 +40,9 @@
   [
    "sfantapetka",
    1
-  ],
-  [
-   "colectiv",
-   1
-  ],
-  [
-   "comunitate",
-   1
-  ],
-  [
-   "impreuna",
-   1
-  ],
-  [
-   "solidaritate",
-   1
-  ],
-  [
-   "uniune",
-   1
   ]
  ],
- "generatedAt": "2026-12-05T07:46:58.786Z",
+ "generatedAt": "2026-12-05T20:30:41.782Z",
  "lang": "ro",
  "popularDays": 365,
  "instances": [
@@ -52,7 +52,7 @@
    "software": "PeerTube",
    "version": "8.3.2",
    "signup": "open",
-   "roVideos": 47,
+   "roVideos": 41,
    "up": true,
    "url": "https://clip.place/"
   },
@@ -62,7 +62,7 @@
    "software": "PeerTube",
    "version": "8.3.2",
    "signup": "approval",
-   "roVideos": 22,
+   "roVideos": 20,
    "up": true,
    "url": "https://makertube.net/"
   },
@@ -71,7 +71,7 @@
    "name": "PeerTube.wtf",
    "software": "PeerTube",
    "version": "8.2.0",
-   "signup": "approval",
+   "signup": "open",
    "roVideos": 19,
    "up": true,
    "url": "https://peertube.wtf/"
@@ -233,19 +233,6 @@
    "host": "clip.place"
   },
   {
-   "id": "49699693-ab21-4fdc-89bf-01668c27cef6",
-   "title": "Dr. Peter Glidden: Ce s-ar întâmpla cu sistemul medical actual dacă s-ar produce o schimbare reală?",
-   "url": "https://clip.place/videos/watch/49699693-ab21-4fdc-89bf-01668c27cef6",
-   "thumb": "https://clip.place/lazy-static/thumbnails/806a309f-dd21-4a40-be21-b8b57ff8b293.jpg",
-   "duration": 439,
-   "views": 8,
-   "likes": 0,
-   "publishedAt": "2026-11-17T19:06:52.887Z",
-   "tags": [],
-   "channel": "Nicolae Fericitu",
-   "host": "clip.place"
-  },
-  {
    "id": "5b367a30-0fa9-4b61-a670-a8419326276c",
    "title": "Voyager - Mesagerii spre stele 2D",
    "url": "https://videos.trom.tf/videos/watch/5b367a30-0fa9-4b61-a670-a8419326276c",
@@ -259,51 +246,12 @@
    "host": "videos.trom.tf"
   },
   {
-   "id": "2efa4e9a-d27d-4c79-bea4-fe2fc471e801",
-   "title": "Ce se află cu adevărat în vaccinuri: mercur, MSG, formaldehidă, aluminiu – adevărul șocant!",
-   "url": "https://clip.place/videos/watch/2efa4e9a-d27d-4c79-bea4-fe2fc471e801",
-   "thumb": "https://clip.place/lazy-static/thumbnails/347cf108-ea7f-4d2a-90e1-a4a02057b8d6.jpg",
-   "duration": 663,
-   "views": 13,
-   "likes": 0,
-   "publishedAt": "2026-11-15T07:07:00.171Z",
-   "tags": [],
-   "channel": "Nicolae Fericitu",
-   "host": "clip.place"
-  },
-  {
-   "id": "71342cfd-4967-497c-a3bd-400fcb4ca2e7",
-   "title": "Dr. Peter Glidden: În 97% din cazuri, chimioterapia nu funcționează",
-   "url": "https://clip.place/videos/watch/71342cfd-4967-497c-a3bd-400fcb4ca2e7",
-   "thumb": "https://clip.place/lazy-static/thumbnails/276d02d6-a370-4c73-b786-28105353b6af.jpg",
-   "duration": 319,
-   "views": 2,
-   "likes": 0,
-   "publishedAt": "2026-11-13T15:43:50.443Z",
-   "tags": [],
-   "channel": "Nicolae Fericitu",
-   "host": "clip.place"
-  },
-  {
-   "id": "9f59bc6d-d223-4911-89c7-d8b86bf6255a",
-   "title": "Cancerul nu este o boală, ci un simptom – Dr. Leonard Coldwell",
-   "url": "https://clip.place/videos/watch/9f59bc6d-d223-4911-89c7-d8b86bf6255a",
-   "thumb": "https://clip.place/lazy-static/thumbnails/8347a593-2bdf-4cdb-b906-3c438e5744d6.jpg",
-   "duration": 273,
-   "views": 9,
-   "likes": 0,
-   "publishedAt": "2026-11-13T00:26:17.911Z",
-   "tags": [],
-   "channel": "Nicolae Fericitu",
-   "host": "clip.place"
-  },
-  {
    "id": "c340b607-00d6-4898-95e2-06bc85f79a04",
    "title": "Death Note (Caietul morții) - Sezonul 1 Episodul 1 - RENAȘTERE (DUBLAT ÎN ROMÂNĂ)",
    "url": "https://clip.place/videos/watch/c340b607-00d6-4898-95e2-06bc85f79a04",
    "thumb": "https://sepiasearch.org/images-proxy/AUTCQPCfsQFT7CVnUM8N2Q/Y2xpcC5wbGFjZQ/aHR0cHM6Ly9jbGlwLnBsYWNlL2xhenktc3RhdGljL3RodW1ibmFpbHMvNzhiZDU1NjItYmY2Yi00YmI1LTk5YzYtZmI0Zjk1MzAzODAyLmpwZw",
    "duration": 1296,
-   "views": 443,
+   "views": 448,
    "likes": 0,
    "publishedAt": "2026-11-01T11:32:55.574Z",
    "tags": [],
@@ -368,7 +316,7 @@
    "url": "https://clip.place/videos/watch/115fff90-ce17-4b74-96e1-58395c56f12d",
    "thumb": "https://sepiasearch.org/images-proxy/cukfiv6uI0yEPEc4KszHbg/Y2xpcC5wbGFjZQ/aHR0cHM6Ly9jbGlwLnBsYWNlL2xhenktc3RhdGljL3RodW1ibmFpbHMvNzI1Nzk2MzQtYThhOC00MTY4LWIxMWItMzU3MTI5ZTVkNTg4LmpwZw",
    "duration": 707,
-   "views": 464,
+   "views": 467,
    "likes": 0,
    "publishedAt": "2026-08-01T15:00:04.694Z",
    "tags": [],
@@ -381,7 +329,7 @@
    "url": "https://clip.place/videos/watch/7ee48a7a-7fb0-4b95-b41c-510ea1cc1aee",
    "thumb": "https://sepiasearch.org/images-proxy/6aFyqSiQP6Jv3yTW9k-99A/Y2xpcC5wbGFjZQ/aHR0cHM6Ly9jbGlwLnBsYWNlL2xhenktc3RhdGljL3RodW1ibmFpbHMvMjBkY2RiMTItOTJlMS00YmRkLWFkY2EtYWJiNTE0Mjk0ZGY0LmpwZw",
    "duration": 1411,
-   "views": 9,
+   "views": 10,
    "likes": 0,
    "publishedAt": "2026-07-25T03:02:03.118Z",
    "tags": [],
@@ -465,6 +413,64 @@
    "tags": [],
    "channel": "clipuri",
    "host": "peertube.wtf"
+  },
+  {
+   "id": "615ac92f-8ff0-42a7-b1c4-69a3f08490f2",
+   "title": "Ambasada pentru conexiune - S.O.S, apel la Umanitate",
+   "url": "https://videos.trom.tf/videos/watch/615ac92f-8ff0-42a7-b1c4-69a3f08490f2",
+   "thumb": "https://sepiasearch.org/images-proxy/5ZjMyt3Db6jBUgQ4H_Jmeg/dmlkZW9zLnRyb20udGY/aHR0cHM6Ly92aWRlb3MudHJvbS50Zi9sYXp5LXN0YXRpYy90aHVtYm5haWxzLzAyMDQ0ZGZlLTg0MTYtNDQ4NS05MzAyLTg1MTIyYzQ0ZDZjOS5qcGc",
+   "duration": 1617,
+   "views": 14,
+   "likes": 1,
+   "publishedAt": "2026-03-29T22:23:46.103Z",
+   "tags": [
+    "colectiv",
+    "comunitate",
+    "impreuna",
+    "solidaritate",
+    "uniune"
+   ],
+   "channel": "Embassy of Connection",
+   "host": "videos.trom.tf"
+  },
+  {
+   "id": "ff907599-ec86-4062-9ea2-fb0b5e1a4a4e",
+   "title": "romani 2018page 6",
+   "url": "https://tube-cycle-2.apps.education.fr/videos/watch/ff907599-ec86-4062-9ea2-fb0b5e1a4a4e",
+   "thumb": "https://sepiasearch.org/images-proxy/QIC5Pxsl_ATHgH-07SmJvA/dHViZS1jeWNsZS0yLmFwcHMuZWR1Y2F0aW9uLmZy/aHR0cHM6Ly90dWJlLWN5Y2xlLTIuYXBwcy5lZHVjYXRpb24uZnIvbGF6eS1zdGF0aWMvdGh1bWJuYWlscy9iMWIzYTIxNy1jZTcwLTQ5NDQtOTYxMy01YWJkZWRmMjY2MDQuanBn",
+   "duration": 221,
+   "views": 1,
+   "likes": 0,
+   "publishedAt": "2026-02-27T11:56:57.521Z",
+   "tags": [],
+   "channel": "Brian FLE/FLS",
+   "host": "tube-cycle-2.apps.education.fr"
+  },
+  {
+   "id": "9860b8dd-603d-4c0e-8781-809659d88ad6",
+   "title": "romani 2018 page 5",
+   "url": "https://tube-cycle-2.apps.education.fr/videos/watch/9860b8dd-603d-4c0e-8781-809659d88ad6",
+   "thumb": "https://sepiasearch.org/images-proxy/QiMc6WYgSeyIMIkcx7-0Sg/dHViZS1jeWNsZS0yLmFwcHMuZWR1Y2F0aW9uLmZy/aHR0cHM6Ly90dWJlLWN5Y2xlLTIuYXBwcy5lZHVjYXRpb24uZnIvbGF6eS1zdGF0aWMvdGh1bWJuYWlscy9lZWQ4MDE5OC1iNjcwLTQ5NGItYmVhNS0yYWUwYTE5NWUxNWIuanBn",
+   "duration": 277,
+   "views": 2,
+   "likes": 0,
+   "publishedAt": "2026-02-27T11:55:54.254Z",
+   "tags": [],
+   "channel": "Brian FLE/FLS",
+   "host": "tube-cycle-2.apps.education.fr"
+  },
+  {
+   "id": "e119eace-e2ec-47db-a9c9-a6382e86d326",
+   "title": "romani 2018 page 3",
+   "url": "https://tube-cycle-2.apps.education.fr/videos/watch/e119eace-e2ec-47db-a9c9-a6382e86d326",
+   "thumb": "https://sepiasearch.org/images-proxy/0cnu-NeT4zb07rHdblWzWA/dHViZS1jeWNsZS0yLmFwcHMuZWR1Y2F0aW9uLmZy/aHR0cHM6Ly90dWJlLWN5Y2xlLTIuYXBwcy5lZHVjYXRpb24uZnIvbGF6eS1zdGF0aWMvdGh1bWJuYWlscy9hMGM5OTg0Zi01MmFmLTRlYzUtOWI0MC1kOThhNDgzYTc0NjkuanBn",
+   "duration": 170,
+   "views": 2,
+   "likes": 0,
+   "publishedAt": "2026-02-27T11:53:45.600Z",
+   "tags": [],
+   "channel": "Brian FLE/FLS",
+   "host": "tube-cycle-2.apps.education.fr"
   }
  ],
  "popular": [
@@ -487,7 +493,7 @@
    "url": "https://clip.place/videos/watch/85090652-d90d-4348-8f0f-f812989a7a0a",
    "thumb": "https://sepiasearch.org/images-proxy/y9oVsHuouRrs3H0BMvatNQ/Y2xpcC5wbGFjZQ/aHR0cHM6Ly9jbGlwLnBsYWNlL2xhenktc3RhdGljL3RodW1ibmFpbHMvN2VkZGMxNjktYTI0ZC00ODM5LTk0YWYtMDY2YzQzMzA5OGNhLmpwZw",
    "duration": 1400,
-   "views": 1003,
+   "views": 1016,
    "likes": 0,
    "publishedAt": "2026-07-25T02:28:31.200Z",
    "tags": [],
@@ -500,7 +506,7 @@
    "url": "https://clip.place/videos/watch/115fff90-ce17-4b74-96e1-58395c56f12d",
    "thumb": "https://sepiasearch.org/images-proxy/cukfiv6uI0yEPEc4KszHbg/Y2xpcC5wbGFjZQ/aHR0cHM6Ly9jbGlwLnBsYWNlL2xhenktc3RhdGljL3RodW1ibmFpbHMvNzI1Nzk2MzQtYThhOC00MTY4LWIxMWItMzU3MTI5ZTVkNTg4LmpwZw",
    "duration": 707,
-   "views": 464,
+   "views": 467,
    "likes": 0,
    "publishedAt": "2026-08-01T15:00:04.694Z",
    "tags": [],
@@ -566,19 +572,6 @@
    "host": "videos.trom.tf"
   },
   {
-   "id": "2efa4e9a-d27d-4c79-bea4-fe2fc471e801",
-   "title": "Ce se află cu adevărat în vaccinuri: mercur, MSG, formaldehidă, aluminiu – adevărul șocant!",
-   "url": "https://clip.place/videos/watch/2efa4e9a-d27d-4c79-bea4-fe2fc471e801",
-   "thumb": "https://clip.place/lazy-static/thumbnails/347cf108-ea7f-4d2a-90e1-a4a02057b8d6.jpg",
-   "duration": 663,
-   "views": 13,
-   "likes": 0,
-   "publishedAt": "2026-11-15T07:07:00.171Z",
-   "tags": [],
-   "channel": "Nicolae Fericitu",
-   "host": "clip.place"
-  },
-  {
    "id": "5b367a30-0fa9-4b61-a670-a8419326276c",
    "title": "Voyager - Mesagerii spre stele 2D",
    "url": "https://videos.trom.tf/videos/watch/5b367a30-0fa9-4b61-a670-a8419326276c",
@@ -592,32 +585,6 @@
    "host": "videos.trom.tf"
   },
   {
-   "id": "9f59bc6d-d223-4911-89c7-d8b86bf6255a",
-   "title": "Cancerul nu este o boală, ci un simptom – Dr. Leonard Coldwell",
-   "url": "https://clip.place/videos/watch/9f59bc6d-d223-4911-89c7-d8b86bf6255a",
-   "thumb": "https://clip.place/lazy-static/thumbnails/8347a593-2bdf-4cdb-b906-3c438e5744d6.jpg",
-   "duration": 273,
-   "views": 9,
-   "likes": 0,
-   "publishedAt": "2026-11-13T00:26:17.911Z",
-   "tags": [],
-   "channel": "Nicolae Fericitu",
-   "host": "clip.place"
-  },
-  {
-   "id": "49699693-ab21-4fdc-89bf-01668c27cef6",
-   "title": "Dr. Peter Glidden: Ce s-ar întâmpla cu sistemul medical actual dacă s-ar produce o schimbare reală?",
-   "url": "https://clip.place/videos/watch/49699693-ab21-4fdc-89bf-01668c27cef6",
-   "thumb": "https://clip.place/lazy-static/thumbnails/806a309f-dd21-4a40-be21-b8b57ff8b293.jpg",
-   "duration": 439,
-   "views": 8,
-   "likes": 0,
-   "publishedAt": "2026-11-17T19:06:52.887Z",
-   "tags": [],
-   "channel": "Nicolae Fericitu",
-   "host": "clip.place"
-  },
-  {
    "id": "3d25072a-2383-4499-9d91-a98548e357b5",
    "title": "roumain",
    "url": "https://tube-numerique-educatif.apps.education.fr/videos/watch/3d25072a-2383-4499-9d91-a98548e357b5",
@@ -629,6 +596,45 @@
    "tags": [],
    "channel": "Main soniaremaud channel",
    "host": "tube-numerique-educatif.apps.education.fr"
+  },
+  {
+   "id": "f15726ed-f270-402e-a114-94c4ee3c2834",
+   "title": "romani 2018 page 2",
+   "url": "https://tube-cycle-2.apps.education.fr/videos/watch/f15726ed-f270-402e-a114-94c4ee3c2834",
+   "thumb": "https://sepiasearch.org/images-proxy/N3nemt5oITLPiqzW-tAcsg/dHViZS1jeWNsZS0yLmFwcHMuZWR1Y2F0aW9uLmZy/aHR0cHM6Ly90dWJlLWN5Y2xlLTIuYXBwcy5lZHVjYXRpb24uZnIvbGF6eS1zdGF0aWMvdGh1bWJuYWlscy9kMGJlOWM0ZC1iZDg2LTQzYzktYTJhNC01OTFkN2QxYTNmM2UuanBn",
+   "duration": 193,
+   "views": 3,
+   "likes": 0,
+   "publishedAt": "2026-02-27T11:50:30.051Z",
+   "tags": [],
+   "channel": "Brian FLE/FLS",
+   "host": "tube-cycle-2.apps.education.fr"
+  },
+  {
+   "id": "4cb0603c-97d4-40ce-a8bb-17ff171bc067",
+   "title": "Rame ochelari Suceava: ghidul complet pentru alegerea stilului si confortului",
+   "url": "https://peertube.wtf/videos/watch/4cb0603c-97d4-40ce-a8bb-17ff171bc067",
+   "thumb": "https://sepiasearch.org/images-proxy/zjdl9LaNThuCGIV8K-QraA/cGVlcnR1YmUud3Rm/aHR0cHM6Ly9wZWVydHViZS53dGYvbGF6eS1zdGF0aWMvdGh1bWJuYWlscy83OTk4YWZhMi04Y2U3LTQxNTgtYWI1MC1mNDlkYjIxMjAzMmUuanBn",
+   "duration": 35,
+   "views": 3,
+   "likes": 0,
+   "publishedAt": "2025-12-28T14:27:11.890Z",
+   "tags": [],
+   "channel": "clipuri",
+   "host": "peertube.wtf"
+  },
+  {
+   "id": "03ac4530-5a4d-4cec-8527-abd71fabdf83",
+   "title": "Distribuitoare pneumatice: inima sistemelor de automatizare industriala",
+   "url": "https://clip.place/videos/watch/03ac4530-5a4d-4cec-8527-abd71fabdf83",
+   "thumb": "https://sepiasearch.org/images-proxy/p7CpxXhIYzojrARE8yd_lw/Y2xpcC5wbGFjZQ/aHR0cHM6Ly9jbGlwLnBsYWNlL2xhenktc3RhdGljL3RodW1ibmFpbHMvYmZmMjU4OTAtNmE2ZS00Mjg2LWIzZmEtZTAwMDUxOWQwY2IzLmpwZw",
+   "duration": 35,
+   "views": 3,
+   "likes": 0,
+   "publishedAt": "2025-12-28T14:25:32.429Z",
+   "tags": [],
+   "channel": "clipuri",
+   "host": "clip.place"
   }
  ],
  "errors": []
