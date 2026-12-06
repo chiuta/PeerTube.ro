@@ -42,7 +42,7 @@
    1
   ]
  ],
- "generatedAt": "2026-12-06T07:34:39.793Z",
+ "generatedAt": "2026-12-06T20:32:07.982Z",
  "lang": "ro",
  "popularDays": 365,
  "instances": [
@@ -50,7 +50,7 @@
    "host": "clip.place",
    "name": "clip.place",
    "software": "PeerTube",
-   "version": "8.3.2",
+   "version": "9.0.0",
    "signup": "open",
    "roVideos": 47,
    "up": true,
@@ -115,16 +115,6 @@
    "roVideos": 8,
    "up": true,
    "url": "https://exode.me/"
-  },
-  {
-   "host": "peertube.mesnumeriques.fr",
-   "name": "Mes Numériques",
-   "software": "PeerTube",
-   "version": "9.0.0",
-   "signup": "open",
-   "roVideos": 7,
-   "up": true,
-   "url": "https://peertube.mesnumeriques.fr/"
   },
   {
    "host": "videos.trom.tf",
@@ -235,7 +225,7 @@
    "url": "https://clip.place/videos/watch/2c998548-5777-4230-8d3a-4cbde9492496",
    "thumb": "https://sepiasearch.org/images-proxy/9HJkVdNLrVSRotDPSMcdgg/Y2xpcC5wbGFjZQ/aHR0cHM6Ly9jbGlwLnBsYWNlL2xhenktc3RhdGljL3RodW1ibmFpbHMvYWFhZWM3YWEtNjE5OS00ZjE1LTkzY2MtMGUxM2RmMzFkNDhjLnBuZw",
    "duration": 1488,
-   "views": 104,
+   "views": 105,
    "likes": 0,
    "publishedAt": "2026-11-18T16:17:31.374Z",
    "tags": [],
@@ -308,12 +298,38 @@
    "host": "clip.place"
   },
   {
+   "id": "74f3de23-a913-4499-85f4-1c365096bde0",
+   "title": "Dr. Michael Farley: Adevărul nespuns despre chimioterapie și radioterapie",
+   "url": "https://peertube.watch/videos/watch/74f3de23-a913-4499-85f4-1c365096bde0",
+   "thumb": "https://sepiasearch.org/images-proxy/Puwd_BQX7MS4gCJ9t3StXg/cGVlcnR1YmUud2F0Y2g/aHR0cHM6Ly9wZWVydHViZS53YXRjaC9sYXp5LXN0YXRpYy90aHVtYm5haWxzLzllODU3ODEwLTFhYTktNGE0My04MzM4LWUxZjBmYTBhZTUzOS5qcGc",
+   "duration": 202,
+   "views": 7,
+   "likes": 0,
+   "publishedAt": "2026-11-07T07:45:52.141Z",
+   "tags": [],
+   "channel": "NicolaeFericitu",
+   "host": "peertube.watch"
+  },
+  {
+   "id": "0901a3ab-310f-42de-8cf1-0516e16071d0",
+   "title": "Dr. Meryl Nass și Dr. Paul Marik: Istoricul și profilul toxicologic al ivermectinei",
+   "url": "https://peertube.watch/videos/watch/0901a3ab-310f-42de-8cf1-0516e16071d0",
+   "thumb": "https://sepiasearch.org/images-proxy/lyVkUZKooMY1gXAGKG55_A/cGVlcnR1YmUud2F0Y2g/aHR0cHM6Ly9wZWVydHViZS53YXRjaC9sYXp5LXN0YXRpYy90aHVtYm5haWxzLzlhZDcwNGM1LTVmNGEtNGQ1ZC04ZTI0LWJiMWJhYWZjYzRlYy5qcGc",
+   "duration": 124,
+   "views": 6,
+   "likes": 0,
+   "publishedAt": "2026-11-07T00:28:28.473Z",
+   "tags": [],
+   "channel": "NicolaeFericitu",
+   "host": "peertube.watch"
+  },
+  {
    "id": "c340b607-00d6-4898-95e2-06bc85f79a04",
    "title": "Death Note (Caietul morții) - Sezonul 1 Episodul 1 - RENAȘTERE (DUBLAT ÎN ROMÂNĂ)",
    "url": "https://clip.place/videos/watch/c340b607-00d6-4898-95e2-06bc85f79a04",
    "thumb": "https://sepiasearch.org/images-proxy/AUTCQPCfsQFT7CVnUM8N2Q/Y2xpcC5wbGFjZQ/aHR0cHM6Ly9jbGlwLnBsYWNlL2xhenktc3RhdGljL3RodW1ibmFpbHMvNzhiZDU1NjItYmY2Yi00YmI1LTk5YzYtZmI0Zjk1MzAzODAyLmpwZw",
    "duration": 1296,
-   "views": 448,
+   "views": 453,
    "likes": 0,
    "publishedAt": "2026-11-01T11:32:55.574Z",
    "tags": [],
@@ -378,7 +394,7 @@
    "url": "https://clip.place/videos/watch/115fff90-ce17-4b74-96e1-58395c56f12d",
    "thumb": "https://sepiasearch.org/images-proxy/cukfiv6uI0yEPEc4KszHbg/Y2xpcC5wbGFjZQ/aHR0cHM6Ly9jbGlwLnBsYWNlL2xhenktc3RhdGljL3RodW1ibmFpbHMvNzI1Nzk2MzQtYThhOC00MTY4LWIxMWItMzU3MTI5ZTVkNTg4LmpwZw",
    "duration": 707,
-   "views": 467,
+   "views": 468,
    "likes": 0,
    "publishedAt": "2026-08-01T15:00:04.694Z",
    "tags": [],
@@ -449,32 +465,6 @@
    "tags": [],
    "channel": "igt_video stream",
    "host": "video.anartist.org"
-  },
-  {
-   "id": "e7d2c93f-a0c5-4ccf-97c8-56c42af10527",
-   "title": "Aviz wgs 84 pentru proiecte sigure si conforme in constructii",
-   "url": "https://clip.place/videos/watch/e7d2c93f-a0c5-4ccf-97c8-56c42af10527",
-   "thumb": "https://sepiasearch.org/images-proxy/uxBLszQ5XkH4nVmP06koDw/Y2xpcC5wbGFjZQ/aHR0cHM6Ly9jbGlwLnBsYWNlL2xhenktc3RhdGljL3RodW1ibmFpbHMvMDgzNTczMWMtZWYwZS00MDJhLWE5YmYtNjIwODE4ZGQ0ZGQ4LmpwZw",
-   "duration": 47,
-   "views": 2,
-   "likes": 0,
-   "publishedAt": "2026-04-23T14:19:23.663Z",
-   "tags": [],
-   "channel": "clipuri",
-   "host": "clip.place"
-  },
-  {
-   "id": "6d4965b4-a627-446f-beec-3c6f9483ef48",
-   "title": "Semineu Romania pentru caldura si atmosfera autentica",
-   "url": "https://peertube.wtf/videos/watch/6d4965b4-a627-446f-beec-3c6f9483ef48",
-   "thumb": "https://sepiasearch.org/images-proxy/6rjhj_dxpoPtaZH-gSUtjQ/cGVlcnR1YmUud3Rm/aHR0cHM6Ly9wZWVydHViZS53dGYvbGF6eS1zdGF0aWMvdGh1bWJuYWlscy83ZjI0ZWNlMS05MmFlLTRhYmMtYWI4NS01MDhlYjc0MWI3MDAuanBn",
-   "duration": 35,
-   "views": 0,
-   "likes": 0,
-   "publishedAt": "2026-04-23T13:41:08.337Z",
-   "tags": [],
-   "channel": "clipuri",
-   "host": "peertube.wtf"
   }
  ],
  "popular": [
@@ -497,7 +487,7 @@
    "url": "https://clip.place/videos/watch/85090652-d90d-4348-8f0f-f812989a7a0a",
    "thumb": "https://sepiasearch.org/images-proxy/y9oVsHuouRrs3H0BMvatNQ/Y2xpcC5wbGFjZQ/aHR0cHM6Ly9jbGlwLnBsYWNlL2xhenktc3RhdGljL3RodW1ibmFpbHMvN2VkZGMxNjktYTI0ZC00ODM5LTk0YWYtMDY2YzQzMzA5OGNhLmpwZw",
    "duration": 1400,
-   "views": 1016,
+   "views": 1023,
    "likes": 0,
    "publishedAt": "2026-07-25T02:28:31.200Z",
    "tags": [],
@@ -510,7 +500,7 @@
    "url": "https://clip.place/videos/watch/115fff90-ce17-4b74-96e1-58395c56f12d",
    "thumb": "https://sepiasearch.org/images-proxy/cukfiv6uI0yEPEc4KszHbg/Y2xpcC5wbGFjZQ/aHR0cHM6Ly9jbGlwLnBsYWNlL2xhenktc3RhdGljL3RodW1ibmFpbHMvNzI1Nzk2MzQtYThhOC00MTY4LWIxMWItMzU3MTI5ZTVkNTg4LmpwZw",
    "duration": 707,
-   "views": 467,
+   "views": 468,
    "likes": 0,
    "publishedAt": "2026-08-01T15:00:04.694Z",
    "tags": [],
@@ -628,17 +618,17 @@
    "host": "clip.place"
   },
   {
-   "id": "3d25072a-2383-4499-9d91-a98548e357b5",
-   "title": "roumain",
-   "url": "https://tube-numerique-educatif.apps.education.fr/videos/watch/3d25072a-2383-4499-9d91-a98548e357b5",
-   "thumb": "https://sepiasearch.org/images-proxy/_NypUIQSSeJF4zwNxqjjwQ/dHViZS1udW1lcmlxdWUtZWR1Y2F0aWYuYXBwcy5lZHVjYXRpb24uZnI/aHR0cHM6Ly90dWJlLW51bWVyaXF1ZS1lZHVjYXRpZi5hcHBzLmVkdWNhdGlvbi5mci9sYXp5LXN0YXRpYy90aHVtYm5haWxzL2JjOGEzYTMwLTY1MWMtNGQyNy04YzQ2LWY1MzI2NmJmMzAyMC5qcGc",
-   "duration": 142,
-   "views": 6,
+   "id": "74f3de23-a913-4499-85f4-1c365096bde0",
+   "title": "Dr. Michael Farley: Adevărul nespuns despre chimioterapie și radioterapie",
+   "url": "https://peertube.watch/videos/watch/74f3de23-a913-4499-85f4-1c365096bde0",
+   "thumb": "https://sepiasearch.org/images-proxy/Puwd_BQX7MS4gCJ9t3StXg/cGVlcnR1YmUud2F0Y2g/aHR0cHM6Ly9wZWVydHViZS53YXRjaC9sYXp5LXN0YXRpYy90aHVtYm5haWxzLzllODU3ODEwLTFhYTktNGE0My04MzM4LWUxZjBmYTBhZTUzOS5qcGc",
+   "duration": 202,
+   "views": 7,
    "likes": 0,
-   "publishedAt": "2026-05-27T21:35:30.353Z",
+   "publishedAt": "2026-11-07T07:45:52.141Z",
    "tags": [],
-   "channel": "Main soniaremaud channel",
-   "host": "tube-numerique-educatif.apps.education.fr"
+   "channel": "NicolaeFericitu",
+   "host": "peertube.watch"
   }
  ],
  "errors": []
