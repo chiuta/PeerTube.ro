@@ -42,7 +42,7 @@
    1
   ]
  ],
- "generatedAt": "2026-12-06T20:32:07.982Z",
+ "generatedAt": "2026-12-07T08:13:30.861Z",
  "lang": "ro",
  "popularDays": 365,
  "instances": [
@@ -115,6 +115,16 @@
    "roVideos": 8,
    "up": true,
    "url": "https://exode.me/"
+  },
+  {
+   "host": "peertube.mesnumeriques.fr",
+   "name": "Mes Numériques",
+   "software": "PeerTube",
+   "version": "9.0.0",
+   "signup": "open",
+   "roVideos": 7,
+   "up": true,
+   "url": "https://peertube.mesnumeriques.fr/"
   },
   {
    "host": "videos.trom.tf",
