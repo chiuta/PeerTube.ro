@@ -22,7 +22,7 @@ peertube.ro е портал: на едно место ги собира функ
 
 ## Лиценца
 
-MIT · © Alexandru-Ionuț Chiuță (Alexio) · trade-free
+Apache-2.0 · © Alexandru-Ionuț Chiuță (Alexio) · trade-free
 
 _Верзија: 1.3 · Последно ажурирање: 2026-11-30_
 
