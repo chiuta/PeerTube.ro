@@ -22,7 +22,7 @@ peertube.ro је портал: на једном месту окупља рум�
 
 ## Лиценца
 
-MIT · © Alexio · trade-free
+Apache-2.0 · © Alexio · trade-free
 
 _Верзија: 1.3 · Последње ажурирање: 2026-11-30_
 
