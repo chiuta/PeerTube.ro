@@ -22,7 +22,7 @@ peertube.ro je portál: na jednom mieste zhromažďuje fungujúce rumunské inš
 
 ## Licencia
 
-MIT · © Alexandru-Ionuț Chiuță (Alexio) · trade-free
+Apache-2.0 · © Alexandru-Ionuț Chiuță (Alexio) · trade-free
 
 _Verzia: 1.3 · Posledná aktualizácia: 2026-11-30_
 
