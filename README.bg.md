@@ -22,7 +22,7 @@ peertube.ro е портал: той събира на едно място раб
 
 ## Лиценз
 
-MIT · © Alexio · trade-free
+Apache-2.0 · © Alexio · trade-free
 
 _Версия: 1.3 · Последна промяна: 2026-11-30_
 
