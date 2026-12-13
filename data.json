@@ -62,7 +62,7 @@
    1
   ]
  ],
- "generatedAt": "2026-12-12T09:35:47.424Z",
+ "generatedAt": "2026-12-13T04:27:39.333Z",
  "lang": "ro",
  "popularDays": 365,
  "instances": [
@@ -82,7 +82,7 @@
    "software": "PeerTube",
    "version": "8.3.2",
    "signup": "approval",
-   "roVideos": 20,
+   "roVideos": 22,
    "up": true,
    "url": "https://makertube.net/"
   },
@@ -147,17 +147,30 @@
    "url": "https://tube-cycle-2.apps.education.fr/"
   },
   {
-   "host": "bark.video",
-   "name": "Bark!",
+   "host": "peertube.watch",
+   "name": "PeerTube.watch",
    "software": "PeerTube",
-   "version": "8.3.2",
-   "signup": "closed",
-   "roVideos": 4,
+   "version": "9.0.0",
+   "signup": "open",
+   "roVideos": 3,
    "up": true,
-   "url": "https://bark.video/"
+   "url": "https://peertube.watch/"
   }
  ],
  "newest": [
+  {
+   "id": "7cbbb774-7201-49f4-bb91-fa53af20355a",
+   "title": "Justica Galactica",
+   "url": "https://peertube.watch/videos/watch/7cbbb774-7201-49f4-bb91-fa53af20355a",
+   "thumb": "",
+   "duration": 49,
+   "views": 1,
+   "likes": 0,
+   "publishedAt": "2026-12-13T01:16:51.535Z",
+   "tags": [],
+   "channel": "ALTNEWSPLUS",
+   "host": "peertube.watch"
+  },
   {
    "id": "a3bd6ca8-6f2b-4026-a0c9-c25b71674a68",
    "title": "☦️ FILM NOU: SFÂNTA CUVIOASĂ PARASCHEVA – CRUCEA ÎN PUSTIE | TRADUS DIN SÂRBĂ ÎN ROMÂNĂ",
@@ -474,19 +487,6 @@
    ],
    "channel": "Embassy of Connection",
    "host": "videos.trom.tf"
-  },
-  {
-   "id": "ff907599-ec86-4062-9ea2-fb0b5e1a4a4e",
-   "title": "romani 2018page 6",
-   "url": "https://tube-cycle-2.apps.education.fr/videos/watch/ff907599-ec86-4062-9ea2-fb0b5e1a4a4e",
-   "thumb": "https://sepiasearch.org/images-proxy/QIC5Pxsl_ATHgH-07SmJvA/dHViZS1jeWNsZS0yLmFwcHMuZWR1Y2F0aW9uLmZy/aHR0cHM6Ly90dWJlLWN5Y2xlLTIuYXBwcy5lZHVjYXRpb24uZnIvbGF6eS1zdGF0aWMvdGh1bWJuYWlscy9iMWIzYTIxNy1jZTcwLTQ5NDQtOTYxMy01YWJkZWRmMjY2MDQuanBn",
-   "duration": 221,
-   "views": 1,
-   "likes": 0,
-   "publishedAt": "2026-02-27T11:56:57.521Z",
-   "tags": [],
-   "channel": "Brian FLE/FLS",
-   "host": "tube-cycle-2.apps.education.fr"
   }
  ],
  "popular": [
@@ -496,7 +496,7 @@
    "url": "https://clip.place/videos/watch/e2ab2582-60c1-472a-8dc4-d0c92ea0567f",
    "thumb": "https://sepiasearch.org/images-proxy/A7CYN6ZPSGRnDhcr4KpJbg/Y2xpcC5wbGFjZQ/aHR0cHM6Ly9jbGlwLnBsYWNlL2xhenktc3RhdGljL3RodW1ibmFpbHMvYWRkOTQwYjktMGNiOC00MTYzLTk1MjgtNDFmYWJhY2I0ODFjLmpwZw",
    "duration": 1400,
-   "views": 2365,
+   "views": 2366,
    "likes": 0,
    "publishedAt": "2026-07-24T15:00:36.929Z",
    "tags": [],
@@ -509,7 +509,7 @@
    "url": "https://clip.place/videos/watch/85090652-d90d-4348-8f0f-f812989a7a0a",
    "thumb": "https://sepiasearch.org/images-proxy/y9oVsHuouRrs3H0BMvatNQ/Y2xpcC5wbGFjZQ/aHR0cHM6Ly9jbGlwLnBsYWNlL2xhenktc3RhdGljL3RodW1ibmFpbHMvN2VkZGMxNjktYTI0ZC00ODM5LTk0YWYtMDY2YzQzMzA5OGNhLmpwZw",
    "duration": 1400,
-   "views": 1077,
+   "views": 1084,
    "likes": 0,
    "publishedAt": "2026-07-25T02:28:31.200Z",
    "tags": [],
