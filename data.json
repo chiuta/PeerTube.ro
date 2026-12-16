@@ -60,9 +60,29 @@
   [
    "sfantapetka",
    1
+  ],
+  [
+   "bališ",
+   1
+  ],
+  [
+   "medley",
+   1
+  ],
+  [
+   "rožpodjunazila",
+   1
+  ],
+  [
+   "sambohbultajflve",
+   1
+  ],
+  [
+   "unplugged",
+   1
   ]
  ],
- "generatedAt": "2026-12-15T13:57:52.454Z",
+ "generatedAt": "2026-12-16T08:35:03.445Z",
  "lang": "ro",
  "popularDays": 365,
  "instances": [
@@ -82,19 +102,9 @@
    "software": "PeerTube",
    "version": "9.0.1",
    "signup": "approval",
-   "roVideos": 19,
+   "roVideos": 31,
    "up": true,
    "url": "https://makertube.net/"
-  },
-  {
-   "host": "peertube.wtf",
-   "name": "PeerTube.wtf",
-   "software": "PeerTube",
-   "version": "8.2.0",
-   "signup": "approval",
-   "roVideos": 19,
-   "up": true,
-   "url": "https://peertube.wtf/"
   },
   {
    "host": "utube.ro",
@@ -273,7 +283,7 @@
    "url": "https://clip.place/videos/watch/c340b607-00d6-4898-95e2-06bc85f79a04",
    "thumb": "https://sepiasearch.org/images-proxy/AUTCQPCfsQFT7CVnUM8N2Q/Y2xpcC5wbGFjZQ/aHR0cHM6Ly9jbGlwLnBsYWNlL2xhenktc3RhdGljL3RodW1ibmFpbHMvNzhiZDU1NjItYmY2Yi00YmI1LTk5YzYtZmI0Zjk1MzAzODAyLmpwZw",
    "duration": 1296,
-   "views": 485,
+   "views": 486,
    "likes": 0,
    "publishedAt": "2026-11-01T11:32:55.574Z",
    "tags": [],
@@ -312,7 +322,7 @@
    "url": "https://utube.ro/videos/watch/f1db472c-7abf-4a40-ae5c-fff3e4a13505",
    "thumb": "https://sepiasearch.org/images-proxy/9XQXnhG7dkX-qkczcR9UXQ/dXR1YmUucm8/aHR0cHM6Ly91dHViZS5yby9sYXp5LXN0YXRpYy90aHVtYm5haWxzLzA0ZDkwODIzLWZmODEtNGFhOC1hMTk0LWYwMDBhOWI0ZTllNS5qcGc",
    "duration": 439,
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "publishedAt": "2026-10-18T11:01:59.972Z",
    "tags": [],
@@ -385,17 +395,23 @@
    "host": "clip.place"
   },
   {
-   "id": "994803e9-6c10-43fd-ba13-cd97dd4ac862",
-   "title": "Seminee Suceava: caldura si eleganta pentru un camin primitor",
-   "url": "https://peertube.wtf/videos/watch/994803e9-6c10-43fd-ba13-cd97dd4ac862",
-   "thumb": "https://sepiasearch.org/images-proxy/bpvOQ9d2lzhunFfvecvXHQ/cGVlcnR1YmUud3Rm/aHR0cHM6Ly9wZWVydHViZS53dGYvbGF6eS1zdGF0aWMvdGh1bWJuYWlscy80NTdjMzA4OC1mZGZlLTQzOGMtODNhOC0zZTJmNGIwZTMwOTIuanBn",
-   "duration": 44,
-   "views": 1,
+   "id": "1d11a64c-97a9-4466-a6a7-9a41b1d8bad5",
+   "title": "Snops - Sam - Boh - Bul - Tajfl - Ve - Roz - Podjuna - Zila - Rock",
+   "url": "https://makertube.net/videos/watch/1d11a64c-97a9-4466-a6a7-9a41b1d8bad5",
+   "thumb": "https://sepiasearch.org/images-proxy/S73T7vBgF38Ule_5TAbbJg/bWFrZXJ0dWJlLm5ldA/aHR0cHM6Ly9tZWRpYS5tYWtlcnR1YmUubmV0L3RodW1ibmFpbHMvNzQ0MWZmN2MtMDZmOC00YTc2LWEyN2MtYmE2MmMwZTQyMWExLmpwZw",
+   "duration": 396,
+   "views": 3,
    "likes": 0,
-   "publishedAt": "2026-05-27T06:36:02.527Z",
-   "tags": [],
-   "channel": "clipuri",
-   "host": "peertube.wtf"
+   "publishedAt": "2026-05-16T12:44:14.689Z",
+   "tags": [
+    "bališ",
+    "medley",
+    "rožpodjunazila",
+    "sambohbultajflve",
+    "unplugged"
+   ],
+   "channel": "VIŽE ZA LAJNE IN HARMONIJ (2000-2014) audio",
+   "host": "makertube.net"
   },
   {
    "id": "20ea7bf2-fbd8-4a25-a657-b50f704be108",
@@ -422,19 +438,6 @@
    "tags": [],
    "channel": "clipuri",
    "host": "clip.place"
-  },
-  {
-   "id": "6d4965b4-a627-446f-beec-3c6f9483ef48",
-   "title": "Semineu Romania pentru caldura si atmosfera autentica",
-   "url": "https://peertube.wtf/videos/watch/6d4965b4-a627-446f-beec-3c6f9483ef48",
-   "thumb": "https://sepiasearch.org/images-proxy/6rjhj_dxpoPtaZH-gSUtjQ/cGVlcnR1YmUud3Rm/aHR0cHM6Ly9wZWVydHViZS53dGYvbGF6eS1zdGF0aWMvdGh1bWJuYWlscy83ZjI0ZWNlMS05MmFlLTRhYmMtYWI4NS01MDhlYjc0MWI3MDAuanBn",
-   "duration": 35,
-   "views": 0,
-   "likes": 0,
-   "publishedAt": "2026-04-23T13:41:08.337Z",
-   "tags": [],
-   "channel": "clipuri",
-   "host": "peertube.wtf"
   },
   {
    "id": "615ac92f-8ff0-42a7-b1c4-69a3f08490f2",
@@ -467,6 +470,19 @@
    "tags": [],
    "channel": "Brian FLE/FLS",
    "host": "tube-cycle-2.apps.education.fr"
+  },
+  {
+   "id": "9860b8dd-603d-4c0e-8781-809659d88ad6",
+   "title": "romani 2018 page 5",
+   "url": "https://tube-cycle-2.apps.education.fr/videos/watch/9860b8dd-603d-4c0e-8781-809659d88ad6",
+   "thumb": "https://sepiasearch.org/images-proxy/QiMc6WYgSeyIMIkcx7-0Sg/dHViZS1jeWNsZS0yLmFwcHMuZWR1Y2F0aW9uLmZy/aHR0cHM6Ly90dWJlLWN5Y2xlLTIuYXBwcy5lZHVjYXRpb24uZnIvbGF6eS1zdGF0aWMvdGh1bWJuYWlscy9lZWQ4MDE5OC1iNjcwLTQ5NGItYmVhNS0yYWUwYTE5NWUxNWIuanBn",
+   "duration": 277,
+   "views": 2,
+   "likes": 0,
+   "publishedAt": "2026-02-27T11:55:54.254Z",
+   "tags": [],
+   "channel": "Brian FLE/FLS",
+   "host": "tube-cycle-2.apps.education.fr"
   }
  ],
  "popular": [
@@ -489,7 +505,7 @@
    "url": "https://clip.place/videos/watch/85090652-d90d-4348-8f0f-f812989a7a0a",
    "thumb": "https://sepiasearch.org/images-proxy/y9oVsHuouRrs3H0BMvatNQ/Y2xpcC5wbGFjZQ/aHR0cHM6Ly9jbGlwLnBsYWNlL2xhenktc3RhdGljL3RodW1ibmFpbHMvN2VkZGMxNjktYTI0ZC00ODM5LTk0YWYtMDY2YzQzMzA5OGNhLmpwZw",
    "duration": 1400,
-   "views": 1099,
+   "views": 1103,
    "likes": 0,
    "publishedAt": "2026-07-25T02:28:31.200Z",
    "tags": [],
