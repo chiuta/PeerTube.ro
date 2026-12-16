@@ -60,29 +60,9 @@
   [
    "sfantapetka",
    1
-  ],
-  [
-   "bališ",
-   1
-  ],
-  [
-   "medley",
-   1
-  ],
-  [
-   "rožpodjunazila",
-   1
-  ],
-  [
-   "sambohbultajflve",
-   1
-  ],
-  [
-   "unplugged",
-   1
   ]
  ],
- "generatedAt": "2026-12-16T08:35:03.445Z",
+ "generatedAt": "2026-12-16T21:04:36.061Z",
  "lang": "ro",
  "popularDays": 365,
  "instances": [
@@ -102,7 +82,7 @@
    "software": "PeerTube",
    "version": "9.0.1",
    "signup": "approval",
-   "roVideos": 31,
+   "roVideos": 20,
    "up": true,
    "url": "https://makertube.net/"
   },
@@ -117,10 +97,20 @@
    "url": "https://utube.ro/"
   },
   {
+   "host": "tubedu.org",
+   "name": "TubEdu",
+   "software": "PeerTube",
+   "version": "9.0.1",
+   "signup": "approval",
+   "roVideos": 10,
+   "up": true,
+   "url": "https://tubedu.org/"
+  },
+  {
    "host": "exode.me",
    "name": "Exode 🎨",
    "software": "PeerTube",
-   "version": "9.0.0",
+   "version": "9.0.1",
    "signup": "approval",
    "roVideos": 8,
    "up": true,
@@ -140,7 +130,7 @@
    "host": "tube-cycle-2.apps.education.fr",
    "name": "Cycle-2 Éducatif",
    "software": "PeerTube",
-   "version": "8.3.2",
+   "version": "9.0.1",
    "signup": "closed",
    "roVideos": 5,
    "up": true,
@@ -348,7 +338,7 @@
    "url": "https://clip.place/videos/watch/115fff90-ce17-4b74-96e1-58395c56f12d",
    "thumb": "https://sepiasearch.org/images-proxy/cukfiv6uI0yEPEc4KszHbg/Y2xpcC5wbGFjZQ/aHR0cHM6Ly9jbGlwLnBsYWNlL2xhenktc3RhdGljL3RodW1ibmFpbHMvNzI1Nzk2MzQtYThhOC00MTY4LWIxMWItMzU3MTI5ZTVkNTg4LmpwZw",
    "duration": 707,
-   "views": 490,
+   "views": 491,
    "likes": 0,
    "publishedAt": "2026-08-01T15:00:04.694Z",
    "tags": [],
@@ -393,25 +383,6 @@
    "tags": [],
    "channel": "clipuri",
    "host": "clip.place"
-  },
-  {
-   "id": "1d11a64c-97a9-4466-a6a7-9a41b1d8bad5",
-   "title": "Snops - Sam - Boh - Bul - Tajfl - Ve - Roz - Podjuna - Zila - Rock",
-   "url": "https://makertube.net/videos/watch/1d11a64c-97a9-4466-a6a7-9a41b1d8bad5",
-   "thumb": "https://sepiasearch.org/images-proxy/S73T7vBgF38Ule_5TAbbJg/bWFrZXJ0dWJlLm5ldA/aHR0cHM6Ly9tZWRpYS5tYWtlcnR1YmUubmV0L3RodW1ibmFpbHMvNzQ0MWZmN2MtMDZmOC00YTc2LWEyN2MtYmE2MmMwZTQyMWExLmpwZw",
-   "duration": 396,
-   "views": 3,
-   "likes": 0,
-   "publishedAt": "2026-05-16T12:44:14.689Z",
-   "tags": [
-    "bališ",
-    "medley",
-    "rožpodjunazila",
-    "sambohbultajflve",
-    "unplugged"
-   ],
-   "channel": "VIŽE ZA LAJNE IN HARMONIJ (2000-2014) audio",
-   "host": "makertube.net"
   },
   {
    "id": "20ea7bf2-fbd8-4a25-a657-b50f704be108",
@@ -483,6 +454,19 @@
    "tags": [],
    "channel": "Brian FLE/FLS",
    "host": "tube-cycle-2.apps.education.fr"
+  },
+  {
+   "id": "e119eace-e2ec-47db-a9c9-a6382e86d326",
+   "title": "romani 2018 page 3",
+   "url": "https://tube-cycle-2.apps.education.fr/videos/watch/e119eace-e2ec-47db-a9c9-a6382e86d326",
+   "thumb": "https://sepiasearch.org/images-proxy/0cnu-NeT4zb07rHdblWzWA/dHViZS1jeWNsZS0yLmFwcHMuZWR1Y2F0aW9uLmZy/aHR0cHM6Ly90dWJlLWN5Y2xlLTIuYXBwcy5lZHVjYXRpb24uZnIvbGF6eS1zdGF0aWMvdGh1bWJuYWlscy9hMGM5OTg0Zi01MmFmLTRlYzUtOWI0MC1kOThhNDgzYTc0NjkuanBn",
+   "duration": 170,
+   "views": 2,
+   "likes": 0,
+   "publishedAt": "2026-02-27T11:53:45.600Z",
+   "tags": [],
+   "channel": "Brian FLE/FLS",
+   "host": "tube-cycle-2.apps.education.fr"
   }
  ],
  "popular": [
@@ -492,7 +476,7 @@
    "url": "https://clip.place/videos/watch/e2ab2582-60c1-472a-8dc4-d0c92ea0567f",
    "thumb": "https://sepiasearch.org/images-proxy/A7CYN6ZPSGRnDhcr4KpJbg/Y2xpcC5wbGFjZQ/aHR0cHM6Ly9jbGlwLnBsYWNlL2xhenktc3RhdGljL3RodW1ibmFpbHMvYWRkOTQwYjktMGNiOC00MTYzLTk1MjgtNDFmYWJhY2I0ODFjLmpwZw",
    "duration": 1400,
-   "views": 2369,
+   "views": 2370,
    "likes": 0,
    "publishedAt": "2026-07-24T15:00:36.929Z",
    "tags": [],
@@ -505,7 +489,7 @@
    "url": "https://clip.place/videos/watch/85090652-d90d-4348-8f0f-f812989a7a0a",
    "thumb": "https://sepiasearch.org/images-proxy/y9oVsHuouRrs3H0BMvatNQ/Y2xpcC5wbGFjZQ/aHR0cHM6Ly9jbGlwLnBsYWNlL2xhenktc3RhdGljL3RodW1ibmFpbHMvN2VkZGMxNjktYTI0ZC00ODM5LTk0YWYtMDY2YzQzMzA5OGNhLmpwZw",
    "duration": 1400,
-   "views": 1103,
+   "views": 1114,
    "likes": 0,
    "publishedAt": "2026-07-25T02:28:31.200Z",
    "tags": [],
@@ -518,7 +502,7 @@
    "url": "https://clip.place/videos/watch/115fff90-ce17-4b74-96e1-58395c56f12d",
    "thumb": "https://sepiasearch.org/images-proxy/cukfiv6uI0yEPEc4KszHbg/Y2xpcC5wbGFjZQ/aHR0cHM6Ly9jbGlwLnBsYWNlL2xhenktc3RhdGljL3RodW1ibmFpbHMvNzI1Nzk2MzQtYThhOC00MTY4LWIxMWItMzU3MTI5ZTVkNTg4LmpwZw",
    "duration": 707,
-   "views": 490,
+   "views": 491,
    "likes": 0,
    "publishedAt": "2026-08-01T15:00:04.694Z",
    "tags": [],
