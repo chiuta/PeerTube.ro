@@ -62,7 +62,7 @@
    1
   ]
  ],
- "generatedAt": "2026-12-18T05:24:25.866Z",
+ "generatedAt": "2026-12-18T12:46:26.622Z",
  "lang": "ro",
  "popularDays": 365,
  "instances": [
@@ -72,7 +72,7 @@
    "software": "PeerTube",
    "version": "9.0.1",
    "signup": "open",
-   "roVideos": 48,
+   "roVideos": 47,
    "up": true,
    "url": "https://clip.place/"
   },
@@ -138,19 +138,6 @@
   }
  ],
  "newest": [
-  {
-   "id": "c7bb7dc1-036c-4c42-a1cd-2880fbf03f64",
-   "title": "Tour Sa Pa Cát Cát Moana 4 tiếng: phao kart trượt núi rượu ngô",
-   "url": "https://clip.place/videos/watch/c7bb7dc1-036c-4c42-a1cd-2880fbf03f64",
-   "thumb": "",
-   "duration": 32,
-   "views": 0,
-   "likes": 0,
-   "publishedAt": "2026-12-18T04:29:45.723Z",
-   "tags": [],
-   "channel": "Tripmap",
-   "host": "clip.place"
-  },
   {
    "id": "a3bd6ca8-6f2b-4026-a0c9-c25b71674a68",
    "title": "☦️ FILM NOU: SFÂNTA CUVIOASĂ PARASCHEVA – CRUCEA ÎN PUSTIE | TRADUS DIN SÂRBĂ ÎN ROMÂNĂ",
@@ -464,6 +451,19 @@
    "views": 2,
    "likes": 0,
    "publishedAt": "2026-02-27T11:55:54.254Z",
+   "tags": [],
+   "channel": "Brian FLE/FLS",
+   "host": "tube-cycle-2.apps.education.fr"
+  },
+  {
+   "id": "e119eace-e2ec-47db-a9c9-a6382e86d326",
+   "title": "romani 2018 page 3",
+   "url": "https://tube-cycle-2.apps.education.fr/videos/watch/e119eace-e2ec-47db-a9c9-a6382e86d326",
+   "thumb": "https://sepiasearch.org/images-proxy/0cnu-NeT4zb07rHdblWzWA/dHViZS1jeWNsZS0yLmFwcHMuZWR1Y2F0aW9uLmZy/aHR0cHM6Ly90dWJlLWN5Y2xlLTIuYXBwcy5lZHVjYXRpb24uZnIvbGF6eS1zdGF0aWMvdGh1bWJuYWlscy9hMGM5OTg0Zi01MmFmLTRlYzUtOWI0MC1kOThhNDgzYTc0NjkuanBn",
+   "duration": 170,
+   "views": 2,
+   "likes": 0,
+   "publishedAt": "2026-02-27T11:53:45.600Z",
    "tags": [],
    "channel": "Brian FLE/FLS",
    "host": "tube-cycle-2.apps.education.fr"
