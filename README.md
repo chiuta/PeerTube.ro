@@ -25,3 +25,10 @@ The data (data.json) is rebuilt about every 6 hours by a GitHub Action (.github/
 Apache-2.0 · © Alexio · trade-free
 
 _Version: 1.3 · Last updated: 2026-11-30_
+
+## Quality and security
+
+- The page ships a strict `Content-Security-Policy` (`default-src 'none'`, inline scripts and styles only by SHA-256 hash, `form-action 'none'`, `object-src 'none'`).
+- No cookies and no `localStorage`/`sessionStorage` are used; there are no analytics, ads or third-party scripts.
+- The only network access beyond the site itself is reading public PeerTube instance data (and video thumbnails) when `data.json` is older than 24 hours.
+- Vulnerability reports: see [SECURITY.md](SECURITY.md) and `.well-known/security.txt`. Quality scores are in `quality.json`.
