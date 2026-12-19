@@ -1,5 +1,7 @@
 # Security policy
 
+**English** · [日本語](SECURITY.ja.md) · [한국어](SECURITY.ko.md) · [中文](SECURITY.zh.md)
+
 ## Reporting a vulnerability
 
 Please report security problems privately by e-mail to **alexio@trom.tf**
