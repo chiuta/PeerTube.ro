@@ -62,20 +62,10 @@
    1
   ]
  ],
- "generatedAt": "2026-12-20T05:01:32.805Z",
+ "generatedAt": "2026-12-20T12:18:58.195Z",
  "lang": "ro",
  "popularDays": 365,
  "instances": [
-  {
-   "host": "clip.place",
-   "name": "clip.place",
-   "software": "PeerTube",
-   "version": "9.0.1",
-   "signup": "open",
-   "roVideos": 47,
-   "up": true,
-   "url": "https://clip.place/"
-  },
   {
    "host": "makertube.net",
    "name": "MakerTube",
@@ -115,16 +105,6 @@
    "roVideos": 8,
    "up": true,
    "url": "https://exode.me/"
-  },
-  {
-   "host": "peertube.mesnumeriques.fr",
-   "name": "Mes Numériques",
-   "software": "PeerTube",
-   "version": "9.0.1",
-   "signup": "open",
-   "roVideos": 7,
-   "up": true,
-   "url": "https://peertube.mesnumeriques.fr/"
   },
   {
    "host": "videos.trom.tf",
