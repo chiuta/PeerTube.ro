@@ -94,7 +94,7 @@
    1
   ]
  ],
- "generatedAt": "2026-12-21T05:41:44.767Z",
+ "generatedAt": "2026-12-21T15:23:18.813Z",
  "lang": "ro",
  "popularDays": 365,
  "instances": [
@@ -139,16 +139,6 @@
    "url": "https://exode.me/"
   },
   {
-   "host": "peertube.mesnumeriques.fr",
-   "name": "Mes Numériques",
-   "software": "PeerTube",
-   "version": "9.0.1",
-   "signup": "open",
-   "roVideos": 7,
-   "up": true,
-   "url": "https://peertube.mesnumeriques.fr/"
-  },
-  {
    "host": "videos.trom.tf",
    "name": "videos.trom.tf",
    "software": "PeerTube",
@@ -174,12 +164,38 @@
    "software": "PeerTube",
    "version": "9.0.1",
    "signup": "open",
-   "roVideos": 3,
+   "roVideos": 5,
    "up": true,
    "url": "https://peertube.watch/"
   }
  ],
  "newest": [
+  {
+   "id": "aa22f116-0165-4a50-942b-33a5f205c666",
+   "title": "Yu-Gi-Oh! Duel Monsters – Episodul 2 (Dublat în Română)",
+   "url": "https://peertube.watch/videos/watch/aa22f116-0165-4a50-942b-33a5f205c666",
+   "thumb": "",
+   "duration": 1194,
+   "views": 5,
+   "likes": 0,
+   "publishedAt": "2026-12-21T11:07:48.918Z",
+   "tags": [],
+   "channel": "Portalul Timpului RODUBBED",
+   "host": "peertube.watch"
+  },
+  {
+   "id": "fd3ee679-0ffc-468d-93fb-ebc32c389a37",
+   "title": "Yu-Gi-Oh! Duel Monsters – Episodul 1 | Dublat în Română",
+   "url": "https://peertube.watch/videos/watch/fd3ee679-0ffc-468d-93fb-ebc32c389a37",
+   "thumb": "",
+   "duration": 1173,
+   "views": 11,
+   "likes": 1,
+   "publishedAt": "2026-12-21T10:55:36.582Z",
+   "tags": [],
+   "channel": "Portalul Timpului RODUBBED",
+   "host": "peertube.watch"
+  },
   {
    "id": "20dc356b-b20c-4121-a3f4-4389b8b353e3",
    "title": "Yu-Gi-Oh! Duel Monsters – Episodul 1 | Dublat în Română",
@@ -493,32 +509,6 @@
    "tags": [],
    "channel": "Polo Europeo della Conoscenza",
    "host": "tubedu.org"
-  },
-  {
-   "id": "accd4d5f-71b6-401c-9586-44e4e230c09d",
-   "title": "Art For Autism - Virtual Stories Library - interviu cu Mihaela Grasu",
-   "url": "https://tubedu.org/videos/watch/accd4d5f-71b6-401c-9586-44e4e230c09d",
-   "thumb": "https://sepiasearch.org/images-proxy/F1TXnoV_KzQwRKSICJxcrQ/dHViZWR1Lm9yZw/aHR0cHM6Ly90dWJlZHUub3JnL2xhenktc3RhdGljL3RodW1ibmFpbHMvMDI3NDhmYzYtZmU0Yy00NGFlLWJmMmEtNmVlODM2NzRiNTc2LmpwZw",
-   "duration": 115,
-   "views": 0,
-   "likes": 0,
-   "publishedAt": "2025-09-20T15:20:22.104Z",
-   "tags": [],
-   "channel": "Polo Europeo della Conoscenza",
-   "host": "tubedu.org"
-  },
-  {
-   "id": "d78ee78e-33c1-4ef4-b816-1c37bf6dd00e",
-   "title": "Art For Autism - Virtual Stories Library - interviu cu Lavinia Aradoaie",
-   "url": "https://tubedu.org/videos/watch/d78ee78e-33c1-4ef4-b816-1c37bf6dd00e",
-   "thumb": "https://sepiasearch.org/images-proxy/ia0QajhDM9-QDalM3TmX6Q/dHViZWR1Lm9yZw/aHR0cHM6Ly90dWJlZHUub3JnL2xhenktc3RhdGljL3RodW1ibmFpbHMvMTlmOWE4OWUtYWJkMC00ZDYwLThjYmQtMWNjYjIxOTYxMjhkLmpwZw",
-   "duration": 177,
-   "views": 7,
-   "likes": 0,
-   "publishedAt": "2025-09-20T15:15:37.373Z",
-   "tags": [],
-   "channel": "Polo Europeo della Conoscenza",
-   "host": "tubedu.org"
   }
  ],
  "popular": [
@@ -540,6 +530,19 @@
    ],
    "channel": "Embassy of Connection",
    "host": "videos.trom.tf"
+  },
+  {
+   "id": "fd3ee679-0ffc-468d-93fb-ebc32c389a37",
+   "title": "Yu-Gi-Oh! Duel Monsters – Episodul 1 | Dublat în Română",
+   "url": "https://peertube.watch/videos/watch/fd3ee679-0ffc-468d-93fb-ebc32c389a37",
+   "thumb": "",
+   "duration": 1173,
+   "views": 11,
+   "likes": 1,
+   "publishedAt": "2026-12-21T10:55:36.582Z",
+   "tags": [],
+   "channel": "Portalul Timpului RODUBBED",
+   "host": "peertube.watch"
   },
   {
    "id": "20dc356b-b20c-4121-a3f4-4389b8b353e3",
@@ -613,6 +616,19 @@
    "host": "tube-numerique-educatif.apps.education.fr"
   },
   {
+   "id": "aa22f116-0165-4a50-942b-33a5f205c666",
+   "title": "Yu-Gi-Oh! Duel Monsters – Episodul 2 (Dublat în Română)",
+   "url": "https://peertube.watch/videos/watch/aa22f116-0165-4a50-942b-33a5f205c666",
+   "thumb": "",
+   "duration": 1194,
+   "views": 5,
+   "likes": 0,
+   "publishedAt": "2026-12-21T11:07:48.918Z",
+   "tags": [],
+   "channel": "Portalul Timpului RODUBBED",
+   "host": "peertube.watch"
+  },
+  {
    "id": "f15726ed-f270-402e-a114-94c4ee3c2834",
    "title": "romani 2018 page 2",
    "url": "https://tube-cycle-2.apps.education.fr/videos/watch/f15726ed-f270-402e-a114-94c4ee3c2834",
@@ -669,32 +685,6 @@
    "tags": [],
    "channel": "Brian FLE/FLS",
    "host": "tube-cycle-2.apps.education.fr"
-  },
-  {
-   "id": "e119eace-e2ec-47db-a9c9-a6382e86d326",
-   "title": "romani 2018 page 3",
-   "url": "https://tube-cycle-2.apps.education.fr/videos/watch/e119eace-e2ec-47db-a9c9-a6382e86d326",
-   "thumb": "https://sepiasearch.org/images-proxy/0cnu-NeT4zb07rHdblWzWA/dHViZS1jeWNsZS0yLmFwcHMuZWR1Y2F0aW9uLmZy/aHR0cHM6Ly90dWJlLWN5Y2xlLTIuYXBwcy5lZHVjYXRpb24uZnIvbGF6eS1zdGF0aWMvdGh1bWJuYWlscy9hMGM5OTg0Zi01MmFmLTRlYzUtOWI0MC1kOThhNDgzYTc0NjkuanBn",
-   "duration": 170,
-   "views": 2,
-   "likes": 0,
-   "publishedAt": "2026-02-27T11:53:45.600Z",
-   "tags": [],
-   "channel": "Brian FLE/FLS",
-   "host": "tube-cycle-2.apps.education.fr"
-  },
-  {
-   "id": "028568e3-6d2c-4647-816a-a6794b6e2fe8",
-   "title": "Matacabras RC prin Europa",
-   "url": "https://utube.ro/videos/watch/028568e3-6d2c-4647-816a-a6794b6e2fe8",
-   "thumb": "https://utube.ro/lazy-static/thumbnails/212c623a-73ec-4641-a9e4-ce4ac10ff540.jpg",
-   "duration": 2098,
-   "views": 2,
-   "likes": 0,
-   "publishedAt": "2026-10-18T12:09:53.570Z",
-   "tags": [],
-   "channel": "Matacabras R.C.",
-   "host": "utube.ro"
   }
  ],
  "errors": []
