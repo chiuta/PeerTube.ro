@@ -94,7 +94,7 @@
    1
   ]
  ],
- "generatedAt": "2026-12-21T15:23:18.813Z",
+ "generatedAt": "2026-12-22T00:36:58.218Z",
  "lang": "ro",
  "popularDays": 365,
  "instances": [
@@ -104,7 +104,7 @@
    "software": "PeerTube",
    "version": "9.0.1",
    "signup": "approval",
-   "roVideos": 32,
+   "roVideos": 33,
    "up": true,
    "url": "https://makertube.net/"
   },
@@ -171,12 +171,25 @@
  ],
  "newest": [
   {
+   "id": "ccbe1990-b8dc-4e23-994f-1d6c696b0ca7",
+   "title": "Maică, îmi dai și mie locul?",
+   "url": "https://makertube.net/videos/watch/ccbe1990-b8dc-4e23-994f-1d6c696b0ca7",
+   "thumb": "",
+   "duration": 89,
+   "views": 0,
+   "likes": 0,
+   "publishedAt": "2026-12-21T16:11:50.635Z",
+   "tags": [],
+   "channel": "ThinkOpen",
+   "host": "makertube.net"
+  },
+  {
    "id": "aa22f116-0165-4a50-942b-33a5f205c666",
    "title": "Yu-Gi-Oh! Duel Monsters – Episodul 2 (Dublat în Română)",
    "url": "https://peertube.watch/videos/watch/aa22f116-0165-4a50-942b-33a5f205c666",
    "thumb": "",
    "duration": 1194,
-   "views": 5,
+   "views": 6,
    "likes": 0,
    "publishedAt": "2026-12-21T11:07:48.918Z",
    "tags": [],
@@ -496,19 +509,6 @@
    ],
    "channel": "@Radioul",
    "host": "makertube.net"
-  },
-  {
-   "id": "19e69a6a-63dc-459c-af85-4579bd640461",
-   "title": "Art For Autism - Virtual Stories Library - interviu cu Nicoleta Cramaruc",
-   "url": "https://tubedu.org/videos/watch/19e69a6a-63dc-459c-af85-4579bd640461",
-   "thumb": "https://sepiasearch.org/images-proxy/E028S6UlW8kiFYryZ_Q1dw/dHViZWR1Lm9yZw/aHR0cHM6Ly90dWJlZHUub3JnL2xhenktc3RhdGljL3RodW1ibmFpbHMvYTNkMzAxZDQtNzRhYi00ZGU4LWFkODEtMDY1YmFmMmE3ODBiLmpwZw",
-   "duration": 152,
-   "views": 4,
-   "likes": 0,
-   "publishedAt": "2025-09-20T15:21:03.738Z",
-   "tags": [],
-   "channel": "Polo Europeo della Conoscenza",
-   "host": "tubedu.org"
   }
  ],
  "popular": [
@@ -621,7 +621,7 @@
    "url": "https://peertube.watch/videos/watch/aa22f116-0165-4a50-942b-33a5f205c666",
    "thumb": "",
    "duration": 1194,
-   "views": 5,
+   "views": 6,
    "likes": 0,
    "publishedAt": "2026-12-21T11:07:48.918Z",
    "tags": [],
