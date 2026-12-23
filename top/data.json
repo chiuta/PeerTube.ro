@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:11:47.641Z",
+ "updated": "2026-12-23T11:16:27.805Z",
  "items": [
   {
    "platform": "peertube",
@@ -83,25 +83,6 @@
   },
   {
    "platform": "peertube",
-   "server": "meyon.com.ye",
-   "url": "https://meyon.com.ye/videos/watch/fd313c74-dd19-4993-8a1e-b2dd3fde5ced",
-   "date": "2026-12-15T20:26:59.397Z",
-   "title": "الحلقة الثالثة عشر من المسلسل الايراني الاخطبوط",
-   "text": "",
-   "author": "قناة الأسرة كل الأسرة",
-   "tags": [],
-   "licence": "",
-   "duration": 3038,
-   "image": "https://meyon.com.ye/lazy-static/thumbnails/f6c28689-0f08-4402-848f-81fac9ffca4b.jpg",
-   "lang": "ar",
-   "score": 976,
-   "views": 971,
-   "likes": 1,
-   "rank": 5,
-   "window": 14
-  },
-  {
-   "platform": "peertube",
    "server": "tilvids.com",
    "url": "https://tilvids.com/videos/watch/e4b07da2-dfc3-423a-ad5b-441f05c7bd85",
    "date": "2026-12-19T09:21:55.750Z",
@@ -115,10 +96,10 @@
    "duration": 2048,
    "image": "https://tilvids.com/lazy-static/thumbnails/9a5894a9-fe9b-492a-9884-ba98c04393af.jpg",
    "lang": "en",
-   "score": 805,
-   "views": 530,
+   "score": 807,
+   "views": 532,
    "likes": 55,
-   "rank": 6,
+   "rank": 5,
    "window": 14
   },
   {
@@ -139,7 +120,7 @@
    "score": 795,
    "views": 525,
    "likes": 54,
-   "rank": 7,
+   "rank": 6,
    "window": 14
   },
   {
@@ -160,7 +141,7 @@
    "score": 727,
    "views": 652,
    "likes": 15,
-   "rank": 8,
+   "rank": 7,
    "window": 14
   },
   {
@@ -182,7 +163,7 @@
    "score": 700,
    "views": 640,
    "likes": 12,
-   "rank": 9,
+   "rank": 8,
    "window": 14
   },
   {
@@ -203,7 +184,7 @@
    "score": 481,
    "views": 331,
    "likes": 30,
-   "rank": 10,
+   "rank": 9,
    "window": 14
   },
   {
@@ -225,7 +206,7 @@
    "score": 429,
    "views": 424,
    "likes": 1,
-   "rank": 11,
+   "rank": 10,
    "window": 14
   },
   {
@@ -244,7 +225,7 @@
    "score": 416,
    "views": 411,
    "likes": 1,
-   "rank": 12,
+   "rank": 11,
    "window": 14
   },
   {
@@ -265,30 +246,7 @@
    "score": 413,
    "views": 293,
    "likes": 24,
-   "rank": 13,
-   "window": 14
-  },
-  {
-   "platform": "peertube",
-   "server": "meyon.com.ye",
-   "url": "https://meyon.com.ye/videos/watch/5edf1292-f9e2-4c68-8e44-4759b98fce87",
-   "date": "2026-12-17T14:17:00.492Z",
-   "title": "تعز العز🫡برنامج الحاصل 🔹 الموسم الثامن 8️⃣ الحلقة الثالثة عشرة 1️⃣3️⃣",
-   "text": "تعز العز 😬 برنامج الحاصل 🔹 الموسم الثامن 8️⃣ الحلقة الثالثة عشرة 1️⃣3️⃣\r\n\r\n#الحاصل\r\n#الحاصل8",
-   "author": "برنامج الحاصل - Alhasil",
-   "tags": [
-    "programs",
-    "الحاصل",
-    "الحاصل8"
-   ],
-   "licence": "Attribution",
-   "duration": 2511,
-   "image": "https://meyon.com.ye/lazy-static/thumbnails/8ac2464c-994c-417d-a854-60d44b61adc8.jpg",
-   "lang": "ar",
-   "score": 393,
-   "views": 383,
-   "likes": 2,
-   "rank": 14,
+   "rank": 12,
    "window": 14
   },
   {
@@ -309,7 +267,7 @@
    "score": 388,
    "views": 308,
    "likes": 16,
-   "rank": 15,
+   "rank": 13,
    "window": 14
   },
   {
@@ -330,7 +288,7 @@
    "score": 387,
    "views": 357,
    "likes": 6,
-   "rank": 16,
+   "rank": 14,
    "window": 14
   },
   {
@@ -349,7 +307,7 @@
    "score": 368,
    "views": 363,
    "likes": 1,
-   "rank": 17,
+   "rank": 15,
    "window": 14
   },
   {
@@ -368,7 +326,7 @@
    "score": 354,
    "views": 324,
    "likes": 6,
-   "rank": 18,
+   "rank": 16,
    "window": 14
   },
   {
@@ -389,7 +347,7 @@
    "score": 336,
    "views": 271,
    "likes": 13,
-   "rank": 19,
+   "rank": 17,
    "window": 14
   },
   {
@@ -410,7 +368,7 @@
    "score": 314,
    "views": 259,
    "likes": 11,
-   "rank": 20,
+   "rank": 18,
    "window": 14
   },
   {
@@ -431,7 +389,7 @@
    "score": 274,
    "views": 194,
    "likes": 16,
-   "rank": 21,
+   "rank": 19,
    "window": 14
   },
   {
@@ -452,7 +410,7 @@
    "score": 265,
    "views": 180,
    "likes": 17,
-   "rank": 22,
+   "rank": 20,
    "window": 14
   },
   {
@@ -473,7 +431,7 @@
    "score": 259,
    "views": 164,
    "likes": 19,
-   "rank": 23,
+   "rank": 21,
    "window": 14
   },
   {
@@ -494,7 +452,7 @@
    "score": 253,
    "views": 188,
    "likes": 13,
-   "rank": 24,
+   "rank": 22,
    "window": 14
   },
   {
@@ -515,7 +473,7 @@
    "score": 251,
    "views": 176,
    "likes": 15,
-   "rank": 25,
+   "rank": 23,
    "window": 14
   },
   {
@@ -534,7 +492,7 @@
    "score": 246,
    "views": 236,
    "likes": 2,
-   "rank": 26,
+   "rank": 24,
    "window": 14
   },
   {
@@ -553,7 +511,7 @@
    "score": 240,
    "views": 210,
    "likes": 6,
-   "rank": 27,
+   "rank": 25,
    "window": 14
   },
   {
@@ -574,7 +532,7 @@
    "score": 240,
    "views": 150,
    "likes": 18,
-   "rank": 28,
+   "rank": 26,
    "window": 14
   },
   {
@@ -595,7 +553,7 @@
    "score": 239,
    "views": 184,
    "likes": 11,
-   "rank": 29,
+   "rank": 27,
    "window": 14
   },
   {
@@ -616,7 +574,7 @@
    "score": 230,
    "views": 190,
    "likes": 8,
-   "rank": 30,
+   "rank": 28,
    "window": 14
   },
   {
@@ -637,7 +595,7 @@
    "score": 214,
    "views": 169,
    "likes": 9,
-   "rank": 31,
+   "rank": 29,
    "window": 14
   },
   {
@@ -658,7 +616,7 @@
    "score": 213,
    "views": 168,
    "likes": 9,
-   "rank": 32,
+   "rank": 30,
    "window": 14
   },
   {
@@ -677,7 +635,7 @@
    "score": 207,
    "views": 132,
    "likes": 15,
-   "rank": 33,
+   "rank": 31,
    "window": 14
   },
   {
@@ -698,7 +656,7 @@
    "score": 193,
    "views": 153,
    "likes": 8,
-   "rank": 34,
+   "rank": 32,
    "window": 14
   },
   {
@@ -719,7 +677,7 @@
    "score": 190,
    "views": 140,
    "likes": 10,
-   "rank": 35,
+   "rank": 33,
    "window": 14
   },
   {
@@ -740,7 +698,7 @@
    "score": 190,
    "views": 180,
    "likes": 2,
-   "rank": 36,
+   "rank": 34,
    "window": 14
   },
   {
@@ -761,7 +719,7 @@
    "score": 189,
    "views": 164,
    "likes": 5,
-   "rank": 37,
+   "rank": 35,
    "window": 14
   },
   {
@@ -780,7 +738,7 @@
    "score": 186,
    "views": 181,
    "likes": 1,
-   "rank": 38,
+   "rank": 36,
    "window": 14
   },
   {
@@ -801,7 +759,7 @@
    "score": 183,
    "views": 173,
    "likes": 2,
-   "rank": 39,
+   "rank": 37,
    "window": 14
   },
   {
@@ -820,7 +778,7 @@
    "score": 168,
    "views": 133,
    "likes": 7,
-   "rank": 40,
+   "rank": 38,
    "window": 14
   },
   {
@@ -839,7 +797,7 @@
    "score": 160,
    "views": 140,
    "likes": 4,
-   "rank": 41,
+   "rank": 39,
    "window": 14
   },
   {
@@ -860,7 +818,7 @@
    "score": 154,
    "views": 104,
    "likes": 10,
-   "rank": 42,
+   "rank": 40,
    "window": 14
   },
   {
@@ -881,7 +839,7 @@
    "score": 153,
    "views": 138,
    "likes": 3,
-   "rank": 43,
+   "rank": 41,
    "window": 14
   },
   {
@@ -900,7 +858,7 @@
    "score": 148,
    "views": 133,
    "likes": 3,
-   "rank": 44,
+   "rank": 42,
    "window": 14
   },
   {
@@ -921,7 +879,7 @@
    "score": 147,
    "views": 27,
    "likes": 24,
-   "rank": 45,
+   "rank": 43,
    "window": 14
   },
   {
@@ -942,7 +900,7 @@
    "score": 145,
    "views": 130,
    "likes": 3,
-   "rank": 46,
+   "rank": 44,
    "window": 14
   },
   {
@@ -963,7 +921,7 @@
    "score": 142,
    "views": 122,
    "likes": 4,
-   "rank": 47,
+   "rank": 45,
    "window": 14
   },
   {
@@ -984,6 +942,46 @@
    "score": 140,
    "views": 90,
    "likes": 10,
+   "rank": 46,
+   "window": 14
+  },
+  {
+   "platform": "peertube",
+   "server": "tilvids.com",
+   "url": "https://tilvids.com/videos/watch/49127043-c243-4972-a3ab-61d45226a5db",
+   "date": "2026-12-14T07:22:18.435Z",
+   "title": "Firefox Is Finally Innovating Again... And Vivaldi Is Fighting Back Against Ads",
+   "text": "A good ol browser watch! Vivaldi rebuilt their ad blocker from the ground up and re-added it back to the kitchen sink approach they've been going with and Firefox is actually innovating again (not that they weren't, but you know, naysayers and all...",
+   "author": "Linux User Space",
+   "tags": [
+    "entertainment"
+   ],
+   "licence": "Attribution - Share Alike",
+   "duration": 1139,
+   "image": "https://tilvids.com/lazy-static/thumbnails/a6f62790-429c-48a8-b1ff-eded4c365e2b.png",
+   "lang": "en",
+   "score": 138,
+   "views": 98,
+   "likes": 8,
+   "rank": 47,
+   "window": 14
+  },
+  {
+   "platform": "peertube",
+   "server": "video.lemediatv.fr",
+   "url": "https://video.lemediatv.fr/videos/watch/d1423ce4-c5de-494f-8348-76e36ba14ca7",
+   "date": "2026-12-10T19:36:20.454Z",
+   "title": "MEDIAPART ACCUSE MÉLENCHON D'AVOIR RELAYÉ DES CONTENUS ANTISÉMITES",
+   "text": "🚨 SANS VOUS, LE MÉDIA VA DISPARAÎTRE  👉 https://lemediatv.fr/urgence2027\n\nSIGNEZ LA PÉTITION ! 👉  https://amnistie-lyceens.fr/\n\n🔴 Soutenez le Média ! 👉 https://soutenez.lemediatv.fr (CB - SEPA - Chèque)\n⚠️ Le Média est également diffusé sur l...",
+   "author": "Le Média",
+   "tags": [],
+   "licence": "Attribution - Non Commercial - No Derivatives",
+   "duration": 3195,
+   "image": "https://video.lemediatv.fr/lazy-static/thumbnails/c5a77877-712b-4dc9-8ec6-24087e37c47e.jpg",
+   "lang": "fr",
+   "score": 138,
+   "views": 103,
+   "likes": 7,
    "rank": 48,
    "window": 14
   }
@@ -993,17 +991,16 @@
   "fi": 1,
   "de": 60,
   "fr": 60,
-  "nl": 26,
-  "ar": 15,
-  "it": 30,
-  "eu": 16,
+  "nl": 24,
+  "it": 32,
+  "eu": 17,
   "el": 6,
   "pl": 12,
   "pt": 60,
-  "es": 37,
-  "ro": 5,
+  "es": 29,
+  "ro": 4,
   "cs": 6,
-  "ru": 9,
+  "ru": 8,
   "zh": 4,
   "sv": 2,
   "da": 4,
@@ -1011,10 +1008,11 @@
   "sl": 1,
   "fa": 5,
   "ja": 2,
+  "ar": 2,
   "ko": 1,
   "sk": 1,
-  "ca": 1,
   "tr": 3,
+  "ca": 7,
   "uk": 30,
   "tok": 17,
   "vi": 1,
@@ -1024,32 +1022,33 @@
   "yi": 3,
   "sn": 1,
   "hi": 1,
+  "hy": 1,
   "cy": 1,
   "he": 1,
   "id": 1,
   "bn": 1
  },
- "instances": 1531,
+ "instances": 1527,
  "errors": [
   "peertube.ichigo.everydayimshuflin.com: fetch failed",
   "peertube.tweb.tv: fetch failed",
   "videos.cloudron.io: 502 https://videos.cloudron.io/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
-  "tube.portes-imaginaire.org: The operation was aborted due to timeout",
+  "video.triplea.fr: fetch failed",
+  "peertube.luckow.org: fetch failed",
   "peertube.s2s.video: The operation was aborted due to timeout",
-  "peertube.kyriog.eu: fetch failed",
-  "veedeo.org: 502 https://veedeo.org/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
-  "vid.kinuseka.us: 502 https://vid.kinuseka.us/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
-  "tv.gravitons.org: 403 https://tv.gravitons.org/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
-  "peertube.luckow.org: The operation was aborted due to timeout",
-  "tv.arns.lt: 404 https://tv.arns.lt/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
-  "twctube.twc-zone.eu: The operation was aborted due to timeout",
+  "tube.oisux.org: The operation was aborted due to timeout",
+  "twctube.twc-zone.eu: fetch failed",
   "tube.nogafa.org: The operation was aborted due to timeout",
-  "tube.croustifed.net: 503 https://tube.croustifed.net/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
-  "mytube.cooltux.net: 503 https://mytube.cooltux.net/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
+  "veedeo.org: 502 https://veedeo.org/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
+  "peertube.kyriog.eu: fetch failed",
+  "vid.kinuseka.us: 502 https://vid.kinuseka.us/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
+  "tv.arns.lt: 404 https://tv.arns.lt/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
+  "tube.croustifed.net: fetch failed",
+  "mytube.cooltux.net: fetch failed",
+  "pastafriday.club: The operation was aborted due to timeout",
+  "peertube.mesnumeriques.fr: fetch failed",
   "videos.ahp-numerique.fr: 502 https://videos.ahp-numerique.fr/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
   "media.mwit.ac.th: 403 https://media.mwit.ac.th/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
-  "pastafriday.club: The operation was aborted due to timeout",
-  "peertube.mesnumeriques.fr: The operation was aborted due to timeout",
-  "piter.tube: 503 https://piter.tube/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false"
+  "vidz.dou.bet: fetch failed"
  ]
 }
