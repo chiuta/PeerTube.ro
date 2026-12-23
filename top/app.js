@@ -92,3 +92,11 @@ ready.then(() => get('data.json')).then(async (d) => {
   $('langnav').replaceChildren(...[['', 'PeerTube'], ...langs.slice(0, 10).map(([c]) => [c, names(c)])].map(([c, n]) => { const a = el('a', c ? n : '★ Top'); a.href = base + (c ? `${c}/` : '') || './'; if (c === FIXED) a.setAttribute('aria-current', 'page'); return a; }));
   render();
 }).catch(render);
+// scroll infinit: butonul „mai multe” se apasă singur când te apropii de el
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver(([e]) => {
+    if (!e.isIntersecting || $('more').hidden) return;
+    $('more').onclick(); io.unobserve($('more')); io.observe($('more'));
+  }, { rootMargin: '800px' });
+  io.observe($('more'));
+}
