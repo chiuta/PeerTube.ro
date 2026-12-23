@@ -53,6 +53,25 @@ function side() {
     const h = el('h4'); h.append(a); const d = el('div'); const s = el('small', i.server); s.append(el('span', when(i.date))); d.append(h, s); c.append(thumb(i), d); return c;
   })]));
 }
+// Featured box above the feed: newest (or top) videos, filtered by category.
+let featNew = true, featCat = null, featUrl = '';
+function featured(show) {
+  const box = $('featured'), pool = (featNew ? [...(data.fresh || [])].sort(SORTS.new) : [...data.items].sort(SORTS.score)).filter((i) => i.image);
+  box.hidden = !show || !pool.length;
+  if (box.hidden) return;
+  const id = (i) => (i.cat >= 1 && i.cat <= 18 ? i.cat : 0);
+  const cats = [...new Set((data.fresh || []).map(id))].sort((a, b) => (a || 99) - (b || 99));
+  const list = pool.filter((i) => featCat === null || !featNew || id(i) === featCat).slice(0, 6);
+  if (!list.length) featCat = null;
+  const cur = list.find((i) => i.url === featUrl) || list[0] || pool[0];
+  const press = (text, on, fn) => { const b = button(text, 'chip', () => { fn(); featUrl = ''; featured(true); }); b.setAttribute('aria-pressed', on); return b; };
+  const head = el('div', '', 'fhead'); head.append(el('h2', S.latest), press(S.new, featNew, () => { featNew = true; }), press('★ Top', !featNew, () => { featNew = false; }));
+  const chips = el('div', '', 'fcats'); chips.hidden = !featNew;
+  chips.append(press(S.all || '✱', featCat === null, () => { featCat = null; }), ...cats.map((c) => press(S.cats?.[c] || '', featCat === c, () => { featCat = c; })));
+  const title = el('h3'), a = link(cur.url, cur.title); if (cur.lang) a.dataset.lang = cur.lang; title.append(a);
+  const strip = el('div', '', 'fstrip'); strip.append(...list.map((i) => { const b = button('', '', () => { featUrl = i.url; featured(true); }); b.title = i.title; b.setAttribute('aria-label', i.title); b.setAttribute('aria-pressed', i === cur); const im = el('img'); im.src = i.image; im.alt = ''; im.loading = 'lazy'; im.referrerPolicy = 'no-referrer'; b.append(im); return b; }));
+  box.replaceChildren(head, chips, thumb(cur), title, el('small', `${cur.server} · ${when(cur.date)}`), strip);
+}
 function render() {
   const t = S, u = S, s = S, q = $('q').value.trim().toLowerCase();
   document.documentElement.lang = FIXED || L; $('sub').textContent = t.sub; $('q').placeholder = t.q; $('home').textContent = t.home; $('note').textContent = t.note;
@@ -64,6 +83,7 @@ function render() {
   $('sort').setAttribute('aria-label', s.sort);
   for (const o of $('sort').options) o.textContent = `${s.sort}: ${o.value === 'new' || o.value === 'old' ? s[o.value] : s[o.value].toLowerCase()}`;
   side();
+  featured(!q && !tag && !onlySaved);
   const list = (onlySaved ? saved : data.items).filter((i) => (!tag || (i.tags || []).includes(tag)) && (!q || `${i.title} ${i.text} ${i.author} ${i.server} ${(i.tags || []).join(' ')}`.toLowerCase().includes(q))).slice().sort(SORTS[$('sort').value] || SORTS.score);
   const out = list.slice(0, shown).map(card);
   $('feed').className = view; $('feed').replaceChildren(...(out.length ? out : [el('p', t.none, 'empty')]));
