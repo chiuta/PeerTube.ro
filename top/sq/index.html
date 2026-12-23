@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="sq" data-fixed="sq">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; script-src 'self'; style-src 'self'; img-src https:; frame-src https:; connect-src 'self'">
+<meta name="referrer" content="no-referrer">
+<title>Top PeerTube · PeerTube.ro</title>
+<meta name="description" content="Cele mai apreciate videoclipuri publice din PeerTube, actualizate zilnic.">
+<link rel="canonical" href="https://peertube.ro/top/sq/">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="topbar"><div class="wrap"><time id="today"></time><a id="home" href="../../">PeerTube.ro</a><span class="grow"></span><button id="ui" type="button">RO / EN</button><button id="theme" type="button">☾</button></div></div>
+<header class="mast wrap"><h1><span class="logo" aria-hidden="true">▶</span> Top <b>PeerTube</b></h1><p id="sub"></p><small id="upd"></small><nav id="langnav" aria-label="Limbi / Languages"></nav></header>
+<div class="tools wrap"><input id="q" type="search" aria-label="Caută / Search"><select id="lang" aria-label="Limba / Language"><option value=""></option></select><select id="sort"><option value="score">score</option><option value="likes">likes</option><option value="views">views</option><option value="new">new</option><option value="old">old</option><option value="inst">inst</option></select><button id="view" type="button"></button><button id="saved" type="button"></button></div>
+<div class="layout wrap">
+<aside><section id="tagbox" class="box"><h2 id="htags"></h2><div id="tags"></div></section><section class="box"><h2 id="hlatest"></h2><div id="latest"></div></section></aside>
+<main><div id="feed"></div><button id="more" type="button" hidden></button></main>
+</div>
+<dialog id="player" aria-labelledby="ptitle"><h2 id="ptitle"></h2><div id="frame"></div><p><a id="popen" target="_blank" rel="noopener noreferrer"></a><button id="pclose" type="button"></button></p></dialog>
+<footer class="wrap"><p><small id="note"></small></p><p><small>Trade-free · Apache-2.0 · <a href="https://github.com/chiuta/PeerTube.ro">GitHub</a></small></p></footer>
+<script src="../app.js"></script>
+</body>
+</html>

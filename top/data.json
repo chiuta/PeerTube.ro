@@ -1,46 +1,6 @@
 {
- "updated": "2026-12-23T09:51:12.356Z",
+ "updated": "2026-12-23T09:56:11.685Z",
  "items": [
-  {
-   "platform": "peertube",
-   "server": "garr.tv",
-   "url": "https://garr.tv/videos/watch/8790a7a8-211c-4794-bcb2-41e24cd2e322",
-   "date": "2026-12-23T03:00:48.538Z",
-   "title": "Eolie",
-   "text": "*Pecora E., Prestifilippo M., Lodato L., Biale E., Principato P., Calvagna F., Ciancitto F., Sassano M. (2025)*\r\n**Aeolian's TV channel (AeolianTVChn)**\r\nIstituto Nazionale di Geofisica e Vulcanologia (INGV), https://doi.org/10.13127/aeolian/tvchn",
-   "author": "INGV Catania",
-   "tags": [
-    "open science"
-   ],
-   "duration": 0,
-   "image": "https://garr.tv/lazy-static/thumbnails/2a60509d-f68b-4d3d-97f3-a1563c332162.jpg",
-   "lang": "zxx",
-   "score": 100015,
-   "views": 103347,
-   "likes": 3,
-   "rank": 1,
-   "window": 14
-  },
-  {
-   "platform": "peertube",
-   "server": "garr.tv",
-   "url": "https://garr.tv/videos/watch/c6c70a03-e711-4eed-9835-1d02f5a5ec58",
-   "date": "2026-12-23T03:00:47.384Z",
-   "title": "Etna",
-   "text": "*Pecora E., Prestifilippo M., Biale E., Principato P., Calvagna F., Ciancitto F., Sassano M. (2025)*\r\n**Etna's TV channel (EtnaTVChn)**\r\nIstituto Nazionale di Geofisica e Vulcanologia (INGV), https://doi.org/10.13127/etna/tvchn",
-   "author": "INGV Catania",
-   "tags": [
-    "open science"
-   ],
-   "duration": 0,
-   "image": "https://garr.tv/lazy-static/thumbnails/225b79ab-1b84-4cd5-a65c-4dc22b5d0fb7.jpg",
-   "lang": "zxx",
-   "score": 100010,
-   "views": 203371,
-   "likes": 2,
-   "rank": 2,
-   "window": 14
-  },
   {
    "platform": "peertube",
    "server": "stream.jurnalfm.md",
@@ -58,7 +18,7 @@
    "score": 100005,
    "views": 166295,
    "likes": 1,
-   "rank": 3,
+   "rank": 1,
    "window": 14
   },
   {
@@ -78,7 +38,7 @@
    "score": 100005,
    "views": 373486,
    "likes": 1,
-   "rank": 4,
+   "rank": 2,
    "window": 14
   },
   {
@@ -98,7 +58,7 @@
    "score": 76788,
    "views": 76788,
    "likes": 0,
-   "rank": 5,
+   "rank": 3,
    "window": 14
   },
   {
@@ -118,7 +78,7 @@
    "score": 14218,
    "views": 13868,
    "likes": 70,
-   "rank": 6,
+   "rank": 4,
    "window": 14
   },
   {
@@ -138,7 +98,7 @@
    "score": 8142,
    "views": 8097,
    "likes": 9,
-   "rank": 7,
+   "rank": 5,
    "window": 14
   },
   {
@@ -155,10 +115,10 @@
    "duration": 1229,
    "image": "",
    "lang": "de",
-   "score": 5404,
-   "views": 4629,
+   "score": 5405,
+   "views": 4630,
    "likes": 155,
-   "rank": 8,
+   "rank": 6,
    "window": 14
   },
   {
@@ -176,7 +136,7 @@
    "score": 4589,
    "views": 4494,
    "likes": 19,
-   "rank": 9,
+   "rank": 7,
    "window": 14
   },
   {
@@ -194,7 +154,7 @@
    "score": 4349,
    "views": 4259,
    "likes": 18,
-   "rank": 10,
+   "rank": 8,
    "window": 14
   },
   {
@@ -211,10 +171,10 @@
    "duration": 712,
    "image": "",
    "lang": "de",
-   "score": 3751,
-   "views": 3166,
+   "score": 3756,
+   "views": 3171,
    "likes": 117,
-   "rank": 11,
+   "rank": 9,
    "window": 14
   },
   {
@@ -232,7 +192,7 @@
    "score": 1515,
    "views": 1515,
    "likes": 0,
-   "rank": 12,
+   "rank": 10,
    "window": 14
   },
   {
@@ -252,7 +212,7 @@
    "score": 1479,
    "views": 1004,
    "likes": 95,
-   "rank": 13,
+   "rank": 11,
    "window": 14
   },
   {
@@ -272,25 +232,7 @@
    "score": 1312,
    "views": 1312,
    "likes": 0,
-   "rank": 14,
-   "window": 14
-  },
-  {
-   "platform": "peertube",
-   "server": "meyon.com.ye",
-   "url": "https://meyon.com.ye/videos/watch/fd313c74-dd19-4993-8a1e-b2dd3fde5ced",
-   "date": "2026-12-15T20:26:59.397Z",
-   "title": "الحلقة الثالثة عشر من المسلسل الايراني الاخطبوط",
-   "text": "",
-   "author": "قناة الأسرة كل الأسرة",
-   "tags": [],
-   "duration": 3038,
-   "image": "https://meyon.com.ye/lazy-static/thumbnails/f6c28689-0f08-4402-848f-81fac9ffca4b.jpg",
-   "lang": "ar",
-   "score": 976,
-   "views": 971,
-   "likes": 1,
-   "rank": 15,
+   "rank": 12,
    "window": 14
   },
   {
@@ -311,7 +253,7 @@
    "score": 968,
    "views": 898,
    "likes": 14,
-   "rank": 16,
+   "rank": 13,
    "window": 14
   },
   {
@@ -331,7 +273,7 @@
    "score": 805,
    "views": 530,
    "likes": 55,
-   "rank": 17,
+   "rank": 14,
    "window": 14
   },
   {
@@ -351,7 +293,7 @@
    "score": 725,
    "views": 650,
    "likes": 15,
-   "rank": 18,
+   "rank": 15,
    "window": 14
   },
   {
@@ -371,7 +313,7 @@
    "score": 693,
    "views": 423,
    "likes": 54,
-   "rank": 19,
+   "rank": 16,
    "window": 14
   },
   {
@@ -391,7 +333,7 @@
    "score": 605,
    "views": 605,
    "likes": 0,
-   "rank": 20,
+   "rank": 17,
    "window": 14
   },
   {
@@ -411,7 +353,7 @@
    "score": 481,
    "views": 331,
    "likes": 30,
-   "rank": 21,
+   "rank": 18,
    "window": 14
   },
   {
@@ -432,7 +374,7 @@
    "score": 429,
    "views": 424,
    "likes": 1,
-   "rank": 22,
+   "rank": 19,
    "window": 14
   },
   {
@@ -450,7 +392,7 @@
    "score": 415,
    "views": 410,
    "likes": 1,
-   "rank": 23,
+   "rank": 20,
    "window": 14
   },
   {
@@ -470,7 +412,7 @@
    "score": 413,
    "views": 293,
    "likes": 24,
-   "rank": 24,
+   "rank": 21,
    "window": 14
   },
   {
@@ -488,7 +430,7 @@
    "score": 409,
    "views": 409,
    "likes": 0,
-   "rank": 25,
+   "rank": 22,
    "window": 14
   },
   {
@@ -508,7 +450,7 @@
    "score": 388,
    "views": 308,
    "likes": 16,
-   "rank": 26,
+   "rank": 23,
    "window": 14
   },
   {
@@ -528,7 +470,7 @@
    "score": 387,
    "views": 357,
    "likes": 6,
-   "rank": 27,
+   "rank": 24,
    "window": 14
   },
   {
@@ -550,7 +492,7 @@
    "score": 385,
    "views": 375,
    "likes": 2,
-   "rank": 28,
+   "rank": 25,
    "window": 14
   },
   {
@@ -568,7 +510,7 @@
    "score": 354,
    "views": 324,
    "likes": 6,
-   "rank": 29,
+   "rank": 26,
    "window": 14
   },
   {
@@ -588,7 +530,7 @@
    "score": 335,
    "views": 270,
    "likes": 13,
-   "rank": 30,
+   "rank": 27,
    "window": 14
   },
   {
@@ -606,7 +548,7 @@
    "score": 325,
    "views": 325,
    "likes": 0,
-   "rank": 31,
+   "rank": 28,
    "window": 14
   },
   {
@@ -626,7 +568,7 @@
    "score": 314,
    "views": 259,
    "likes": 11,
-   "rank": 32,
+   "rank": 29,
    "window": 14
   },
   {
@@ -644,7 +586,7 @@
    "score": 297,
    "views": 297,
    "likes": 0,
-   "rank": 33,
+   "rank": 30,
    "window": 14
   },
   {
@@ -664,7 +606,7 @@
    "score": 274,
    "views": 194,
    "likes": 16,
-   "rank": 34,
+   "rank": 31,
    "window": 14
   },
   {
@@ -682,7 +624,7 @@
    "score": 273,
    "views": 268,
    "likes": 1,
-   "rank": 35,
+   "rank": 32,
    "window": 14
   },
   {
@@ -702,7 +644,7 @@
    "score": 265,
    "views": 180,
    "likes": 17,
-   "rank": 36,
+   "rank": 33,
    "window": 14
   },
   {
@@ -720,7 +662,7 @@
    "score": 257,
    "views": 257,
    "likes": 0,
-   "rank": 37,
+   "rank": 34,
    "window": 14
   },
   {
@@ -740,7 +682,7 @@
    "score": 254,
    "views": 164,
    "likes": 18,
-   "rank": 38,
+   "rank": 35,
    "window": 14
   },
   {
@@ -760,7 +702,7 @@
    "score": 253,
    "views": 188,
    "likes": 13,
-   "rank": 39,
+   "rank": 36,
    "window": 14
   },
   {
@@ -778,7 +720,7 @@
    "score": 253,
    "views": 253,
    "likes": 0,
-   "rank": 40,
+   "rank": 37,
    "window": 14
   },
   {
@@ -796,7 +738,7 @@
    "score": 251,
    "views": 251,
    "likes": 0,
-   "rank": 41,
+   "rank": 38,
    "window": 14
   },
   {
@@ -816,7 +758,7 @@
    "score": 251,
    "views": 176,
    "likes": 15,
-   "rank": 42,
+   "rank": 39,
    "window": 14
   },
   {
@@ -836,7 +778,7 @@
    "score": 247,
    "views": 247,
    "likes": 0,
-   "rank": 43,
+   "rank": 40,
    "window": 14
   },
   {
@@ -854,7 +796,7 @@
    "score": 240,
    "views": 210,
    "likes": 6,
-   "rank": 44,
+   "rank": 41,
    "window": 14
   },
   {
@@ -874,7 +816,7 @@
    "score": 240,
    "views": 150,
    "likes": 18,
-   "rank": 45,
+   "rank": 42,
    "window": 14
   },
   {
@@ -894,7 +836,7 @@
    "score": 239,
    "views": 184,
    "likes": 11,
-   "rank": 46,
+   "rank": 43,
    "window": 14
   },
   {
@@ -912,7 +854,7 @@
    "score": 236,
    "views": 231,
    "likes": 1,
-   "rank": 47,
+   "rank": 44,
    "window": 14
   },
   {
@@ -930,25 +872,85 @@
    "score": 232,
    "views": 232,
    "likes": 0,
+   "rank": 45,
+   "window": 14
+  },
+  {
+   "platform": "peertube",
+   "server": "neat.tube",
+   "url": "https://neat.tube/videos/watch/c3176327-7eae-40bc-a62d-82f6d9986be5",
+   "date": "2026-12-16T00:00:00.000Z",
+   "title": "How to Use Obtainium: Beginner to Advanced Guide",
+   "text": "Are you tired of relying on Google's Play Store for your apps? There's another way, with Obtainium you can get your apps directly from the source: GitHub, GitLab, F-Droid, Codeberg, APKs and more!\n\nIn this video we explain what Obtainium is, how t...",
+   "author": "Privacy Guides",
+   "tags": [
+    "science & technology"
+   ],
+   "duration": 1135,
+   "image": "https://neat.tube/lazy-static/thumbnails/7e3cf122-7129-429d-a9f3-b7e858e2d238.jpg",
+   "lang": "en",
+   "score": 229,
+   "views": 189,
+   "likes": 8,
+   "rank": 46,
+   "window": 14
+  },
+  {
+   "platform": "peertube",
+   "server": "kolektiva.media",
+   "url": "https://kolektiva.media/videos/watch/73e62916-496d-429a-beab-59c7c0b12308",
+   "date": "2026-12-16T19:08:55.401Z",
+   "title": "No Gods No Masters: Reclaiming a future in the geography of so-called Iran",
+   "text": "Much has been done to break the revolutionary aspirations of those struggling under the boot of the Iranian state. \r\n\r\nPushed forward by previous waves of popular revolt, in January of 2026 these brave peoples rose up in a swell that overtook stre...",
+   "author": "subMedia in English",
+   "tags": [
+    "news & politics"
+   ],
+   "duration": 301,
+   "image": "",
+   "lang": "en",
+   "score": 227,
+   "views": 187,
+   "likes": 8,
+   "rank": 47,
+   "window": 14
+  },
+  {
+   "platform": "peertube",
+   "server": "makertube.net",
+   "url": "https://makertube.net/videos/watch/9f64eb43-8b12-4aa8-8964-56edd43e34db",
+   "date": "2026-12-13T12:28:45.905Z",
+   "title": "Lo-Fi Orchestra - In Dulci Jubilo",
+   "text": "The Lo-Fi Orchestra presents a version of Mike Oldfield's arrangement of In Dulci Jubilo.\r\n\r\nFull details of this recording can be found here: https://diyelectromusic.com/2026/12/13/lo-fi-orchestra-in-dulci-jubilo/\r\n\r\nYou can find an introduction ...",
+   "author": "Lo-Fi Orchestra",
+   "tags": [
+    "science & technology"
+   ],
+   "duration": 129,
+   "image": "",
+   "lang": "en",
+   "score": 207,
+   "views": 162,
+   "likes": 9,
    "rank": 48,
    "window": 14
   }
  ],
  "languages": {
-  "ro": 17,
+  "ro": 16,
   "en": 60,
   "fi": 1,
   "de": 60,
   "fr": 60,
-  "ru": 49,
+  "ru": 39,
   "nl": 60,
   "eu": 27,
-  "ar": 31,
   "it": 60,
   "el": 6,
   "pt": 60,
+  "ar": 13,
   "nn": 10,
-  "pl": 28,
+  "pl": 27,
   "es": 60,
   "cs": 10,
   "ko": 7,
@@ -966,8 +968,8 @@
   "af": 1,
   "sk": 1,
   "ka": 1,
-  "ca": 3,
   "tr": 5,
+  "ca": 2,
   "sw": 1,
   "ta": 1,
   "lt": 8,
@@ -983,36 +985,39 @@
   "km": 1,
   "cy": 2,
   "mn": 1,
-  "oc": 2,
+  "oc": 3,
   "yi": 3,
+  "fsl": 2,
   "gl": 1,
   "sn": 1,
+  "sq": 1,
   "su": 1,
   "he": 4,
+  "br": 2,
   "bn": 2,
   "th": 1
  },
- "instances": 1592,
+ "instances": 1574,
  "errors": [
   "peertube.ichigo.everydayimshuflin.com: fetch failed",
-  "peertube.tweb.tv: fetch failed",
-  "videos.cloudron.io: 502 https://videos.cloudron.io/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
   "fair.tube: The operation was aborted due to timeout",
+  "peertube.tweb.tv: fetch failed",
   "peertube.s2s.video: The operation was aborted due to timeout",
-  "peertube.kyriog.eu: fetch failed",
-  "veedeo.org: 502 https://veedeo.org/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
-  "vid.kinuseka.us: 502 https://vid.kinuseka.us/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
-  "peertube.luckow.org: The operation was aborted due to timeout",
-  "tv.gravitons.org: 403 https://tv.gravitons.org/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
-  "tv.arns.lt: 404 https://tv.arns.lt/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
-  "twctube.twc-zone.eu: The operation was aborted due to timeout",
-  "video.gamerstavern.online: 429 https://video.gamerstavern.online/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
+  "videos.cloudron.io: 502 https://videos.cloudron.io/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
+  "video.triplea.fr: fetch failed",
+  "peertube.luckow.org: fetch failed",
+  "tube.communia.org: The operation was aborted due to timeout",
+  "video.r3s.nrw: The operation was aborted due to timeout",
+  "vid.pretok.tv: The operation was aborted due to timeout",
+  "twctube.twc-zone.eu: fetch failed",
   "tube.nogafa.org: The operation was aborted due to timeout",
-  "mytube.cooltux.net: 503 https://mytube.cooltux.net/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
-  "tube.croustifed.net: 503 https://tube.croustifed.net/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
-  "videos.ahp-numerique.fr: 502 https://videos.ahp-numerique.fr/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
-  "media.mwit.ac.th: 403 https://media.mwit.ac.th/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
-  "pastafriday.club: The operation was aborted due to timeout",
-  "piter.tube: 503 https://piter.tube/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false"
+  "video.ut0pia.org: The operation was aborted due to timeout",
+  "rankett.net: The operation was aborted due to timeout",
+  "veedeo.org: 502 https://veedeo.org/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
+  "peertube.kyriog.eu: fetch failed",
+  "vid.kinuseka.us: 502 https://vid.kinuseka.us/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
+  "garr.tv: The operation was aborted due to timeout",
+  "tv.arns.lt: 404 https://tv.arns.lt/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
+  "pastafriday.club: The operation was aborted due to timeout"
  ]
 }
