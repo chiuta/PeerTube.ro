@@ -22,7 +22,7 @@ peertube.ro 是一个门户：它把正常运行的罗马尼亚 PeerTube 实例�
 
 ## 许可证
 
-Apache-2.0 · © Alexandru-Ionuț Chiuță (Alexio) · trade-free
+Apache-2.0 · © Alexio · trade-free
 
 _版本：1.3 · 最后更新：2026-11-30_
 

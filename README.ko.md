@@ -22,7 +22,7 @@ peertube.ro는 포털입니다. 작동 중인 루마니아 PeerTube 인스턴스
 
 ## 라이선스
 
-Apache-2.0 · © Alexandru-Ionuț Chiuță (Alexio) · trade-free
+Apache-2.0 · © Alexio · trade-free
 
 _버전: 1.3 · 마지막 업데이트: 2026-11-30_
 

@@ -24,7 +24,7 @@ peertube.ro איז אַ פּאָרטאַל: ער זאַמלט אין איין א
 
 ## דערלויבעניש
 
-Apache-2.0 · © Alexandru-Ionuț Chiuță (Alexio) · trade-free
+Apache-2.0 · © Alexio · trade-free
 
 _ווערסיע: 1.3 · לעצטער אַפּדעיט: 2026-11-30_
 

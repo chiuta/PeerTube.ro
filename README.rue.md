@@ -22,7 +22,7 @@ peertube.ro є портал: на єднім місцї збирать робо�
 
 ## Ліцінція
 
-Apache-2.0 · © Alexandru-Ionuț Chiuță (Alexio) · trade-free
+Apache-2.0 · © Alexio · trade-free
 
 _Верзія: 1.3 · Послїдня актуалізація: 2026-11-30_
 

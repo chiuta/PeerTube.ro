@@ -22,7 +22,7 @@ peertube.ro — це портал: він збирає в одному місц�
 
 ## Ліцензія
 
-Apache-2.0 · © Alexandru-Ionuț Chiuță (Alexio) · trade-free
+Apache-2.0 · © Alexio · trade-free
 
 _Версія: 1.3 · Останнє оновлення: 2026-11-30_
 

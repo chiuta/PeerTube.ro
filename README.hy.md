@@ -22,7 +22,7 @@ peertube.ro-ն պորտալ է. այն մեկ տեղում հավաքում է �
 
 ## Արտոնագիր
 
-Apache-2.0 · © Alexandru-Ionuț Chiuță (Alexio) · trade-free
+Apache-2.0 · © Alexio · trade-free
 
 _Տարբերակ՝ 1.3 · Վերջին թարմացում՝ 2026-11-30_
 
