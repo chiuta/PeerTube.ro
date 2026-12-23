@@ -22,13 +22,13 @@
  },
  "tool": "Lighthouse 13.9.1",
  "scores": {
-  "perf": 92,
+  "perf": 97,
   "a11y": 100,
   "bp": 100,
   "seo": 100
  },
  "note": {
-  "ro": "emulare mobil, rețea 4G încetinită, site-ul publicat, mediana a 3 rulări",
-  "en": "mobile emulation, throttled 4G, live site, median of 3 runs"
+  "ro": "emulare mobil, rețea 4G încetinită, site-ul publicat, mediana a 5 rulări",
+  "en": "mobile emulation, throttled 4G, live site, median of 5 runs"
  }
 }
