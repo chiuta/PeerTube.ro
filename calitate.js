@@ -16,7 +16,7 @@
       xfer: 'Date transferate', xferv: 'KiB (fără cache; 0 înseamnă din memoria browserului)', xfern: 'din cache sau fără măsurare', reqs: 'Cereri de rețea',
       https: 'Conexiune criptată (HTTPS)', csp: 'Politică de securitate a conținutului (CSP)', cspOn: 'activă', cspOff: 'neactivă în această variantă',
       cspStrict: 'Scripturi: fără „unsafe-inline”', cspStrictOk: 'script-src fără „unsafe-inline” (doar cod de pe acest domeniu sau cu hash)', cspStrictNo: 'script-src permite „unsafe-inline”',
-      ck: 'Cookie-uri', ckNone: 'niciunul', ckSome: 'găsite', ext: 'Scripturi și stiluri de la terți', extNone: 'niciunul (tot codul vine de pe acest domeniu)', extSome: 'externe',
+      ck: 'Cookie-uri', ckWho: 'codul acestui site nu setează cookie-uri', ckNone: 'niciunul', ckSome: 'găsite', ext: 'Scripturi și stiluri de la terți', extNone: 'niciunul (tot codul vine de pe acest domeniu)', extSome: 'externe',
       hosts: 'Gazde externe contactate', hostsNone: 'niciuna', hostsNote: '(imagini/inserări, la cerere)', ls: 'Date salvate local', lsNone: 'nimic', lsSome: 'setări (doar în browserul tău)',
       track: 'Urmărire și analiză', trackV: 'fără analiză, fără pixeli de urmărire, fără fingerprinting',
       rep: 'Raportare vulnerabilități', repV: 'e-mail', sec: 'security.txt', src: 'Cod sursă', srcV: 'GitHub'
@@ -31,7 +31,7 @@
       xfer: 'Data transferred', xferv: 'KiB (uncached; 0 means served from browser cache)', xfern: 'from cache or not measurable', reqs: 'Network requests',
       https: 'Encrypted connection (HTTPS)', csp: 'Content Security Policy (CSP)', cspOn: 'active', cspOff: 'not active in this variant',
       cspStrict: 'Scripts: no “unsafe-inline”', cspStrictOk: 'script-src without “unsafe-inline” (only code from this domain or hashed)', cspStrictNo: 'script-src allows “unsafe-inline”',
-      ck: 'Cookies', ckNone: 'none', ckSome: 'found', ext: 'Third-party scripts and styles', extNone: 'none (all code comes from this domain)', extSome: 'external',
+      ck: 'Cookies', ckWho: 'this site’s code sets no cookies', ckNone: 'none', ckSome: 'found', ext: 'Third-party scripts and styles', extNone: 'none (all code comes from this domain)', extSome: 'external',
       hosts: 'External hosts contacted', hostsNone: 'none', hostsNote: '(images/embeds, on demand)', ls: 'Data stored locally', lsNone: 'nothing', lsSome: 'settings (only in your browser)',
       track: 'Tracking and analytics', trackV: 'no analytics, no tracking pixels, no fingerprinting',
       rep: 'Vulnerability reporting', repV: 'e-mail', sec: 'security.txt', src: 'Source code', srcV: 'GitHub'
@@ -122,7 +122,7 @@
         row(location.protocol === 'https:' || location.hostname === 'localhost', t.https, location.protocol === 'https:' ? 'HTTPS' : location.protocol),
         row(!!m, t.csp, m ? t.cspOn : t.cspOff),
         m ? row(strict ? true : null, t.cspStrict, strict ? t.cspStrictOk : t.cspStrictNo) : null,
-        row(ck === 0, t.ck, ck === 0 ? t.ckNone : ck + ' ' + t.ckSome),
+        row(ck === 0, t.ck, ck === 0 ? t.ckNone : ck + ' ' + t.ckSome + ' (' + document.cookie.split(';').map(function (x) { return x.split('=')[0].trim().slice(0, 30); }).join(', ') + ') · ' + (t.ckWho || 'this site’s code sets no cookies')),
         row(ext.length === 0, t.ext, ext.length === 0 ? t.extNone : ext.length + ' ' + t.extSome),
         row(null, t.hosts, hl.length ? hl.join(', ') + ' ' + t.hostsNote : t.hostsNone),
         row(null, t.ls, ls ? ls + ' ' + t.lsSome : t.lsNone),

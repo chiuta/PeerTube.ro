@@ -2,7 +2,7 @@
 <html lang="ro">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' 'sha256-lFBMrQIBTAbx2yJO15JqgIcSF1SgbyUZIKih0RyiAJo=' 'sha256-Cz4vLXJX1WGta4epiZWze0GC6nSeXrQUPV6CMYi/Zsc=' 'sha256-WhOSAgHlsmpvrz8wgH2Q7CAFlyc4JK1871nBCVl5s8g=' 'sha256-wV3WLF+XlRtJIzfobsK2bNZiw/QXqcBAaaSjW/CYnuY='; style-src 'self' 'sha256-zuki0sC87y5jddUaCPKXEGKyXiGuJy+XNOy2brcZumM='; img-src https: data: blob:; connect-src 'self' https:; manifest-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' 'sha256-lFBMrQIBTAbx2yJO15JqgIcSF1SgbyUZIKih0RyiAJo=' 'sha256-Cz4vLXJX1WGta4epiZWze0GC6nSeXrQUPV6CMYi/Zsc=' 'sha256-WhOSAgHlsmpvrz8wgH2Q7CAFlyc4JK1871nBCVl5s8g=' 'sha256-qipBbduViEQ4PKMWWWIa/Xc5QKzNzSbt/OammC1HwMY='; style-src 'self' 'sha256-DSNlcMVbu0oHfpmh4GzSSh0GJpFe1fYyl2/dYdzYU3E='; img-src https: data: blob:; connect-src 'self' https:; manifest-src 'self'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PeerTube.ro — video liber, federat, fără reclame</title>
@@ -17,6 +17,7 @@
 <meta property="og:title" content="PeerTube.ro — video liber, federat, fără reclame">
 <meta property="og:description" content="PeerTube.ro: instanțe PeerTube românești funcționale și cele mai noi și populare videoclipuri în română, reîmprospătate la fiecare 6 ore.">
 <meta property="og:url" content="https://peertube.ro/">
+<link rel="preconnect" href="https://sepiasearch.org">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:image" content="https://peertube.ro/og-image.png">
@@ -221,8 +222,37 @@ details.lang ul{max-height:70vh;overflow-y:auto;column-count:1}
 #calitate-root .qlist li b{text-align:right;font-weight:600}
 #calitate-root .mut{opacity:.8;font-size:.9rem}
 @media (max-width:600px){#calitate-root .qlist li{flex-direction:column;gap:.2rem}#calitate-root .qlist li b{text-align:left}}
+/* tromsite-like skin over the portal's base styles */
+:root,:root[data-theme=light]{--accent:#8b3fd9;--accent2:#b05cf0;--ac-fg:#7a2fc8;--ac2-fg:#7a2fc8;--radius:16px}
+:root[data-theme=light]{--bg:#f3f4f8;--card:#fff;--card2:#f0eafb;--line:#e2e5ee;--text:#1e2740;--muted:#5d677e;--hi:#1e2740;--shadow:0 6px 24px #1e27400f;--foot:#fff}
+:root:not([data-theme=light]){--bg:#10121a;--bg2:#151824;--card:#1a1d29;--card2:#2a2240;--line:#2b3042;--ac-fg:#b47cff;--ac2-fg:#b47cff;--foot:#0c0e15}
+body{background-image:none}
+.wrap{width:min(1180px,100% - 32px)}
+.btn.primary,:root[data-theme=light] .btn.primary,:root[data-theme=light] .chip.on,.chip.on{color:#fff}
+.hero{text-align:center;padding-bottom:12px}.hero .cta-row,.hero .info{justify-content:center}
+.hero h1{letter-spacing:-.02em}
+section h2{letter-spacing:-.01em}
+.vgrid{grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:20px}
+.vgrid>*,.card{border:0;border-radius:16px;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s}
+.vgrid>*:hover{transform:translateY(-4px);box-shadow:0 14px 34px #1e274026}
+.vgrid>p:hover{transform:none}
+@media(prefers-reduced-motion:reduce){.vgrid>*,.card{transition:none}.vgrid>*:hover{transform:none}}
+.hero p{margin-inline:auto}
+h1,h2{font-family:inherit}
+@media(min-width:901px){.btn-menu{display:none}}
+.vcard .vwhy{font-size:.75rem;border-top:1px dashed var(--line);padding-top:.35rem;margin-top:.35rem}
+.vwrap{display:flex;flex-direction:column;min-width:0}.vwrap>.vcard{flex:1}
+.vreport{align-self:flex-end;display:inline-flex;align-items:center;min-height:44px;padding:0 .5rem;font-size:.8rem;color:var(--muted)}
+/* videos first: compact hero */
+.hero{padding:24px 0 8px}.hero .eyebrow,.hero .kw,.hero .info{display:none}
+#azi{padding-top:16px}.today{font-weight:600;margin:.2rem 0 .8rem}
+@media (max-width:600px){.hero .tagline{display:none}}
+.hero .cta-row .btn.primary{border-radius:999px;padding:14px 26px;font-weight:800;background:#7b3fc4;color:#fff;box-shadow:0 8px 24px rgba(123,63,196,.3)}
+.trbox{display:inline-flex;gap:.5rem;align-items:center;flex-wrap:wrap}.trbox select{min-height:44px}
+/* featured video: the most popular one, large */
+@media (min-width:700px){#pop-grid>.vwrap:first-child{grid-column:span 2;grid-row:span 2}#pop-grid>.vwrap:first-child .vtitle{font-size:1.35rem}}
+main>section~section{content-visibility:auto;contain-intrinsic-size:auto 800px}
 </style>
-<link rel="stylesheet" href="theme.css">
 <link rel="alternate" type="application/rss+xml" title="PeerTube.ro" href="rss.xml">
 </head>
 <body id="top">
@@ -461,7 +491,7 @@ details.lang ul{max-height:70vh;overflow-y:auto;column-count:1}
   function obj(x){return x&&typeof x==="object"&&!Array.isArray(x)?x:null}
   function tagsOf(x){return arr(x,8).map(function(g){return S(g,40).replace(/\s+/g,"")}).filter(Boolean)}
   function link(href,cls){var a=el("a",cls);a.href=href;a.target="_blank";a.rel="noopener noreferrer";return a}
-  function img(src,cls,alt){var im=el("img",cls);im.src=src;im.alt=alt||"";im.loading="lazy";im.decoding="async";im.referrerPolicy="no-referrer";return im}
+  function img(src,cls,alt){var im=el("img",cls);im.src=src;im.alt=alt||"";im.width=320;im.height=180;if(!img.n){img.n=1;im.fetchPriority="high"}else im.loading="lazy";im.decoding="async";im.referrerPolicy="no-referrer";return im}
   function num(n){try{return new Intl.NumberFormat(I.lang()).format(N(n))}catch(e){return String(N(n))}}
   function fold(s){try{return String(s).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase()}catch(e){return String(s).toLowerCase()}}
   function ago(iso){
