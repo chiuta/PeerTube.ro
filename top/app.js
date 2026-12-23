@@ -38,6 +38,34 @@ function card(i) {
   const r = el('a', `⚑ ${S.report}`, 'report'); r.href = `mailto:alexio@trom.tf?subject=Raportare%20PeerTube.ro&body=${encodeURIComponent(i.url)}`; act.append(r);
   c.append(thumb(i), body); return c;
 }
+// Left column: six videos at a time, from different categories, rotating by itself.
+const ROT = 6;
+let rotList = [], rotAt = 0, rotStop = matchMedia('(prefers-reduced-motion: reduce)').matches;
+function showLatest() {
+  const n = rotList.length;
+  rotAt = n ? ((rotAt % n) + n) % n : 0;
+  $('latest').replaceChildren(...Array.from({ length: Math.min(ROT, n) }, (_, x) => rotList[(rotAt + x) % n]).map(([k, i]) => {
+    const c = el('article'); const a = link(i.url, i.title); if (i.lang) a.dataset.lang = i.lang;
+    const h = el('h4'); h.append(a); const d = el('div'); const s = el('small', i.server); s.append(el('span', when(i.date))); d.append(h, s, el('small', S.cats?.[k] || '')); c.append(thumb(i), d); return c;
+  }));
+  let nav = $('rot');
+  if (!nav) {
+    nav = el('div'); nav.id = 'rot';
+    const add = (text, label, fn) => { const b = button(text, '', fn); b.title = label; b.setAttribute('aria-label', label); nav.append(b); };
+    add('‹', 'Înapoi / Previous', () => step(-ROT)); add('', 'Pauză / Pause', () => { rotStop = !rotStop; showLatest(); }); add('›', 'Înainte / Next', () => step(ROT));
+    $('latest').before(nav);
+  }
+  nav.hidden = n <= ROT;
+  nav.children[1].textContent = rotStop ? '▶' : '❚❚';
+  nav.children[1].setAttribute('aria-pressed', rotStop);
+}
+function step(d) { rotAt += d; showLatest(); }
+setInterval(() => {
+  const list = $('latest'), box = list.parentElement;
+  if (rotStop || document.hidden || rotList.length <= ROT || box.matches(':hover') || box.contains(document.activeElement)) return;
+  list.classList.add('out');
+  setTimeout(() => { step(ROT); list.classList.remove('out'); }, 450);
+}, 12000);
 const BLOCKTAG = /^(misc|unknown)$/;
 function side() {
   const count = {};
@@ -48,10 +76,10 @@ function side() {
   $('tagbox').hidden = !top.length;
   const groups = new Map();
   for (const i of [...(data.fresh || data.items)].sort(SORTS.new)) { const k = i.cat >= 1 && i.cat <= 18 ? i.cat : 0; if (!groups.has(k)) groups.set(k, []); groups.get(k).push(i); }
-  $('latest').replaceChildren(...[...groups].sort((a, b) => (a[0] || 99) - (b[0] || 99)).flatMap(([k, list]) => [el('h3', S.cats?.[k] || '', 'cat'), ...list.map((i) => {
-    const c = el('article'); const a = link(i.url, i.title); if (i.lang) a.dataset.lang = i.lang;
-    const h = el('h4'); h.append(a); const d = el('div'); const s = el('small', i.server); s.append(el('span', when(i.date))); d.append(h, s); c.append(thumb(i), d); return c;
-  })]));
+  const cols = [...groups].sort((a, b) => (a[0] || 99) - (b[0] || 99)), total = cols.reduce((n, [, l]) => n + l.length, 0);
+  rotList = [];
+  for (let n = 0; rotList.length < total; n++) for (const [k, l] of cols) if (l[n]) rotList.push([k, l[n]]);
+  showLatest();
 }
 // Featured box above the feed: newest (or top) videos, filtered by category.
 let featNew = true, featCat = null, featUrl = '';

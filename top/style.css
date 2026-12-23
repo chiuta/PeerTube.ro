@@ -50,3 +50,6 @@ footer{text-align:center;padding:2rem 0;border-top:1px solid var(--line);margin-
 #featured .fstrip button{padding:0;border:2px solid transparent;border-radius:8px;overflow:hidden;aspect-ratio:16/9;min-height:0}#featured .fstrip button[aria-pressed="true"]{border-color:#8a3fd6}
 #featured .fstrip img{width:100%;height:100%;object-fit:cover;display:block}
 @media(max-width:520px){#featured .fstrip{grid-template-columns:repeat(3,minmax(0,1fr))}}
+#latest{transition:opacity .45s,transform .45s}#latest.out{opacity:0;transform:translateY(8px)}
+#rot{display:flex;justify-content:center;gap:.4rem;margin-bottom:.8rem}#rot[hidden]{display:none}#rot button{min-width:2.6rem;min-height:2rem;padding:.2rem .6rem;cursor:pointer}
+@media(prefers-reduced-motion:reduce){#latest{transition:none}}
