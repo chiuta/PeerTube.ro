@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:16:32.100Z",
+ "updated": "2026-12-23T10:22:04.573Z",
  "items": [
   {
    "platform": "peertube",
@@ -415,6 +415,26 @@
   },
   {
    "platform": "peertube",
+   "server": "aitv.hulo.site",
+   "url": "https://aitv.hulo.site/videos/watch/b09aec94-a12a-40a5-a1e2-e363d13137b0",
+   "date": "2026-12-15T16:54:12.643Z",
+   "title": "Luiz Gama - A liberdade como Missão",
+   "text": "Quem foi Luiz Gama? Conheça a história do abolicionista, escritor e jornalista que foi vendido ilegalmente pelo próprio pai aos dez anos e dedicou sua vida à luta contra a escravidão no Brasil.\n\nNeste episódio do Além do Retrato, acompanhamos a bi...",
+   "author": "Alemdoretratobrasil-2",
+   "tags": [
+    "education"
+   ],
+   "duration": 874,
+   "image": "",
+   "lang": "pl",
+   "score": 265,
+   "views": 180,
+   "likes": 17,
+   "rank": 22,
+   "window": 14
+  },
+  {
+   "platform": "peertube",
    "server": "tube.the-morpheus.de",
    "url": "https://tube.the-morpheus.de/videos/watch/0d572345-5a57-4fc9-aeb0-8c41e9df5091",
    "date": "2026-12-13T09:03:05.551Z",
@@ -430,7 +450,7 @@
    "score": 259,
    "views": 164,
    "likes": 19,
-   "rank": 22,
+   "rank": 23,
    "window": 14
   },
   {
@@ -450,7 +470,27 @@
    "score": 253,
    "views": 188,
    "likes": 13,
-   "rank": 23,
+   "rank": 24,
+   "window": 14
+  },
+  {
+   "platform": "peertube",
+   "server": "aitv.hulo.site",
+   "url": "https://aitv.hulo.site/videos/watch/bae50951-a9b5-4dab-b3e0-3a785118f40a",
+   "date": "2026-12-15T11:13:10.657Z",
+   "title": "A terra parou! Como um homem dá uma ordem e o céu obedece!",
+   "text": "O DIA EM QUE A TERRA PAROU! O MILAGRE DE JOSUÉ QUE FEZ O SOL FICAR NO CÉU!\r\n\r\nImagine estar no meio de uma batalha e perceber que o dia está chegando ao fim. Os inimigos estão fugindo, mas ainda não há tempo suficiente para conquistar a vitória.\r\n...",
+   "author": "Tonnybernardo65",
+   "tags": [
+    "animals"
+   ],
+   "duration": 761,
+   "image": "",
+   "lang": "pt",
+   "score": 251,
+   "views": 176,
+   "likes": 15,
+   "rank": 25,
    "window": 14
   },
   {
@@ -468,7 +508,7 @@
    "score": 246,
    "views": 236,
    "likes": 2,
-   "rank": 24,
+   "rank": 26,
    "window": 14
   },
   {
@@ -486,7 +526,7 @@
    "score": 240,
    "views": 210,
    "likes": 6,
-   "rank": 25,
+   "rank": 27,
    "window": 14
   },
   {
@@ -506,7 +546,7 @@
    "score": 240,
    "views": 150,
    "likes": 18,
-   "rank": 26,
+   "rank": 28,
    "window": 14
   },
   {
@@ -526,7 +566,7 @@
    "score": 239,
    "views": 184,
    "likes": 11,
-   "rank": 27,
+   "rank": 29,
    "window": 14
   },
   {
@@ -546,7 +586,27 @@
    "score": 230,
    "views": 190,
    "likes": 8,
-   "rank": 28,
+   "rank": 30,
+   "window": 14
+  },
+  {
+   "platform": "peertube",
+   "server": "aitv.hulo.site",
+   "url": "https://aitv.hulo.site/videos/watch/0af2636c-c2d2-4463-9e57-76aaa6a24deb",
+   "date": "2026-12-15T16:05:27.135Z",
+   "title": "The Lost Canvas  T3-EP1 - Em Busca da Esperança",
+   "text": "🙏 Apoie o Projeto Seiyaverse:\r\n\r\nSe você gosta do conteúdo e quer ajudar a acelerar a produção:\r\n\r\n💰 vaquinha: https://vaquinha.livepix.gg/seiyaverse-SSLCT3\r\n💰 Ko-Fi : https://ko-fi.com/seiyaverseofficial\r\n💰 SHOPEE: https://collshp.com/markwol...",
+   "author": "SeiyaVerse AI",
+   "tags": [
+    "animals"
+   ],
+   "duration": 1212,
+   "image": "",
+   "lang": "pt",
+   "score": 214,
+   "views": 169,
+   "likes": 9,
+   "rank": 31,
    "window": 14
   },
   {
@@ -566,7 +626,7 @@
    "score": 207,
    "views": 162,
    "likes": 9,
-   "rank": 29,
+   "rank": 32,
    "window": 14
   },
   {
@@ -584,7 +644,7 @@
    "score": 207,
    "views": 132,
    "likes": 15,
-   "rank": 30,
+   "rank": 33,
    "window": 14
   },
   {
@@ -604,7 +664,7 @@
    "score": 193,
    "views": 153,
    "likes": 8,
-   "rank": 31,
+   "rank": 34,
    "window": 14
   },
   {
@@ -624,7 +684,7 @@
    "score": 190,
    "views": 140,
    "likes": 10,
-   "rank": 32,
+   "rank": 35,
    "window": 14
   },
   {
@@ -644,7 +704,7 @@
    "score": 190,
    "views": 180,
    "likes": 2,
-   "rank": 33,
+   "rank": 36,
    "window": 14
   },
   {
@@ -664,7 +724,7 @@
    "score": 189,
    "views": 164,
    "likes": 5,
-   "rank": 34,
+   "rank": 37,
    "window": 14
   },
   {
@@ -682,7 +742,7 @@
    "score": 186,
    "views": 181,
    "likes": 1,
-   "rank": 35,
+   "rank": 38,
    "window": 14
   },
   {
@@ -702,7 +762,7 @@
    "score": 183,
    "views": 173,
    "likes": 2,
-   "rank": 36,
+   "rank": 39,
    "window": 14
   },
   {
@@ -720,7 +780,7 @@
    "score": 168,
    "views": 133,
    "likes": 7,
-   "rank": 37,
+   "rank": 40,
    "window": 14
   },
   {
@@ -738,7 +798,7 @@
    "score": 160,
    "views": 140,
    "likes": 4,
-   "rank": 38,
+   "rank": 41,
    "window": 14
   },
   {
@@ -758,7 +818,7 @@
    "score": 154,
    "views": 104,
    "likes": 10,
-   "rank": 39,
+   "rank": 42,
    "window": 14
   },
   {
@@ -778,7 +838,7 @@
    "score": 153,
    "views": 138,
    "likes": 3,
-   "rank": 40,
+   "rank": 43,
    "window": 14
   },
   {
@@ -796,7 +856,7 @@
    "score": 148,
    "views": 133,
    "likes": 3,
-   "rank": 41,
+   "rank": 44,
    "window": 14
   },
   {
@@ -816,7 +876,7 @@
    "score": 147,
    "views": 27,
    "likes": 24,
-   "rank": 42,
+   "rank": 45,
    "window": 14
   },
   {
@@ -836,7 +896,7 @@
    "score": 145,
    "views": 130,
    "likes": 3,
-   "rank": 43,
+   "rank": 46,
    "window": 14
   },
   {
@@ -856,7 +916,7 @@
    "score": 145,
    "views": 120,
    "likes": 5,
-   "rank": 44,
+   "rank": 47,
    "window": 14
   },
   {
@@ -876,69 +936,6 @@
    "score": 140,
    "views": 90,
    "likes": 10,
-   "rank": 45,
-   "window": 14
-  },
-  {
-   "platform": "peertube",
-   "server": "tilvids.com",
-   "url": "https://tilvids.com/videos/watch/49127043-c243-4972-a3ab-61d45226a5db",
-   "date": "2026-12-14T07:22:18.435Z",
-   "title": "Firefox Is Finally Innovating Again... And Vivaldi Is Fighting Back Against Ads",
-   "text": "A good ol browser watch! Vivaldi rebuilt their ad blocker from the ground up and re-added it back to the kitchen sink approach they've been going with and Firefox is actually innovating again (not that they weren't, but you know, naysayers and all...",
-   "author": "Linux User Space",
-   "tags": [
-    "entertainment"
-   ],
-   "duration": 1139,
-   "image": "https://tilvids.com/lazy-static/thumbnails/a6f62790-429c-48a8-b1ff-eded4c365e2b.png",
-   "lang": "en",
-   "score": 138,
-   "views": 98,
-   "likes": 8,
-   "rank": 46,
-   "window": 14
-  },
-  {
-   "platform": "peertube",
-   "server": "video.lemediatv.fr",
-   "url": "https://video.lemediatv.fr/videos/watch/d1423ce4-c5de-494f-8348-76e36ba14ca7",
-   "date": "2026-12-10T19:36:20.454Z",
-   "title": "MEDIAPART ACCUSE MÉLENCHON D'AVOIR RELAYÉ DES CONTENUS ANTISÉMITES",
-   "text": "🚨 SANS VOUS, LE MÉDIA VA DISPARAÎTRE  👉 https://lemediatv.fr/urgence2027\n\nSIGNEZ LA PÉTITION ! 👉  https://amnistie-lyceens.fr/\n\n🔴 Soutenez le Média ! 👉 https://soutenez.lemediatv.fr (CB - SEPA - Chèque)\n⚠️ Le Média est également diffusé sur l...",
-   "author": "Le Média",
-   "tags": [],
-   "duration": 3195,
-   "image": "https://video.lemediatv.fr/lazy-static/thumbnails/c5a77877-712b-4dc9-8ec6-24087e37c47e.jpg",
-   "lang": "fr",
-   "score": 138,
-   "views": 103,
-   "likes": 7,
-   "rank": 47,
-   "window": 14
-  },
-  {
-   "platform": "peertube",
-   "server": "toobnix.org",
-   "url": "https://toobnix.org/videos/watch/6516800c-11c8-4272-8d2c-c28496d5f10f",
-   "date": "2026-12-16T01:30:33.164Z",
-   "title": "BONUS-christine-webber #spritelyinstitute -KMP-Ramin-jh #lispygopherclimate #scheme #spritelyGoblins #mud #E",
-   "text": "Please see the thread for now: https://social.coop/@cwebber/117792842061824677\r\n\r\nhttps://spritely.institute/donate/ <- ask for an emacs OCapn (comint..?) mode please",
-   "author": "Lispy Gopher Climate extras",
-   "tags": [
-    "science & technology",
-    "spritelyinstitute",
-    "lispygopherclimate",
-    "scheme",
-    "spritelygoblins",
-    "mud"
-   ],
-   "duration": 4548,
-   "image": "https://toobnix.org/lazy-static/thumbnails/99752243-c4b5-43c1-a2eb-c8d97422f3da.png",
-   "lang": "en",
-   "score": 132,
-   "views": 72,
-   "likes": 12,
    "rank": 48,
    "window": 14
   }
@@ -948,21 +945,21 @@
   "fi": 1,
   "de": 60,
   "fr": 60,
-  "nl": 25,
-  "ar": 14,
+  "nl": 29,
+  "ar": 15,
   "it": 32,
   "eu": 17,
   "el": 6,
-  "es": 36,
-  "pl": 8,
+  "pl": 12,
+  "pt": 60,
+  "es": 37,
+  "ro": 5,
   "cs": 6,
-  "ro": 4,
-  "ru": 8,
+  "ru": 9,
   "zh": 1,
   "sv": 2,
   "da": 4,
   "eo": 1,
-  "pt": 21,
   "sl": 1,
   "fa": 5,
   "ja": 2,
@@ -977,6 +974,7 @@
   "no": 3,
   "nn": 2,
   "oc": 2,
+  "yi": 3,
   "sn": 1,
   "hi": 1,
   "cy": 1,
@@ -984,27 +982,27 @@
   "id": 1,
   "bn": 1
  },
- "instances": 1555,
+ "instances": 1615,
  "errors": [
+  "tube.fede.re: The operation was aborted due to timeout",
+  "tube.tchncs.de: The operation was aborted due to timeout",
   "peertube.ichigo.everydayimshuflin.com: fetch failed",
   "peertube.tweb.tv: fetch failed",
   "videos.cloudron.io: 502 https://videos.cloudron.io/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
+  "video.triplea.fr: fetch failed",
   "peertube.s2s.video: The operation was aborted due to timeout",
-  "peertube.kyriog.eu: fetch failed",
-  "veedeo.org: 502 https://veedeo.org/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
-  "tv.gravitons.org: 403 https://tv.gravitons.org/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
-  "vid.kinuseka.us: 502 https://vid.kinuseka.us/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
-  "peertube.luckow.org: The operation was aborted due to timeout",
-  "video.gresille.org: 502 https://video.gresille.org/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
-  "tv.arns.lt: 404 https://tv.arns.lt/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
-  "twctube.twc-zone.eu: The operation was aborted due to timeout",
-  "mytube.cooltux.net: 503 https://mytube.cooltux.net/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
+  "peertube.luckow.org: fetch failed",
+  "twctube.twc-zone.eu: fetch failed",
   "tube.nogafa.org: The operation was aborted due to timeout",
-  "tube.croustifed.net: 503 https://tube.croustifed.net/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
-  "videos.ahp-numerique.fr: 502 https://videos.ahp-numerique.fr/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
-  "media.mwit.ac.th: 403 https://media.mwit.ac.th/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
+  "veedeo.org: 502 https://veedeo.org/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
+  "peertube.kyriog.eu: fetch failed",
+  "vid.kinuseka.us: 502 https://vid.kinuseka.us/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
+  "tv.arns.lt: 404 https://tv.arns.lt/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
   "pastafriday.club: The operation was aborted due to timeout",
-  "peertube.mesnumeriques.fr: The operation was aborted due to timeout",
-  "video.troed.se: 502 https://video.troed.se/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false"
+  "tube.croustifed.net: fetch failed",
+  "mytube.cooltux.net: fetch failed",
+  "peertube.mesnumeriques.fr: fetch failed",
+  "videos.ahp-numerique.fr: 502 https://videos.ahp-numerique.fr/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
+  "media.mwit.ac.th: 403 https://media.mwit.ac.th/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false"
  ]
 }
