@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:14:53.133Z",
+ "updated": "2026-12-23T09:19:36.670Z",
  "items": [
   {
    "platform": "peertube",
@@ -85,7 +85,7 @@
    "platform": "peertube",
    "server": "garr.tv",
    "url": "https://garr.tv/videos/watch/683360e8-c738-4527-a22b-d1e01c3d522b",
-   "date": "2026-12-23T09:12:44.102Z",
+   "date": "2026-12-23T09:15:30.670Z",
    "title": "Acqua Alta Oceanografic Tower - UnderWater CAM -6 mt.",
    "text": "",
    "author": "AAOT - CNR-ISMAR - Channel 1",
@@ -227,17 +227,17 @@
   },
   {
    "platform": "peertube",
-   "server": "meyon.com.ye",
-   "url": "https://meyon.com.ye/videos/watch/fd313c74-dd19-4993-8a1e-b2dd3fde5ced",
-   "date": "2026-12-15T20:26:59.397Z",
-   "title": "الحلقة الثالثة عشر من المسلسل الايراني الاخطبوط",
-   "text": "",
-   "author": "قناة الأسرة كل الأسرة",
-   "image": "https://meyon.com.ye/lazy-static/thumbnails/f6c28689-0f08-4402-848f-81fac9ffca4b.jpg",
-   "lang": "ar",
-   "score": 976,
-   "views": 971,
-   "likes": 1,
+   "server": "bideoak.argia.eus",
+   "url": "https://bideoak.argia.eus/videos/watch/692a3489-0560-4ad7-9d23-ed8ea142bb3f",
+   "date": "2026-12-22T10:36:42.176Z",
+   "title": "Maialen Lujanbio:  “Hau ez da karrera pertsonala, baizik eta kontu soziolinguistiko eta kulturala”.",
+   "text": "Nafarroako Arenako (Iruñea) atetik laugarren txapela buruan atera zenetik 24 ordu ere pasatu ez direnean, “zurrunbiloa” darabil ahotan Maialen Lujanbio Zugastik (Hernani, Gipuzkoa, 1976). Finala oraindik aztertu gabe, irabazi izanaren poza, txapel...",
+   "author": "ARGIA.eus",
+   "image": "https://bideoak.argia.eus/lazy-static/thumbnails/8074ffb2-d7b9-4020-907f-f9c13ffee6f6.jpg",
+   "lang": "eu",
+   "score": 1255,
+   "views": 1255,
+   "likes": 0,
    "rank": 15,
    "window": 14
   },
@@ -307,6 +307,22 @@
   },
   {
    "platform": "peertube",
+   "server": "bideoak.argia.eus",
+   "url": "https://bideoak.argia.eus/videos/watch/f87f65d6-5ca5-432e-adb9-2b353e119d33",
+   "date": "2026-12-09T11:53:29.827Z",
+   "title": "Andoni Egaña: “Egoerak beste aldean jartzeak ematen dit sakontasun historikoa”",
+   "text": "Turista saldoa egon ohi den lekuan, herriko jendea baino ez dago Argiñano jatetxean, Zarauzko malekoian, udazken berantiarreko astearte goiz batez. Hantxe zitatu gaitu Andoni Egañak (Zarautz, Gipuzkoa, 1961). Egunak argitu aurretik jaiki da astebu...",
+   "author": "ARGIA.eus",
+   "image": "https://bideoak.argia.eus/lazy-static/thumbnails/ecd94205-8bfa-4df7-b699-f7d5939292e8.jpg",
+   "lang": "eu",
+   "score": 605,
+   "views": 605,
+   "likes": 0,
+   "rank": 20,
+   "window": 14
+  },
+  {
+   "platform": "peertube",
    "server": "peertube.heise.de",
    "url": "https://peertube.heise.de/videos/watch/1b2a5734-83a2-4dca-ba68-9915abf781e6",
    "date": "2026-12-13T08:00:51.096Z",
@@ -318,7 +334,7 @@
    "score": 480,
    "views": 330,
    "likes": 30,
-   "rank": 20,
+   "rank": 21,
    "window": 14
   },
   {
@@ -334,7 +350,7 @@
    "score": 429,
    "views": 424,
    "likes": 1,
-   "rank": 21,
+   "rank": 22,
    "window": 14
   },
   {
@@ -350,7 +366,7 @@
    "score": 415,
    "views": 410,
    "likes": 1,
-   "rank": 22,
+   "rank": 23,
    "window": 14
   },
   {
@@ -366,7 +382,7 @@
    "score": 412,
    "views": 292,
    "likes": 24,
-   "rank": 23,
+   "rank": 24,
    "window": 14
   },
   {
@@ -382,7 +398,7 @@
    "score": 409,
    "views": 409,
    "likes": 0,
-   "rank": 24,
+   "rank": 25,
    "window": 14
   },
   {
@@ -398,7 +414,7 @@
    "score": 388,
    "views": 308,
    "likes": 16,
-   "rank": 25,
+   "rank": 26,
    "window": 14
   },
   {
@@ -414,7 +430,7 @@
    "score": 387,
    "views": 357,
    "likes": 6,
-   "rank": 26,
+   "rank": 27,
    "window": 14
   },
   {
@@ -430,7 +446,7 @@
    "score": 385,
    "views": 375,
    "likes": 2,
-   "rank": 27,
+   "rank": 28,
    "window": 14
   },
   {
@@ -446,7 +462,7 @@
    "score": 354,
    "views": 324,
    "likes": 6,
-   "rank": 28,
+   "rank": 29,
    "window": 14
   },
   {
@@ -462,7 +478,7 @@
    "score": 335,
    "views": 270,
    "likes": 13,
-   "rank": 29,
+   "rank": 30,
    "window": 14
   },
   {
@@ -478,7 +494,7 @@
    "score": 325,
    "views": 325,
    "likes": 0,
-   "rank": 30,
+   "rank": 31,
    "window": 14
   },
   {
@@ -494,7 +510,7 @@
    "score": 322,
    "views": 312,
    "likes": 2,
-   "rank": 31,
+   "rank": 32,
    "window": 14
   },
   {
@@ -510,7 +526,7 @@
    "score": 314,
    "views": 259,
    "likes": 11,
-   "rank": 32,
+   "rank": 33,
    "window": 14
   },
   {
@@ -526,7 +542,7 @@
    "score": 297,
    "views": 297,
    "likes": 0,
-   "rank": 33,
+   "rank": 34,
    "window": 14
   },
   {
@@ -542,7 +558,7 @@
    "score": 274,
    "views": 194,
    "likes": 16,
-   "rank": 34,
+   "rank": 35,
    "window": 14
   },
   {
@@ -558,7 +574,7 @@
    "score": 273,
    "views": 268,
    "likes": 1,
-   "rank": 35,
+   "rank": 36,
    "window": 14
   },
   {
@@ -574,7 +590,7 @@
    "score": 265,
    "views": 180,
    "likes": 17,
-   "rank": 36,
+   "rank": 37,
    "window": 14
   },
   {
@@ -590,7 +606,7 @@
    "score": 257,
    "views": 257,
    "likes": 0,
-   "rank": 37,
+   "rank": 38,
    "window": 14
   },
   {
@@ -606,7 +622,7 @@
    "score": 253,
    "views": 188,
    "likes": 13,
-   "rank": 38,
+   "rank": 39,
    "window": 14
   },
   {
@@ -622,7 +638,7 @@
    "score": 253,
    "views": 253,
    "likes": 0,
-   "rank": 39,
+   "rank": 40,
    "window": 14
   },
   {
@@ -638,7 +654,7 @@
    "score": 253,
    "views": 163,
    "likes": 18,
-   "rank": 40,
+   "rank": 41,
    "window": 14
   },
   {
@@ -654,7 +670,7 @@
    "score": 251,
    "views": 251,
    "likes": 0,
-   "rank": 41,
+   "rank": 42,
    "window": 14
   },
   {
@@ -670,7 +686,7 @@
    "score": 251,
    "views": 176,
    "likes": 15,
-   "rank": 42,
+   "rank": 43,
    "window": 14
   },
   {
@@ -686,7 +702,7 @@
    "score": 246,
    "views": 246,
    "likes": 0,
-   "rank": 43,
+   "rank": 44,
    "window": 14
   },
   {
@@ -702,7 +718,7 @@
    "score": 240,
    "views": 210,
    "likes": 6,
-   "rank": 44,
+   "rank": 45,
    "window": 14
   },
   {
@@ -718,7 +734,7 @@
    "score": 240,
    "views": 150,
    "likes": 18,
-   "rank": 45,
+   "rank": 46,
    "window": 14
   },
   {
@@ -734,7 +750,7 @@
    "score": 238,
    "views": 183,
    "likes": 11,
-   "rank": 46,
+   "rank": 47,
    "window": 14
   },
   {
@@ -750,42 +766,26 @@
    "score": 234,
    "views": 229,
    "likes": 1,
-   "rank": 47,
-   "window": 14
-  },
-  {
-   "platform": "peertube",
-   "server": "video.qlub.social",
-   "url": "https://video.qlub.social/videos/watch/6094c794-b6f5-4abd-bce6-00ea38d79a20",
-   "date": "2026-12-22T18:18:33.765Z",
-   "title": "Bon Pasteur chante Noël 2026",
-   "text": "Les enfants de l’école Bon-Pasteur de Grande-Rivière nous plongent dans l’ambiance des Fêtes avec des chansons de Noël et une danse en ligne réunissant tous les élèves!",
-   "author": "TVRP",
-   "image": "https://video.qlub.social/lazy-static/thumbnails/3e5e31ed-1cfe-4332-b37c-a1210741d1f6.jpg",
-   "lang": "fr",
-   "score": 232,
-   "views": 232,
-   "likes": 0,
    "rank": 48,
    "window": 14
   }
  ],
  "languages": {
-  "ro": 16,
+  "ro": 15,
   "en": 60,
   "fi": 1,
   "de": 60,
   "fr": 60,
-  "ru": 47,
+  "ru": 38,
   "nl": 60,
-  "ar": 31,
+  "eu": 27,
   "it": 60,
   "el": 6,
   "pt": 60,
+  "ar": 13,
   "nn": 10,
-  "pl": 28,
+  "pl": 27,
   "es": 60,
-  "eu": 24,
   "cs": 10,
   "ko": 5,
   "zh": 13,
@@ -798,17 +798,17 @@
   "bg": 1,
   "sl": 1,
   "fa": 6,
-  "hr": 1,
   "af": 1,
   "sk": 1,
   "ka": 1,
-  "ca": 3,
   "tr": 5,
+  "ca": 1,
   "sw": 1,
   "ta": 1,
   "lt": 8,
   "hu": 8,
   "tok": 23,
+  "br": 3,
   "rcf": 2,
   "av": 1,
   "id": 5,
@@ -823,33 +823,34 @@
   "fsl": 2,
   "gl": 1,
   "sn": 1,
+  "sq": 1,
   "su": 1,
   "he": 4,
-  "br": 2,
+  "hr": 1,
   "bn": 2,
   "th": 1
  },
- "instances": 1585,
+ "instances": 1552,
  "errors": [
   "peertube.ichigo.everydayimshuflin.com: fetch failed",
+  "fair.tube: The operation was aborted due to timeout",
+  "peertube.dynlinux.io: The operation was aborted due to timeout",
   "peertube.tweb.tv: fetch failed",
   "videos.cloudron.io: 502 https://videos.cloudron.io/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
-  "bideoak.argia.eus: 429 https://bideoak.argia.eus/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
-  "fair.tube: The operation was aborted due to timeout",
-  "tube.hoga.fr: The operation was aborted due to timeout",
+  "video.triplea.fr: fetch failed",
   "peertube.s2s.video: The operation was aborted due to timeout",
-  "peertube.kyriog.eu: fetch failed",
+  "peertube.luckow.org: fetch failed",
+  "twctube.twc-zone.eu: fetch failed",
   "veedeo.org: 502 https://veedeo.org/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
-  "peertube.luckow.org: The operation was aborted due to timeout",
+  "peertube.kyriog.eu: fetch failed",
   "vid.kinuseka.us: 502 https://vid.kinuseka.us/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
-  "tv.gravitons.org: 403 https://tv.gravitons.org/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
-  "tv.arns.lt: 404 https://tv.arns.lt/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
-  "twctube.twc-zone.eu: The operation was aborted due to timeout",
   "tube.nogafa.org: The operation was aborted due to timeout",
-  "mytube.cooltux.net: 503 https://mytube.cooltux.net/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
-  "tube.croustifed.net: 503 https://tube.croustifed.net/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
+  "tv.arns.lt: 404 https://tv.arns.lt/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
+  "pastafriday.club: The operation was aborted due to timeout",
+  "tube.croustifed.net: fetch failed",
+  "mytube.cooltux.net: fetch failed",
   "videos.ahp-numerique.fr: 502 https://videos.ahp-numerique.fr/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
   "media.mwit.ac.th: 403 https://media.mwit.ac.th/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
-  "pastafriday.club: The operation was aborted due to timeout"
+  "peertube.louisematic.site: The operation was aborted due to timeout"
  ]
 }
