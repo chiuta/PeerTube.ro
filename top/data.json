@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:19:36.670Z",
+ "updated": "2026-12-23T09:51:12.356Z",
  "items": [
   {
    "platform": "peertube",
@@ -9,10 +9,14 @@
    "title": "Eolie",
    "text": "*Pecora E., Prestifilippo M., Lodato L., Biale E., Principato P., Calvagna F., Ciancitto F., Sassano M. (2025)*\r\n**Aeolian's TV channel (AeolianTVChn)**\r\nIstituto Nazionale di Geofisica e Vulcanologia (INGV), https://doi.org/10.13127/aeolian/tvchn",
    "author": "INGV Catania",
+   "tags": [
+    "open science"
+   ],
+   "duration": 0,
    "image": "https://garr.tv/lazy-static/thumbnails/2a60509d-f68b-4d3d-97f3-a1563c332162.jpg",
    "lang": "zxx",
    "score": 100015,
-   "views": 103344,
+   "views": 103347,
    "likes": 3,
    "rank": 1,
    "window": 14
@@ -25,6 +29,10 @@
    "title": "Etna",
    "text": "*Pecora E., Prestifilippo M., Biale E., Principato P., Calvagna F., Ciancitto F., Sassano M. (2025)*\r\n**Etna's TV channel (EtnaTVChn)**\r\nIstituto Nazionale di Geofisica e Vulcanologia (INGV), https://doi.org/10.13127/etna/tvchn",
    "author": "INGV Catania",
+   "tags": [
+    "open science"
+   ],
+   "duration": 0,
    "image": "https://garr.tv/lazy-static/thumbnails/225b79ab-1b84-4cd5-a65c-4dc22b5d0fb7.jpg",
    "lang": "zxx",
    "score": 100010,
@@ -41,10 +49,14 @@
    "title": "Jurnal FM: Live",
    "text": "",
    "author": "Jurnal FM",
+   "tags": [
+    "entertainment"
+   ],
+   "duration": 0,
    "image": "https://stream.jurnalfm.md/static/thumbnails/d3258a43-e2a0-4b69-b0bc-3fdec8a9ca59.jpg",
    "lang": "ro",
    "score": 100005,
-   "views": 166289,
+   "views": 166295,
    "likes": 1,
    "rank": 3,
    "window": 14
@@ -57,10 +69,14 @@
    "title": "Live0: Moldova1",
    "text": "TV Moldova1 este canalul public de televiziune din Republica Moldova.",
    "author": "live",
+   "tags": [
+    "people"
+   ],
+   "duration": 0,
    "image": "https://v0.trm.md/lazy-static/thumbnails/140024fe-f23b-4c6e-b724-07983d476141.webp",
    "lang": "ro",
    "score": 100005,
-   "views": 373473,
+   "views": 373486,
    "likes": 1,
    "rank": 4,
    "window": 14
@@ -73,28 +89,16 @@
    "title": "Live0: Moldova2",
    "text": "TV Moldova2 este canalul public de televiziune din Republica Moldova.",
    "author": "live",
+   "tags": [
+    "people"
+   ],
+   "duration": 0,
    "image": "https://v0.trm.md/lazy-static/thumbnails/a286cb29-4582-4b98-b26b-6b942abe1b19.webp",
    "lang": "ro",
-   "score": 76785,
-   "views": 76785,
+   "score": 76788,
+   "views": 76788,
    "likes": 0,
    "rank": 5,
-   "window": 14
-  },
-  {
-   "platform": "peertube",
-   "server": "garr.tv",
-   "url": "https://garr.tv/videos/watch/683360e8-c738-4527-a22b-d1e01c3d522b",
-   "date": "2026-12-23T09:15:30.670Z",
-   "title": "Acqua Alta Oceanografic Tower - UnderWater CAM -6 mt.",
-   "text": "",
-   "author": "AAOT - CNR-ISMAR - Channel 1",
-   "image": "https://garr.tv/lazy-static/thumbnails/aef22918-bb64-48eb-955b-54e3b73afa86.jpg",
-   "lang": "zxx",
-   "score": 46099,
-   "views": 46089,
-   "likes": 2,
-   "rank": 6,
    "window": 14
   },
   {
@@ -105,12 +109,16 @@
    "title": "90's Trance, Techno & Acid Radio with Johan N. Lecander",
    "text": "A 24/7 rotation of DJ sets that covers noteworthy labels from the 90s and various techno, acid and trance sets from all eras, all mixed by Johan N. Lecander",
    "author": "AssortedTrance, Techno & Acid",
+   "tags": [
+    "music"
+   ],
+   "duration": 0,
    "image": "https://v.basspistol.org/lazy-static/thumbnails/c4049fa5-cbd1-4aa3-9ebf-287275d108d0.jpg",
    "lang": "en",
-   "score": 14217,
-   "views": 13867,
+   "score": 14218,
+   "views": 13868,
    "likes": 70,
-   "rank": 7,
+   "rank": 6,
    "window": 14
   },
   {
@@ -121,12 +129,16 @@
    "title": "ON AIR",
    "text": "Now Playing from New Ellijay TV",
    "author": "New Ellijay TV",
+   "tags": [
+    "entertainment"
+   ],
+   "duration": 0,
    "image": "https://vod.newellijay.tv/lazy-static/thumbnails/7e7de774-689c-4367-aced-9f9fcce5777e.jpg",
    "lang": "",
    "score": 8142,
    "views": 8097,
    "likes": 9,
-   "rank": 8,
+   "rank": 7,
    "window": 14
   },
   {
@@ -137,12 +149,16 @@
    "title": "Warum die ARD sich weigert diesen Werbespot zu zeigen | mit Käptn Peng",
    "text": "Unterstütze uns und werde jetzt Teil der Bande: https://bande.funfacts.de/join \r\n\r\nErlebe die Show live – Tickets gibt’s hier: https://www.funfacts.de/tickets-kaufen\r\n\r\nHole dir jetzt den Fun Facts-Merch: https://shop.funfacts.de/\r\n\r\nWas hat Nietz...",
    "author": "funfacts.de",
+   "tags": [
+    "news & politics"
+   ],
+   "duration": 1229,
    "image": "",
    "lang": "de",
-   "score": 5403,
-   "views": 4628,
+   "score": 5404,
+   "views": 4629,
    "likes": 155,
-   "rank": 9,
+   "rank": 8,
    "window": 14
   },
   {
@@ -153,12 +169,14 @@
    "title": "Arcom : l'État déclare la guerre aux médias indés et aux réseaux sociaux",
    "text": "Soutenez Blast, nouveau média indépendant : https://www.blast-info.fr/soutenir\r\n\r\nEn novembre 2025, l’Arcom annonce vouloir réguler les créateurs de contenus et médias influents pour la présidentielle. \r\nDes mesures aussi floues que les sanctions ...",
    "author": "blast, le souffle de l’info",
+   "tags": [],
+   "duration": 6170,
    "image": "https://video.blast-info.fr/lazy-static/thumbnails/369c180a-d4fb-45b6-8f18-f6944e7db742.jpg",
    "lang": "fr",
-   "score": 4579,
-   "views": 4484,
+   "score": 4589,
+   "views": 4494,
    "likes": 19,
-   "rank": 10,
+   "rank": 9,
    "window": 14
   },
   {
@@ -169,12 +187,14 @@
    "title": "Sophia Aram : \"l’humoriste\" qui ne fait plus rire que l'extrême droite",
    "text": "Soutenez Blast, nouveau média indépendant : https://www.blast-info.fr/soutenir\r\n\r\n« Chère Sophia Aram, difficile de savoir si vous êtes plutôt une humoriste ratée qui tente, péniblement, de faire des éditoriaux, ou plutôt une éditorialiste ratée q...",
    "author": "blast, le souffle de l’info",
+   "tags": [],
+   "duration": 1180,
    "image": "https://video.blast-info.fr/lazy-static/thumbnails/9550e7a0-5b12-40bb-aef8-24c7c32336f1.jpg",
    "lang": "fr",
-   "score": 4344,
-   "views": 4254,
+   "score": 4349,
+   "views": 4259,
    "likes": 18,
-   "rank": 11,
+   "rank": 10,
    "window": 14
   },
   {
@@ -185,11 +205,33 @@
    "title": "Wie diese Anzugmafia uns alle manipuliert | mit Karoline Herfurth & LobbyControl",
    "text": "Erfahre mehr über den Klima-Walk-of-Shame: https://klima-walk-of-shame.de \r\n\r\nUnterstütze uns und werde jetzt Teil der Bande: https://bande.funfacts.de/join \r\n\r\nErlebe die Show live – Tickets gibt’s hier: https://www.funfacts.de/tickets-kaufen\r\n\r\n...",
    "author": "funfacts.de",
+   "tags": [
+    "news & politics"
+   ],
+   "duration": 712,
    "image": "",
    "lang": "de",
-   "score": 3748,
-   "views": 3163,
+   "score": 3751,
+   "views": 3166,
    "likes": 117,
+   "rank": 11,
+   "window": 14
+  },
+  {
+   "platform": "peertube",
+   "server": "tube.azbyka.ru",
+   "url": "https://tube.azbyka.ru/videos/watch/e2654b60-2da3-44fb-984b-61387be6aac2",
+   "date": "2026-12-10T07:05:25.739Z",
+   "title": "Ошибочные доводы против бессмертия души",
+   "text": "",
+   "author": "Main azbyka channel",
+   "tags": [],
+   "duration": 1128,
+   "image": "https://tube.azbyka.ru/lazy-static/thumbnails/a71a119b-78ef-485e-8751-0bb5a5ad67e5.jpg",
+   "lang": "ru",
+   "score": 1515,
+   "views": 1515,
+   "likes": 0,
    "rank": 12,
    "window": 14
   },
@@ -201,28 +243,16 @@
    "title": "Is Firefox getting GOOD again? A look at all they've done in a year!",
    "text": "Try out Joplin, one of the best Open Source Note taking apps, and use code LINUXEXPERIMENT for 25% off your first billing cycle for Joplin Cloud: https://joplinapp.org/?source=TheLinuxEXP\r\n\r\n\r\nGrab a brand new laptop or desktop running Linux: http...",
    "author": "The Linux Experiment",
+   "tags": [
+    "science & technology"
+   ],
+   "duration": 1522,
    "image": "https://tilvids.com/lazy-static/thumbnails/91176178-bc42-4816-ac5a-e5a0c556aa08.jpg",
    "lang": "en",
-   "score": 1474,
+   "score": 1479,
    "views": 1004,
-   "likes": 94,
+   "likes": 95,
    "rank": 13,
-   "window": 14
-  },
-  {
-   "platform": "peertube",
-   "server": "tube.azbyka.ru",
-   "url": "https://tube.azbyka.ru/videos/watch/e2654b60-2da3-44fb-984b-61387be6aac2",
-   "date": "2026-12-10T07:05:25.739Z",
-   "title": "Ошибочные доводы против бессмертия души",
-   "text": "",
-   "author": "Main azbyka channel",
-   "image": "https://tube.azbyka.ru/lazy-static/thumbnails/a71a119b-78ef-485e-8751-0bb5a5ad67e5.jpg",
-   "lang": "ru",
-   "score": 1458,
-   "views": 1458,
-   "likes": 0,
-   "rank": 14,
    "window": 14
   },
   {
@@ -233,11 +263,33 @@
    "title": "Maialen Lujanbio:  “Hau ez da karrera pertsonala, baizik eta kontu soziolinguistiko eta kulturala”.",
    "text": "Nafarroako Arenako (Iruñea) atetik laugarren txapela buruan atera zenetik 24 ordu ere pasatu ez direnean, “zurrunbiloa” darabil ahotan Maialen Lujanbio Zugastik (Hernani, Gipuzkoa, 1976). Finala oraindik aztertu gabe, irabazi izanaren poza, txapel...",
    "author": "ARGIA.eus",
+   "tags": [
+    "art"
+   ],
+   "duration": 1013,
    "image": "https://bideoak.argia.eus/lazy-static/thumbnails/8074ffb2-d7b9-4020-907f-f9c13ffee6f6.jpg",
    "lang": "eu",
-   "score": 1255,
-   "views": 1255,
+   "score": 1312,
+   "views": 1312,
    "likes": 0,
+   "rank": 14,
+   "window": 14
+  },
+  {
+   "platform": "peertube",
+   "server": "meyon.com.ye",
+   "url": "https://meyon.com.ye/videos/watch/fd313c74-dd19-4993-8a1e-b2dd3fde5ced",
+   "date": "2026-12-15T20:26:59.397Z",
+   "title": "الحلقة الثالثة عشر من المسلسل الايراني الاخطبوط",
+   "text": "",
+   "author": "قناة الأسرة كل الأسرة",
+   "tags": [],
+   "duration": 3038,
+   "image": "https://meyon.com.ye/lazy-static/thumbnails/f6c28689-0f08-4402-848f-81fac9ffca4b.jpg",
+   "lang": "ar",
+   "score": 976,
+   "views": 971,
+   "likes": 1,
    "rank": 15,
    "window": 14
   },
@@ -249,6 +301,11 @@
    "title": "JETZT SCHON ...",
    "text": "Das NEINhorn hat jetzt schon keinen Bock mehr, ihr dafür aber hoffentlich umso mehr! #Neinhorn ✨",
    "author": "Marc-Uwe Kling",
+   "tags": [
+    "entertainment",
+    "neinhorn"
+   ],
+   "duration": 24,
    "image": "",
    "lang": "de",
    "score": 968,
@@ -265,6 +322,10 @@
    "title": "GitLab caught prompt-injecting, a \"safe\" AUR and Ubuntu Studio dev quits - Linux Weekly News",
    "text": "Check out Internxt and get 85% off the first month of your annual plan: https://internxt.com/thelinuxexp\r\n\r\nGrab a brand new laptop or desktop running Linux: https://www.tuxedocomputers.com/en#\r\n\r\n\r\n👏 SUPPORT THE CHANNEL:\r\nGet access to:\r\n- a Dai...",
    "author": "The Linux Experiment",
+   "tags": [
+    "science & technology"
+   ],
+   "duration": 2048,
    "image": "https://tilvids.com/lazy-static/thumbnails/9a5894a9-fe9b-492a-9884-ba98c04393af.jpg",
    "lang": "en",
    "score": 805,
@@ -281,6 +342,10 @@
    "title": "What’s next, Jolla? - Summary of the Roadmap Questionnaire - 2026-12-17 (uncut)",
    "text": "Join the Jolla team for an open discussion and meet the Jolla smartPad as the next product. Discussion about what more is next for Jolla in 2027.\r\n\r\n Live times (Finland time, **EET**):\r\n* Tuesday, 17 December, 19:00–20:30\r\n\r\n[00:08:56] Session s...",
    "author": "Jolla",
+   "tags": [
+    "science & technology"
+   ],
+   "duration": 5581,
    "image": "https://friprogramvarusyndikatet.tv/lazy-static/thumbnails/51209e54-7d41-46da-8683-038950a20d51.png",
    "lang": "en",
    "score": 725,
@@ -297,6 +362,10 @@
    "title": "ADEUS YOUTUBE? NOVA PLATAFORMA CHEGA em 2027 E PROMETE PAGAR CRIADORES COM IA!",
    "text": "🚨 UMA NOVA PLATAFORMA DE VÍDEOS ESTÁ CHEGANDO AO BRASIL EM 2027 E PODE MUDAR O FUTURO DA CRIAÇÃO DE CONTEÚDO!\n\nCom a promessa de utilizar inteligência artificial para abrir novas possibilidades de monetização, essa novidade surge como uma possíve...",
    "author": "Se Mexa",
+   "tags": [
+    "education"
+   ],
+   "duration": 693,
    "image": "",
    "lang": "pt",
    "score": 693,
@@ -313,6 +382,10 @@
    "title": "Andoni Egaña: “Egoerak beste aldean jartzeak ematen dit sakontasun historikoa”",
    "text": "Turista saldoa egon ohi den lekuan, herriko jendea baino ez dago Argiñano jatetxean, Zarauzko malekoian, udazken berantiarreko astearte goiz batez. Hantxe zitatu gaitu Andoni Egañak (Zarautz, Gipuzkoa, 1961). Egunak argitu aurretik jaiki da astebu...",
    "author": "ARGIA.eus",
+   "tags": [
+    "art"
+   ],
+   "duration": 911,
    "image": "https://bideoak.argia.eus/lazy-static/thumbnails/ecd94205-8bfa-4df7-b699-f7d5939292e8.jpg",
    "lang": "eu",
    "score": 605,
@@ -329,10 +402,14 @@
    "title": "So manipulieren Filme mit Farbe",
    "text": "Filme manipulieren uns mit Farben – im positiven Sinne. Wie Regisseure und Coloristinnen mit gezielter Farbgebung eure Emotionen steuern, zeigen wir anhand von Hollywood-Klassikern.\r\n\r\n► Zum Artikel: https://heise.de/s/00YK4\r\n\r\nLust auf ausführlic...",
    "author": "heise_ct_videos",
+   "tags": [
+    "science & technology"
+   ],
+   "duration": 689,
    "image": "",
    "lang": "de",
-   "score": 480,
-   "views": 330,
+   "score": 481,
+   "views": 331,
    "likes": 30,
    "rank": 21,
    "window": 14
@@ -345,6 +422,11 @@
    "title": "Το Νήμα | Ρουβίκωνας: Πότε η πολιτική δράση βαφτίζεται «συμμορία»;",
    "text": "Πιάνουμε [#ΤοΝήμα](https://video.omniatv.com/c/tonima/videos) της δίωξης που αντιμετωπίζουν 7 μέλη της πολιτικής συλλογικότητας «Ρουβίκωνας», στην υπόθεση που πρόκειται να εκδικαστεί στις 18 Δεκεμβρίου.\r\n\r\nΣυζητήσαμε στο Βοξ για την υπόθεση, τις ε...",
    "author": "Το Νήμα",
+   "tags": [
+    "news & politics",
+    "τονήμα"
+   ],
+   "duration": 5129,
    "image": "https://video.omniatv.com/lazy-static/thumbnails/2b5ee7a8-ec6a-406b-abfc-634b04aa4c11.png",
    "lang": "el",
    "score": 429,
@@ -361,6 +443,8 @@
    "title": "Weihnachten im Rechenzentrum",
    "text": "",
    "author": "Universitätsrechenzentrum",
+   "tags": [],
+   "duration": 87,
    "image": "https://grypstube.uni-greifswald.de/lazy-static/thumbnails/acf50c98-2505-469c-a6a2-196d93041082.jpg",
    "lang": "",
    "score": 415,
@@ -377,10 +461,14 @@
    "title": "Reverse Engineering ist crazy",
    "text": "Warum redet die Keno-Gans nur noch von Giraffen? \r\n\r\nLinks aus dem Video:\r\n\r\n► Unser Video zu ArtCraft: https://youtu.be/3zqh0gpyZDI\r\n► Desktop Goose: https://samperson.itch.io/desktop-goose\r\n► Celeste auf Steam: https://store.steampowered.com/app...",
    "author": "c’t 3003",
+   "tags": [
+    "science & technology"
+   ],
+   "duration": 942,
    "image": "",
    "lang": "de",
-   "score": 412,
-   "views": 292,
+   "score": 413,
+   "views": 293,
    "likes": 24,
    "rank": 24,
    "window": 14
@@ -393,6 +481,8 @@
    "title": "Box Dividers Insert",
    "text": "Folding instructions for the 'divider-insert' model: an inlay to add compartments to other boxes.\r\n\r\nUnlike most dividers, that look more like fences, this model uses thick, double folded hollow walls. It takes to parts, that are put on top of eac...",
    "author": "templatemaker instructions",
+   "tags": [],
+   "duration": 4,
    "image": "",
    "lang": "en",
    "score": 409,
@@ -409,6 +499,10 @@
    "title": "Lokale KI macht tippen überflüssig",
    "text": "Endlich Selbstgespräche führen, ohne dass die Cloud mithört.\r\n\r\n► Wie sich dieser Channel finanziert: https://www.youtube.com/watch?v=xWLRoMP3rLU&t \r\n\r\n► DER 3003-HYPE-NEWSLETTER: https://ct.de/hype\r\n\r\n► Links aus dem Video:\r\nWispr Flow: https://w...",
    "author": "c’t 3003",
+   "tags": [
+    "science & technology"
+   ],
+   "duration": 1168,
    "image": "",
    "lang": "de",
    "score": 388,
@@ -425,6 +519,10 @@
    "title": "Santa's news",
    "text": "Santa Sami's report from the Santa workshop at HQ. Greetings from Santa's team and some delivery updates. \r\n\r\nSubtitles by Friprogramvarusyndikatet.",
    "author": "Jolla",
+   "tags": [
+    "science & technology"
+   ],
+   "duration": 150,
    "image": "https://friprogramvarusyndikatet.tv/lazy-static/thumbnails/8487ba43-c2f1-489f-b427-07185c94f123.jpg",
    "lang": "en",
    "score": 387,
@@ -441,6 +539,12 @@
    "title": "تعز العز🫡برنامج الحاصل 🔹 الموسم الثامن 8️⃣ الحلقة الثالثة عشرة 1️⃣3️⃣",
    "text": "تعز العز 😬 برنامج الحاصل 🔹 الموسم الثامن 8️⃣ الحلقة الثالثة عشرة 1️⃣3️⃣\r\n\r\n#الحاصل\r\n#الحاصل8",
    "author": "برنامج الحاصل - Alhasil",
+   "tags": [
+    "programs",
+    "الحاصل",
+    "الحاصل8"
+   ],
+   "duration": 2511,
    "image": "https://meyon.com.ye/lazy-static/thumbnails/8ac2464c-994c-417d-a854-60d44b61adc8.jpg",
    "lang": "ar",
    "score": 385,
@@ -457,6 +561,8 @@
    "title": "Olivier Besancenot choque le plateau de BFM sur le mouvement social",
    "text": "Olivier Besancenot, membre du Nouveau Parti Anticapitaliste, est invité sur le plateau de BFM pour parler salaire, manifestation, mouvements sociaux, et présidentielles.\n\nPour changer le système :\nRéclamer le RIC constituant : https://petitions.as...",
    "author": "ethique_et_tac",
+   "tags": [],
+   "duration": 647,
    "image": "https://indymotion.fr/lazy-static/thumbnails/de147417-eb88-44b0-b4de-bbe623afc1b9.jpg",
    "lang": "fr",
    "score": 354,
@@ -473,6 +579,10 @@
    "title": "Lety Does Playing the Clue Advent Calendar: Secrets Under Snowfall, Day 15",
    "text": "It's part 15 of my daily Clue/Cluedo puzzles, and everyone's a‐scheming and a‐plotting how to get out from under Boddy Black's thumb. Everyone, including Solicitor Peacock, whose figurine has finally been revealed! And oh my gosh, it's giving moth...",
    "author": "Lety Does Stuff 🔕",
+   "tags": [
+    "gaming"
+   ],
+   "duration": 403,
    "image": "https://peertube.doesstuff.social/lazy-static/thumbnails/c10bd031-b280-4950-9534-58dbfd5286a8.jpg",
    "lang": "en",
    "score": 335,
@@ -489,6 +599,8 @@
    "title": "Cuisiner au milieu de l'océan Atlantique. Qu'est-ce qui pourrait bien mal tourner ? 🌊\n\nPas de sol stable, n",
    "text": "Cuisiner au milieu de l’océan Atlantique. Qu’est-ce qui pourrait bien mal tourner ? 🌊\n\nPas de sol stable, pas de mer calme, aucune chance de garder quoi que ce soit à sa place.\n\nLes casseroles glissent, les ingrédients s’envolent, l’eau éclabouss...",
    "author": "Krobot Instagram",
+   "tags": [],
+   "duration": 26,
    "image": "https://koreus.tv/lazy-static/thumbnails/7838c34e-37e7-425b-a14f-ccbe277d559f.jpg",
    "lang": "fr",
    "score": 325,
@@ -499,34 +611,22 @@
   },
   {
    "platform": "peertube",
-   "server": "lokalmedial.de",
-   "url": "https://lokalmedial.de/videos/watch/577fed4f-aa7f-4d0d-8c16-e7a4e87eb04f",
-   "date": "2026-12-09T09:31:17.837Z",
-   "title": "CORAX bleibt an!",
-   "text": "**Unterstütze unabhängiges Radio in Sachsen-Anhalt!**\r\n\r\nhttps://ffk.radiocorax.de/\r\n\r\nVielen Dank an die Mobile Opferberatung, Halle gegen Rechts, Werkleitz e.V. und die Gesellschaft für Medienpädagogik und Kommunikationskultur (GMK) / Landesgrup...",
-   "author": "Radio Corax",
-   "image": "https://lokalmedial.de/lazy-static/thumbnails/7afa6a4f-46c8-497a-a506-753c6a70541e.png",
-   "lang": "de",
-   "score": 322,
-   "views": 312,
-   "likes": 2,
-   "rank": 32,
-   "window": 14
-  },
-  {
-   "platform": "peertube",
    "server": "framatube.org",
    "url": "https://framatube.org/videos/watch/24ebdaa4-07b6-4553-895c-54d96208b323",
    "date": "2026-12-09T20:39:00.136Z",
    "title": "Richard M. Stallman (RMS) - Freedom, encryption, and privacy",
    "text": "Chief GNUisance and FSF founder Richard M. Stallman (RMS) speaks on the topics of free software, encryption, and privacy at FSF's EncryptFest 2026 event.\r\n\r\nSupport the [FSF](https://fsf.org) and the [GNU Project](https://gnu.org)!",
    "author": "Free Software Foundation channel",
+   "tags": [
+    "activism"
+   ],
+   "duration": 339,
    "image": "https://framatube.org/lazy-static/thumbnails/4826c956-d63d-4e71-b238-5146505f21f8.jpg",
    "lang": "en",
    "score": 314,
    "views": 259,
    "likes": 11,
-   "rank": 33,
+   "rank": 32,
    "window": 14
   },
   {
@@ -537,12 +637,14 @@
    "title": "«Ожидал погрузиться в ад, а оказался в раю». Священник, который исповедует убийц",
    "text": "",
    "author": "Main azbyka channel",
+   "tags": [],
+   "duration": 1736,
    "image": "https://tube.azbyka.ru/lazy-static/thumbnails/0087c1cd-e9bc-4323-befe-1a353e2f363e.jpg",
    "lang": "ru",
    "score": 297,
    "views": 297,
    "likes": 0,
-   "rank": 34,
+   "rank": 33,
    "window": 14
   },
   {
@@ -553,12 +655,16 @@
    "title": "Lety Does Playing the Clue Advent Calendar: Secrets Under Snowfall, Day 8",
    "text": "Things are very precarious in part eight, as today's Clue/Cluedo daily puzzle involves making very tiny little cuts on very thick paper using very big scissors, all to make the world's ugliest paper snowflake~~ Lowkey feel like the folks at Clue h...",
    "author": "Lety Does Stuff 🔕",
+   "tags": [
+    "gaming"
+   ],
+   "duration": 552,
    "image": "https://peertube.doesstuff.social/lazy-static/thumbnails/717cb1f9-a027-4e8d-9568-bba8dc258657.jpg",
    "lang": "en",
    "score": 274,
    "views": 194,
    "likes": 16,
-   "rank": 35,
+   "rank": 34,
    "window": 14
   },
   {
@@ -569,12 +675,14 @@
    "title": "كليب  |  جاهزين 🔥زكريا إسماعيل",
    "text": "برية .. بحرية .. جوية ⭕\r\nالله الله الله  ... جاهزين🔥\r\n\r\nكليب  📹  جاهزين 🔥\r\n\r\nكلمات ✏️ الحمزة المغربي\r\nأداء 🎙زكريا إسماعيل\r\n\r\nإنتاج 🔹 مؤسسة الإمام الهادي الثقافية",
    "author": "مؤسسة الإمام الهادي الثقافية",
+   "tags": [],
+   "duration": 196,
    "image": "https://meyon.com.ye/lazy-static/thumbnails/c7747cd4-47a1-470c-96c9-23a8b1580d0e.jpg",
    "lang": "ar",
    "score": 273,
    "views": 268,
    "likes": 1,
-   "rank": 36,
+   "rank": 35,
    "window": 14
   },
   {
@@ -585,12 +693,16 @@
    "title": "Luiz Gama - A liberdade como Missão",
    "text": "Quem foi Luiz Gama? Conheça a história do abolicionista, escritor e jornalista que foi vendido ilegalmente pelo próprio pai aos dez anos e dedicou sua vida à luta contra a escravidão no Brasil.\n\nNeste episódio do Além do Retrato, acompanhamos a bi...",
    "author": "Alemdoretratobrasil-2",
+   "tags": [
+    "education"
+   ],
+   "duration": 874,
    "image": "",
    "lang": "pl",
    "score": 265,
    "views": 180,
    "likes": 17,
-   "rank": 37,
+   "rank": 36,
    "window": 14
   },
   {
@@ -601,11 +713,33 @@
    "title": "Live",
    "text": "",
    "author": "REDGATE TV",
+   "tags": [],
+   "duration": 0,
    "image": "https://peertube.redgate.tv/lazy-static/thumbnails/0b3561dc-a00c-4b8f-91b3-d86bf91a6d09.jpg",
    "lang": "",
    "score": 257,
    "views": 257,
    "likes": 0,
+   "rank": 37,
+   "window": 14
+  },
+  {
+   "platform": "peertube",
+   "server": "tube.the-morpheus.de",
+   "url": "https://tube.the-morpheus.de/videos/watch/0d572345-5a57-4fc9-aeb0-8c41e9df5091",
+   "date": "2026-12-13T09:03:05.551Z",
+   "title": "Wie Passwörter abgeschafft werden",
+   "text": "Bei Netflix, Claude und Co. wollte beim Login zuletzt immer öfter kein Dienst mehr mein Passwort haben, selbst dort, wo ich längst eins vergeben hatte, und ich landete per Code oder Magic Link direkt im Account. Mein erster Reflex war sofort, dass...",
+   "author": "The Morpheus",
+   "tags": [
+    "science & technology"
+   ],
+   "duration": 1306,
+   "image": "https://tube.the-morpheus.de/lazy-static/thumbnails/2467b854-4f9f-4bd4-9844-6645cabed970.jpg",
+   "lang": "de",
+   "score": 254,
+   "views": 164,
+   "likes": 18,
    "rank": 38,
    "window": 14
   },
@@ -617,6 +751,10 @@
    "title": "The Ultimate AI Privacy Guide",
    "text": "Every AI company says your chats are private, but can they actually see your prompt? I break down how providers like ChatGPT, Claude, Duck.ai, Brave Leo, Proton Lumo, Venice, Tinfoil, Confer, and Maple really handle your data, plus how to run loca...",
    "author": "Techlore",
+   "tags": [
+    "science & technology"
+   ],
+   "duration": 2442,
    "image": "",
    "lang": "en",
    "score": 253,
@@ -633,6 +771,8 @@
    "title": "Accident d'hélicoptère à Alabang, dans la ville de Muntinlupa",
    "text": "Fleur de cerisier https://www.reddit.com/comments/1yjs0bt",
    "author": "Krobot Reddit",
+   "tags": [],
+   "duration": 19,
    "image": "https://koreus.tv/lazy-static/thumbnails/0ef72386-525b-4e74-b21c-502188ca9de0.jpg",
    "lang": "",
    "score": 253,
@@ -643,34 +783,20 @@
   },
   {
    "platform": "peertube",
-   "server": "tube.the-morpheus.de",
-   "url": "https://tube.the-morpheus.de/videos/watch/0d572345-5a57-4fc9-aeb0-8c41e9df5091",
-   "date": "2026-12-13T09:03:05.551Z",
-   "title": "Wie Passwörter abgeschafft werden",
-   "text": "Bei Netflix, Claude und Co. wollte beim Login zuletzt immer öfter kein Dienst mehr mein Passwort haben, selbst dort, wo ich längst eins vergeben hatte, und ich landete per Code oder Magic Link direkt im Account. Mein erster Reflex war sofort, dass...",
-   "author": "The Morpheus",
-   "image": "https://tube.the-morpheus.de/lazy-static/thumbnails/2467b854-4f9f-4bd4-9844-6645cabed970.jpg",
-   "lang": "de",
-   "score": 253,
-   "views": 163,
-   "likes": 18,
-   "rank": 41,
-   "window": 14
-  },
-  {
-   "platform": "peertube",
    "server": "koreus.tv",
    "url": "https://koreus.tv/videos/watch/4c290269-71c0-4bf3-866c-65fb195ebfc5",
    "date": "2026-12-15T14:57:36.990Z",
    "title": "Apparemment, c'est ce qui arrive quand on a des chevaux comme collègues. 😂🐴\n\nJ'étais en train de...",
    "text": "Apparemment, voilà ce qui arrive quand vos collègues sont des chevaux. 😂🐴\n\nJ’étais en train d’expliquer l’un des aspects que je préfère dans l’animation de nos méditations guidées « Healing with Horses » : les chevaux sont de véritables co-anima...",
    "author": "Krobot Instagram",
+   "tags": [],
+   "duration": 27,
    "image": "https://koreus.tv/lazy-static/thumbnails/9b59ace4-33f3-4c61-a550-6cb6a9690142.jpg",
    "lang": "fr",
    "score": 251,
    "views": 251,
    "likes": 0,
-   "rank": 42,
+   "rank": 41,
    "window": 14
   },
   {
@@ -681,12 +807,16 @@
    "title": "A terra parou! Como um homem dá uma ordem e o céu obedece!",
    "text": "O DIA EM QUE A TERRA PAROU! O MILAGRE DE JOSUÉ QUE FEZ O SOL FICAR NO CÉU!\r\n\r\nImagine estar no meio de uma batalha e perceber que o dia está chegando ao fim. Os inimigos estão fugindo, mas ainda não há tempo suficiente para conquistar a vitória.\r\n...",
    "author": "Tonnybernardo65",
+   "tags": [
+    "animals"
+   ],
+   "duration": 761,
    "image": "",
    "lang": "pt",
    "score": 251,
    "views": 176,
    "likes": 15,
-   "rank": 43,
+   "rank": 42,
    "window": 14
   },
   {
@@ -697,12 +827,16 @@
    "title": "video-output-86EDAB0E-FCF9-4989-BD30-3E1256FFE879-1",
    "text": "Journée sans cartable du collège Pablo Neruda",
    "author": "Main moulin_gwendal channel",
+   "tags": [
+    "parcours citoyen"
+   ],
+   "duration": 76,
    "image": "https://tube-action-educative.apps.education.fr/lazy-static/thumbnails/2a121b6a-0392-4318-849c-9cae19f8b938.jpg",
    "lang": "",
-   "score": 246,
-   "views": 246,
+   "score": 247,
+   "views": 247,
    "likes": 0,
-   "rank": 44,
+   "rank": 43,
    "window": 14
   },
   {
@@ -713,12 +847,14 @@
    "title": "En 2027, les marchés voteront avant vous grâce à la dette - Benjamin Lemoine",
    "text": "⚠️ PLUS QUE 5 JOURS pour précommander notre grosse ENQUÊTE SUR LE SCANDALE DE LA DETTE PUBLIQUE, ici 👉 https://fr.ulule.com/blitz-elucid/ \n⌛ On compte sur vous ! \n\n▷ ABONNEZ-VOUS À ÉLUCID POUR FAIRE VIVRE L’INFORMATION LIBRE ! 👉 https://elucid.m...",
    "author": "elucid_media",
+   "tags": [],
+   "duration": 6591,
    "image": "https://indymotion.fr/lazy-static/thumbnails/ef5f8d62-2839-45b3-87d7-b422bf2348fc.webp",
    "lang": "fr",
    "score": 240,
    "views": 210,
    "likes": 6,
-   "rank": 45,
+   "rank": 44,
    "window": 14
   },
   {
@@ -729,12 +865,16 @@
    "title": "Was zur Hölle ist gerade mit Verschlüsselung los?",
    "text": "Eigentlich sollte das hier ein Video über ein einziges Paper werden. Kurz nach meinem Signal-Video warnte der Cloudflare-Chef jedoch vor etwas Schlimmerem als geknacktem RSA, löschte seine Antwort wieder, und auf einmal jagte eine Krypto-Meldung d...",
    "author": "The Morpheus",
+   "tags": [
+    "science & technology"
+   ],
+   "duration": 1286,
    "image": "https://tube.the-morpheus.de/lazy-static/thumbnails/8969c871-a6f5-436f-a50b-d09112d2c4c4.jpg",
    "lang": "de",
    "score": 240,
    "views": 150,
    "likes": 18,
-   "rank": 46,
+   "rank": 45,
    "window": 14
   },
   {
@@ -745,12 +885,16 @@
    "title": "La Prigione invisibile",
    "text": "Quando la sorveglianza diventa una prigione. \r\nLe vite di George, una lepre, e dei suoi amici stanno per cambiare radicalmente. La diffusione sempre più capillare della sorveglianza tecnologica e il potere incontrollato di chi la esercita minaccia...",
    "author": "Digital Indipendence Day",
+   "tags": [
+    "activism"
+   ],
+   "duration": 500,
    "image": "https://peertube.uno/lazy-static/thumbnails/5079d426-f086-460a-9bbf-5b334d235cf4.jpg",
    "lang": "it",
-   "score": 238,
-   "views": 183,
+   "score": 239,
+   "views": 184,
    "likes": 11,
-   "rank": 47,
+   "rank": 46,
    "window": 14
   },
   {
@@ -761,33 +905,53 @@
    "title": "[Le] Dritte Kerze: Vincent Herzog - Outing der IB Leipzig",
    "text": "\"Vincent Herzog ist seit etwa zwei Jahren Teil der Identitären Bewegung. Zugleich nimmt er regelmäßig an Aktionen der Generation Deutschland (GD) teil und steht damit exemplarisch für die grundsätzliche Verschränkung von IB und GD in Leipzig. Gege...",
    "author": "Crime Time Leipzig",
+   "tags": [],
+   "duration": 29,
    "image": "",
    "lang": "de",
-   "score": 234,
-   "views": 229,
+   "score": 236,
+   "views": 231,
    "likes": 1,
+   "rank": 47,
+   "window": 14
+  },
+  {
+   "platform": "peertube",
+   "server": "video.qlub.social",
+   "url": "https://video.qlub.social/videos/watch/6094c794-b6f5-4abd-bce6-00ea38d79a20",
+   "date": "2026-12-22T18:18:33.765Z",
+   "title": "Bon Pasteur chante Noël 2026",
+   "text": "Les enfants de l’école Bon-Pasteur de Grande-Rivière nous plongent dans l’ambiance des Fêtes avec des chansons de Noël et une danse en ligne réunissant tous les élèves!",
+   "author": "TVRP",
+   "tags": [],
+   "duration": 2176,
+   "image": "https://video.qlub.social/lazy-static/thumbnails/3e5e31ed-1cfe-4332-b37c-a1210741d1f6.jpg",
+   "lang": "fr",
+   "score": 232,
+   "views": 232,
+   "likes": 0,
    "rank": 48,
    "window": 14
   }
  ],
  "languages": {
-  "ro": 15,
+  "ro": 17,
   "en": 60,
   "fi": 1,
   "de": 60,
   "fr": 60,
-  "ru": 38,
+  "ru": 49,
   "nl": 60,
   "eu": 27,
+  "ar": 31,
   "it": 60,
   "el": 6,
   "pt": 60,
-  "ar": 13,
   "nn": 10,
-  "pl": 27,
+  "pl": 28,
   "es": 60,
   "cs": 10,
-  "ko": 5,
+  "ko": 7,
   "zh": 13,
   "sv": 2,
   "da": 9,
@@ -798,17 +962,18 @@
   "bg": 1,
   "sl": 1,
   "fa": 6,
+  "hr": 1,
   "af": 1,
   "sk": 1,
   "ka": 1,
+  "ca": 3,
   "tr": 5,
-  "ca": 1,
   "sw": 1,
   "ta": 1,
   "lt": 8,
   "hu": 8,
   "tok": 23,
-  "br": 3,
+  "mi": 1,
   "rcf": 2,
   "av": 1,
   "id": 5,
@@ -818,39 +983,36 @@
   "km": 1,
   "cy": 2,
   "mn": 1,
-  "oc": 3,
+  "oc": 2,
   "yi": 3,
-  "fsl": 2,
   "gl": 1,
   "sn": 1,
-  "sq": 1,
   "su": 1,
   "he": 4,
-  "hr": 1,
   "bn": 2,
   "th": 1
  },
- "instances": 1552,
+ "instances": 1592,
  "errors": [
   "peertube.ichigo.everydayimshuflin.com: fetch failed",
-  "fair.tube: The operation was aborted due to timeout",
-  "peertube.dynlinux.io: The operation was aborted due to timeout",
   "peertube.tweb.tv: fetch failed",
   "videos.cloudron.io: 502 https://videos.cloudron.io/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
-  "video.triplea.fr: fetch failed",
+  "fair.tube: The operation was aborted due to timeout",
   "peertube.s2s.video: The operation was aborted due to timeout",
-  "peertube.luckow.org: fetch failed",
-  "twctube.twc-zone.eu: fetch failed",
-  "veedeo.org: 502 https://veedeo.org/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
   "peertube.kyriog.eu: fetch failed",
+  "veedeo.org: 502 https://veedeo.org/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
   "vid.kinuseka.us: 502 https://vid.kinuseka.us/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
-  "tube.nogafa.org: The operation was aborted due to timeout",
+  "peertube.luckow.org: The operation was aborted due to timeout",
+  "tv.gravitons.org: 403 https://tv.gravitons.org/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
   "tv.arns.lt: 404 https://tv.arns.lt/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
-  "pastafriday.club: The operation was aborted due to timeout",
-  "tube.croustifed.net: fetch failed",
-  "mytube.cooltux.net: fetch failed",
+  "twctube.twc-zone.eu: The operation was aborted due to timeout",
+  "video.gamerstavern.online: 429 https://video.gamerstavern.online/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
+  "tube.nogafa.org: The operation was aborted due to timeout",
+  "mytube.cooltux.net: 503 https://mytube.cooltux.net/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
+  "tube.croustifed.net: 503 https://tube.croustifed.net/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
   "videos.ahp-numerique.fr: 502 https://videos.ahp-numerique.fr/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
   "media.mwit.ac.th: 403 https://media.mwit.ac.th/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
-  "peertube.louisematic.site: The operation was aborted due to timeout"
+  "pastafriday.club: The operation was aborted due to timeout",
+  "piter.tube: 503 https://piter.tube/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false"
  ]
 }
