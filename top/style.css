@@ -36,3 +36,7 @@ footer{text-align:center;padding:2rem 0;border-top:1px solid var(--line);margin-
 @media(prefers-reduced-motion:reduce){.thumb img{transition:none}}
 .act .report{display:inline-flex;align-items:center;min-height:44px;font-size:.8rem}
 .trbox{display:inline-flex;gap:.5rem;align-items:center;flex-wrap:wrap}.trbox select{min-height:44px}
+#latest .cat{margin:1.1rem 0 .5rem;font-size:.8rem;text-transform:uppercase;letter-spacing:.05em;border-bottom:1px solid rgba(128,128,128,.3);padding-bottom:.2rem}
+#latest article{display:grid;grid-template-columns:96px minmax(0,1fr);gap:.6rem;align-items:start;margin-bottom:.7rem;content-visibility:auto;contain-intrinsic-size:auto 70px}
+#latest h4{margin:0;font-size:.82rem;line-height:1.3;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+#latest small{font-size:.7rem}#latest .play{display:none}#latest .dur{font-size:.65rem;right:2px;bottom:2px;padding:0 .2rem}

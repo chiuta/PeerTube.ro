@@ -46,7 +46,12 @@ function side() {
   const max = Math.max(1, ...top.map(([, n]) => n));
   $('tags').replaceChildren(...top.map(([t, n]) => { const b = button(t, `tag s${Math.ceil((n / max) * 3)}`, () => { tag = tag === t ? '' : t; shown = 24; render(); }); b.title = n; b.setAttribute('aria-pressed', tag === t); return b; }));
   $('tagbox').hidden = !top.length;
-  $('latest').replaceChildren(...[...data.items].sort(SORTS.new).slice(0, 5).map((i) => { const c = el('article'); const h = el('h3'); const a = link(i.url, i.title); if (i.lang) a.dataset.lang = i.lang; h.append(a); c.append(thumb(i), el('small', i.server), h); return c; }));
+  const groups = new Map();
+  for (const i of [...(data.fresh || data.items)].sort(SORTS.new)) { const k = i.cat >= 1 && i.cat <= 18 ? i.cat : 0; if (!groups.has(k)) groups.set(k, []); groups.get(k).push(i); }
+  $('latest').replaceChildren(...[...groups].sort((a, b) => (a[0] || 99) - (b[0] || 99)).flatMap(([k, list]) => [el('h3', S.cats?.[k] || '', 'cat'), ...list.map((i) => {
+    const c = el('article'); const a = link(i.url, i.title); if (i.lang) a.dataset.lang = i.lang;
+    const h = el('h4'); h.append(a); const d = el('div'); d.append(h, el('small', `${i.server} · ${when(i.date)}`)); c.append(thumb(i), d); return c;
+  })]));
 }
 function render() {
   const t = S, u = S, s = S, q = $('q').value.trim().toLowerCase();

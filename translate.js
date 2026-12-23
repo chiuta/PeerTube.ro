@@ -1,6 +1,6 @@
 // Translate titles into one chosen language, on the device (browser Translator API). Nothing is sent to external services.
 (() => {
-  const SEL = '.vtitle, #feed h2 a, #latest h3 a';
+  const SEL = '.vtitle, #feed h2 a, #latest h4 a';
   const LANGS = 'ro en de fr es it pt nl hu pl cs sk bg el uk ru tr sr hr sq sv da fi ja zh ar'.split(' ');
   const ro = () => document.documentElement.lang === 'ro';
   const get = (k) => { try { return localStorage.getItem(k) || ''; } catch { return ''; } };

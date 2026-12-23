@@ -32,7 +32,7 @@ function item(platform, server, o) {
   const url = safeUrl(o.url, true), date = isoDate(o.date);
   const title = cleanText(o.title, 140), text = cleanText(o.text, 280);
   if (!url || o.sensitive || o.live || !(num(o.likes) >= 1) || !familyFriendly({ title, desc: String(o.text ?? '').slice(0, 1000), tags: String(o.tags || '').split(' '), channel: o.author }) || !goodQuality({ title, duration: o.duration }) || BLOCK.test(`${title} ${text} ${o.author} ${o.tags || ''} ${o.group || ''}`)) return null;
-  return { platform, server, url, date, title, text, author: cleanText(o.author, 80), tags: (o.tagList || []).map((t) => cleanText(t, 30).toLowerCase()).filter(Boolean).slice(0, 6), licence: cleanText(o.licence || '').slice(0, 60), duration: num(o.duration, 1e6), image: safeUrl(o.image, true) || '',
+  return { platform, server, url, date, title, text, author: cleanText(o.author, 80), tags: (o.tagList || []).map((t) => cleanText(t, 30).toLowerCase()).filter(Boolean).slice(0, 6), licence: cleanText(o.licence || '').slice(0, 60), duration: num(o.duration, 1e6), image: safeUrl(o.image, true) || '', cat: num(o.cat, 99),
     lang: language(`${title} ${text}`, /^[a-z]{2,3}/i.exec(o.lang || '')?.[0].toLowerCase() || ''), score: num(o.score, 1e7), views: num(o.views, 1e7), likes: num(o.likes, 1e6) };
 }
 
@@ -42,7 +42,7 @@ async function videos(h) {
   const first = await get('-trending');
   const more = first.length < 100 ? [] : (await Promise.all(['-likes', '-publishedAt'].map((x) => get(x).catch(() => [])))).flat();
   return [...first, ...more].map((v) => item('peertube', h, {
-    url: v.url, date: v.publishedAt, title: v.name, text: v.truncatedDescription, author: v.channel?.displayName, tags: (v.tags || []).join(' '), tagList: [v.category?.id && v.category.id !== 18 ? v.category.label : '', ...(`${v.name} ${v.truncatedDescription || ''}`.match(/(?<![\p{L}\p{N}&\/])#\p{L}[\p{L}\p{N}_]{2,24}/gu) || []).map((t) => t.slice(1))], licence: v.licence?.id ? v.licence.label : '', duration: v.duration, live: v.isLive,
+    url: v.url, date: v.publishedAt, title: v.name, text: v.truncatedDescription, author: v.channel?.displayName, tags: (v.tags || []).join(' '), tagList: [v.category?.id && v.category.id !== 18 ? v.category.label : '', ...(`${v.name} ${v.truncatedDescription || ''}`.match(/(?<![\p{L}\p{N}&\/])#\p{L}[\p{L}\p{N}_]{2,24}/gu) || []).map((t) => t.slice(1))], licence: v.licence?.id ? v.licence.label : '', duration: v.duration, live: v.isLive, cat: v.category?.id,
     image: v.thumbnailPath && `https://${h}${v.thumbnailPath}`, lang: v.language?.id, sensitive: v.nsfw, views: v.views, likes: v.likes, score: num(v.views) + 5 * num(v.likes) }));
 }
 
@@ -73,6 +73,15 @@ const items = ranked.filter((i) => {
   seen.add(i.url); perServer[i.server] = (perServer[i.server] || 0) + 1; authors[who] = (authors[who] || 0) + 1; return true;
 }).slice(0, MAIN).map((i, n) => ({ ...i, rank: n + 1, window: 14 }));
 if (!items.length) { console.error('Nothing collected', errors.slice(0, 20)); process.exit(1); }
+// Left column: the newest videos of every category (last 30 days, same filters).
+function fresh(list) {
+  const seenF = new Set(), used = {};
+  return [...list].sort((a, b) => Date.parse(b.date) - Date.parse(a.date)).filter((i) => {
+    const key = `${i.cat} ${i.server}`, c = `c${i.cat}`;
+    if (!i.date || now - Date.parse(i.date) > 30 * DAY || Date.parse(i.date) > now || seenF.has(i.url) || (used[key] || 0) >= 2 || (used[c] || 0) >= 6) return false;
+    seenF.add(i.url); used[key] = (used[key] || 0) + 1; used[c] = (used[c] || 0) + 1; return true;
+  }).map(({ url, date, title, server, duration, image, lang, cat }) => ({ url, date, title, server, duration, image, lang, cat }));
+}
 // Per-language pools: only posts with enough appreciation; older window than the main page.
 const langs = {}, seenL = new Set(), authorsL = {};
 for (const days of [30, 400]) {
@@ -94,7 +103,7 @@ for (const d of await readdir(new URL('.', import.meta.url), { withFileTypes: tr
 for (const [k, list] of Object.entries(langs)) {
   const dir = new URL(`${k}/`, import.meta.url);
   await mkdir(dir, { recursive: true });
-  await writeFile(new URL('data.json', dir), JSON.stringify({ updated: new Date().toISOString(), items: list }) + '\n');
+  await writeFile(new URL('data.json', dir), JSON.stringify({ updated: new Date().toISOString(), items: list, fresh: fresh(all.filter((i) => i.lang === k)) }) + '\n');
   const ui = JSON.parse(await readFile(new URL(`i18n/${k}.json`, import.meta.url), 'utf8').catch(() => readFile(new URL('i18n/en.json', import.meta.url), 'utf8')));
   await writeFile(new URL('index.html', dir), template.replace('Cele mai apreciate videoclipuri publice din PeerTube, actualizate zilnic.', ui.sub).replace('<html lang="ro">', `<html lang="${k}" data-fixed="${k}"${['ar', 'fa', 'he', 'yi'].includes(k) ? ' dir="rtl"' : ''}>`)
     .replace('href="https://peertube.ro/top/"', `href="https://peertube.ro/top/${k}/"`).replace('href="style.css"', 'href="../style.css"')
@@ -102,5 +111,5 @@ for (const [k, list] of Object.entries(langs)) {
 }
 const counts = Object.fromEntries(Object.entries(langs).map(([k, l]) => [k, l.length]));
 console.log('languages', counts);
-await writeFile(new URL('data.json', import.meta.url), JSON.stringify({ updated: new Date().toISOString(), items, languages: counts, instances: working, errors: errors.slice(0, 20) }, null, 1) + '\n');
+await writeFile(new URL('data.json', import.meta.url), JSON.stringify({ updated: new Date().toISOString(), items, fresh: fresh(all), languages: counts, instances: working, errors: errors.slice(0, 20) }, null, 1) + '\n');
 console.log(items.length, 'videos on the main page;', errors.length, 'instances failed');
