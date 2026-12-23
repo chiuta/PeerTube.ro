@@ -32,7 +32,7 @@ function item(platform, server, o) {
   const url = safeUrl(o.url, true), date = isoDate(o.date);
   const title = cleanText(o.title, 140), text = cleanText(o.text, 280);
   if (!url || o.sensitive || o.live || !(num(o.likes) >= 1) || !familyFriendly({ title, desc: String(o.text ?? '').slice(0, 1000), tags: String(o.tags || '').split(' '), channel: o.author }) || !goodQuality({ title, duration: o.duration }) || BLOCK.test(`${title} ${text} ${o.author} ${o.tags || ''} ${o.group || ''}`)) return null;
-  return { platform, server, url, date, title, text, author: cleanText(o.author, 80), tags: (o.tagList || []).map((t) => cleanText(t, 30).toLowerCase()).filter(Boolean).slice(0, 6), licence: cleanText(o.licence || '').slice(0, 60), duration: num(o.duration, 1e6), image: safeUrl(o.image, true) || '', cat: num(o.cat, 99),
+  return { platform, server, url, date, title, text, author: cleanText(o.author, 80), tags: (o.tagList || []).map((t) => cleanText(t, 30).toLowerCase()).filter(Boolean).slice(0, 6), licence: cleanText(o.licence || '').slice(0, 60), duration: num(o.duration, 1e6), image: safeUrl(o.image, true) || '', cat: num(o.cat, 99), cid: num(o.cid, 1e9), uuid: /^[0-9a-f-]{36}$/i.test(o.uuid) ? o.uuid : '',
     lang: language(`${title} ${text}`, /^[a-z]{2,3}/i.exec(o.lang || '')?.[0].toLowerCase() || ''), score: num(o.score, 1e7), views: num(o.views, 1e7), likes: num(o.likes, 1e6) };
 }
 
@@ -42,7 +42,7 @@ async function videos(h) {
   const first = await get('-trending');
   const more = first.length < 100 ? [] : (await Promise.all(['-likes', '-publishedAt'].map((x) => get(x).catch(() => [])))).flat();
   return [...first, ...more].map((v) => item('peertube', h, {
-    url: v.url, date: v.publishedAt, title: v.name, text: v.truncatedDescription, author: v.channel?.displayName, tags: (v.tags || []).join(' '), tagList: [v.category?.id && v.category.id !== 18 ? v.category.label : '', ...(`${v.name} ${v.truncatedDescription || ''}`.match(/(?<![\p{L}\p{N}&\/])#\p{L}[\p{L}\p{N}_]{2,24}/gu) || []).map((t) => t.slice(1))], licence: v.licence?.id ? v.licence.label : '', duration: v.duration, live: v.isLive, cat: v.category?.id,
+    url: v.url, date: v.publishedAt, title: v.name, text: v.truncatedDescription, author: v.channel?.displayName, tags: (v.tags || []).join(' '), tagList: [v.category?.id && v.category.id !== 18 ? v.category.label : '', ...(`${v.name} ${v.truncatedDescription || ''}`.match(/(?<![\p{L}\p{N}&\/])#\p{L}[\p{L}\p{N}_]{2,24}/gu) || []).map((t) => t.slice(1))], licence: v.licence?.id ? v.licence.label : '', duration: v.duration, live: v.isLive, cat: v.category?.id, cid: v.channel?.id, uuid: v.uuid,
     image: v.thumbnailPath && `https://${h}${v.thumbnailPath}`, lang: v.language?.id, sensitive: v.nsfw, views: v.views, likes: v.likes, score: num(v.views) + 5 * num(v.likes) }));
 }
 
@@ -82,7 +82,7 @@ function fresh(list) {
     if (/exorcis|horror|horreur|terror|martyr|zombie|murder|\bkill(er|ing)?\b|tueur|asesin|trailer|bande.annonce/i.test(i.title)) return false;
     if (!i.date || now - Date.parse(i.date) > 30 * DAY || Date.parse(i.date) > now || seenF.has(i.url) || (used[key] || 0) >= 2 || (used[c] || 0) >= 6) return false;
     seenF.add(i.url); used[key] = (used[key] || 0) + 1; used[c] = (used[c] || 0) + 1; return true;
-  }).map(({ url, date, title, server, duration, image, lang, cat }) => ({ url, date, title, server, duration, image, lang, cat }));
+  }).map(({ url, date, title, server, duration, image, lang, cat, author, cid, uuid }) => ({ url, date, title, server, duration, image, lang, cat, author, cid, uuid }));
 }
 // Per-language pools: only posts with enough appreciation; older window than the main page.
 const langs = {}, seenL = new Set(), authorsL = {};
@@ -98,6 +98,14 @@ for (const days of [30, 400]) {
 }
 for (const k of Object.keys(langs)) if (langs[k].length < MIN_ITEMS || !/^[a-z]{2,3}$/.test(k)) delete langs[k];
 
+const freshAll = fresh(all), freshBy = Object.fromEntries(Object.keys(langs).map((k) => [k, fresh(all.filter((i) => i.lang === k))]));
+// Subtitle languages of the listed videos only (one request per video).
+const listed = [items, freshAll, ...Object.values(langs), ...Object.values(freshBy)].flat();
+const cc = new Map();
+await pool([...new Map(listed.filter((i) => i.uuid).map((i) => [i.url, i])).values()], 40, (i) => q(i.server, `/api/v1/videos/${i.uuid}/captions`)
+  .then((r) => cc.set(i.url, r.data.map((c) => cleanText(c.language?.id, 8)).filter(Boolean)), () => {}));
+for (const i of listed) { if (cc.get(i.url)?.length) i.cc = cc.get(i.url); }
+console.log('with subtitles', [...cc.values()].filter((x) => x.length).length, 'of', cc.size);
 // One static page per language, generated from index.html; pages of languages that dropped below the threshold are removed.
 const template = await readFile(new URL('index.html', import.meta.url), 'utf8');
 for (const d of await readdir(new URL('.', import.meta.url), { withFileTypes: true }))
@@ -105,13 +113,25 @@ for (const d of await readdir(new URL('.', import.meta.url), { withFileTypes: tr
 for (const [k, list] of Object.entries(langs)) {
   const dir = new URL(`${k}/`, import.meta.url);
   await mkdir(dir, { recursive: true });
-  await writeFile(new URL('data.json', dir), JSON.stringify({ updated: new Date().toISOString(), items: list, fresh: fresh(all.filter((i) => i.lang === k)) }) + '\n');
+  await writeFile(new URL('data.json', dir), JSON.stringify({ updated: new Date().toISOString(), items: list, fresh: freshBy[k] }) + '\n');
   const ui = JSON.parse(await readFile(new URL(`i18n/${k}.json`, import.meta.url), 'utf8').catch(() => readFile(new URL('i18n/en.json', import.meta.url), 'utf8')));
   await writeFile(new URL('index.html', dir), template.replace('Cele mai apreciate videoclipuri publice din PeerTube, actualizate zilnic.', ui.sub).replace('<html lang="ro">', `<html lang="${k}" data-fixed="${k}"${['ar', 'fa', 'he', 'yi'].includes(k) ? ' dir="rtl"' : ''}>`)
     .replace('href="https://peertube.ro/top/"', `href="https://peertube.ro/top/${k}/"`).replace('href="style.css"', 'href="../style.css"')
-    .replace('src="app.js"', 'src="../app.js"').replace('href="../"', 'href="../../"'));
+    .replace('src="app.js"', 'src="../app.js"').replace('src="extra.js"', 'src="../extra.js"').replace('href="../"', 'href="../../"'));
 }
 const counts = Object.fromEntries(Object.entries(langs).map(([k, l]) => [k, l.length]));
 console.log('languages', counts);
-await writeFile(new URL('data.json', import.meta.url), JSON.stringify({ updated: new Date().toISOString(), items, fresh: fresh(all), languages: counts, instances: working, errors: errors.slice(0, 20) }, null, 1) + '\n');
+await writeFile(new URL('data.json', import.meta.url), JSON.stringify({ updated: new Date().toISOString(), items, fresh: freshAll, languages: counts, instances: working, errors: errors.slice(0, 20) }, null, 1) + '\n');
 console.log(items.length, 'videos on the main page;', errors.length, 'instances failed');
+
+// RSS: everything, per category, per language and per language + category (feeds/).
+const xml = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+const feedDir = new URL('feeds/', import.meta.url);
+await rm(feedDir, { recursive: true, force: true });
+await mkdir(feedDir, { recursive: true });
+const rss = (name, list) => writeFile(new URL(`${name}.xml`, feedDir), `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>PeerTube.ro · ${xml(name)}</title><link>https://peertube.ro/top/</link><description>PeerTube.ro</description>\n${list.map((i) => `<item><title>${xml(i.title)}</title><link>${xml(i.url)}</link><guid>${xml(i.url)}</guid><pubDate>${new Date(i.date).toUTCString()}</pubDate></item>`).join('\n')}\n</channel></rss>\n`);
+for (const [k, list] of [['', freshAll], ...Object.entries(freshBy)]) {
+  if (!list.length) continue;
+  await rss(k || 'all', list);
+  for (const c of new Set(list.map((i) => i.cat).filter((c) => c >= 1 && c <= 18))) await rss(`${k || 'cat'}-${c}`, list.filter((i) => i.cat === c));
+}

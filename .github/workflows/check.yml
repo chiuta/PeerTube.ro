@@ -12,4 +12,4 @@ jobs:
         with:
           node-version: latest
       - run: node scripts/check-csp.mjs
-      - run: node --check translate.js && node --check feed.mjs && node --check top/app.js && node --check top/collect.mjs
+      - run: node --check translate.js && node --check feed.mjs && node --check top/app.js && node --check top/extra.js && node --check top/collect.mjs

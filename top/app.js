@@ -1,4 +1,6 @@
 'use strict';
+const filters = []; // extra.js adds feed filters here
+let pool = () => data.items;
 let S = {}; // UI strings of the current language, from i18n/<lang>.json
 const $ = (id) => document.getElementById(id);
 const FIXED = document.documentElement.dataset.fixed || '';
@@ -33,7 +35,7 @@ function card(i) {
   const act = el('div', '', 'act'); if (i.author) act.append(el('span', i.author, 'author'));
   const s = button(`${on ? '★' : '☆'} ${u.save}`, 'save', () => { saved = on ? saved.filter((x) => x.url !== i.url) : [i, ...saved].slice(0, 200); store.set('top-saved', saved); render(); });
   s.setAttribute('aria-pressed', on); act.append(s); body.append(act);
-  const d = el('details'); d.append(el('summary', S.why), why(i)); body.append(d);
+  const d = el('details'); d.append(el('summary', S.why), why(i)); if (i.rank) body.append(d);
   if (i.licence) act.append(el('span', `© ${i.licence}`, 'author'));
   const r = el('a', `⚑ ${S.report}`, 'report'); r.href = `mailto:alexio@trom.tf?subject=Raportare%20PeerTube.ro&body=${encodeURIComponent(i.url)}`; act.append(r);
   c.append(thumb(i), body); return c;
@@ -112,7 +114,7 @@ function render() {
   for (const o of $('sort').options) o.textContent = `${s.sort}: ${o.value === 'new' || o.value === 'old' ? s[o.value] : s[o.value].toLowerCase()}`;
   side();
   featured(!q && !tag && !onlySaved);
-  const list = (onlySaved ? saved : data.items).filter((i) => (!tag || (i.tags || []).includes(tag)) && (!q || `${i.title} ${i.text} ${i.author} ${i.server} ${(i.tags || []).join(' ')}`.toLowerCase().includes(q))).slice().sort(SORTS[$('sort').value] || SORTS.score);
+  const list = (onlySaved ? saved : pool()).filter((i) => filters.every((f) => f(i)) && (!tag || (i.tags || []).includes(tag)) && (!q || `${i.title} ${i.text} ${i.author} ${i.server} ${(i.tags || []).join(' ')}`.toLowerCase().includes(q))).slice().sort(SORTS[$('sort').value] || SORTS.score);
   const out = list.slice(0, shown).map(card);
   $('feed').className = view; $('feed').replaceChildren(...(out.length ? out : [el('p', t.none, 'empty')]));
   $('more').hidden = list.length <= shown;
