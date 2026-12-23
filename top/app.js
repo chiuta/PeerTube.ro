@@ -43,7 +43,7 @@ function thumb(i) {
 function card(i) {
   const u = U[L] || U.en, c = el('article'), body = el('div', '', 'body');
   const meta = el('p', '', 'meta'); meta.append(el('span', i.server, 'badge'), el('time', when(i.date)));
-  const h = el('h2'); h.append(link(i.url, i.title || i.text.slice(0, 90)));
+  const h = el('h2'), a = link(i.url, i.title || i.text.slice(0, 90)); if (i.lang) a.dataset.lang = i.lang; h.append(a);
   body.append(meta, h);
   if (i.text && i.text !== i.title) body.append(el('p', i.text.length > 200 ? i.text.slice(0, 200) + '…' : i.text, 'text'));
   const on = saved.some((s) => s.url === i.url);
@@ -63,7 +63,7 @@ function side() {
   const max = Math.max(1, ...top.map(([, n]) => n));
   $('tags').replaceChildren(...top.map(([t, n]) => { const b = button(t, `tag s${Math.ceil((n / max) * 3)}`, () => { tag = tag === t ? '' : t; shown = 24; render(); }); b.title = n; b.setAttribute('aria-pressed', tag === t); return b; }));
   $('tagbox').hidden = !top.length;
-  $('latest').replaceChildren(...[...data.items].sort(SORTS.new).slice(0, 5).map((i) => { const c = el('article'); const h = el('h3'); h.append(link(i.url, i.title)); c.append(thumb(i), el('small', i.server), h); return c; }));
+  $('latest').replaceChildren(...[...data.items].sort(SORTS.new).slice(0, 5).map((i) => { const c = el('article'); const h = el('h3'); const a = link(i.url, i.title); if (i.lang) a.dataset.lang = i.lang; h.append(a); c.append(thumb(i), el('small', i.server), h); return c; }));
 }
 function render() {
   const t = T[L], u = U[L] || U.en, s = C[L] || C.en, q = $('q').value.trim().toLowerCase();
