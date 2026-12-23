@@ -2,7 +2,7 @@
 <html lang="ro">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' 'sha256-lFBMrQIBTAbx2yJO15JqgIcSF1SgbyUZIKih0RyiAJo=' 'sha256-Cz4vLXJX1WGta4epiZWze0GC6nSeXrQUPV6CMYi/Zsc=' 'sha256-WhOSAgHlsmpvrz8wgH2Q7CAFlyc4JK1871nBCVl5s8g=' 'sha256-qipBbduViEQ4PKMWWWIa/Xc5QKzNzSbt/OammC1HwMY='; style-src 'self' 'sha256-DSNlcMVbu0oHfpmh4GzSSh0GJpFe1fYyl2/dYdzYU3E='; img-src https: data: blob:; connect-src 'self' https:; manifest-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' 'sha256-lFBMrQIBTAbx2yJO15JqgIcSF1SgbyUZIKih0RyiAJo=' 'sha256-Cz4vLXJX1WGta4epiZWze0GC6nSeXrQUPV6CMYi/Zsc=' 'sha256-WhOSAgHlsmpvrz8wgH2Q7CAFlyc4JK1871nBCVl5s8g=' 'sha256-oYdAlSJ60v7kW/BGUH2Dg0lV02bGw4iJGCldLXtAwZo='; style-src 'self' 'sha256-pTsuYwwQ9qGEMnqAPh18Yc6wz5+De+fdki+ct6GZPd0='; img-src https: data: blob:; connect-src 'self' https:; manifest-src 'self'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PeerTube.ro — video liber, federat, fără reclame</title>
@@ -252,6 +252,7 @@ h1,h2{font-family:inherit}
 /* featured video: the most popular one, large */
 @media (min-width:700px){#pop-grid>.vwrap:first-child{grid-column:span 2;grid-row:span 2}#pop-grid>.vwrap:first-child .vtitle{font-size:1.35rem}}
 main>section~section{content-visibility:auto;contain-intrinsic-size:auto 800px}
+.vwrap{content-visibility:auto;contain-intrinsic-size:auto 420px}.vwrap:first-child{content-visibility:visible}
 </style>
 <link rel="alternate" type="application/rss+xml" title="PeerTube.ro" href="rss.xml">
 </head>
@@ -600,8 +601,8 @@ main>section~section{content-visibility:auto;contain-intrinsic-size:auto 800px}
     try{
       fill("inst-grid",d.instances.filter(function(i){return i.up===true}),instCard);
       tabs(d);tagcloud(d);vids(d);
-      fill("new-grid",flt(d.newest),MK);
       fill("pop-grid",flt(d.popular),MK);
+      setTimeout(function(){fill("new-grid",flt(d.newest),MK)},0);
       stamp(st.data);
       var sum=document.getElementById("today-sum"),top=arr(d.tags,3).map(function(x){return Array.isArray(x)?"#"+S(x[0],30):""}).join(" ");
       if(sum)sum.textContent=d.newest.length?"🎬 "+d.newest.length+" · 🔥 "+d.popular.length+" · 🖥 "+d.instances.filter(function(i){return i.up===true}).length+"   "+top:"";
