@@ -223,6 +223,7 @@ details.lang ul{max-height:70vh;overflow-y:auto;column-count:1}
 @media (max-width:600px){#calitate-root .qlist li{flex-direction:column;gap:.2rem}#calitate-root .qlist li b{text-align:left}}
 </style>
 <link rel="stylesheet" href="theme.css">
+<link rel="alternate" type="application/rss+xml" title="PeerTube.ro" href="rss.xml">
 </head>
 <body id="top">
 <a class="skip" href="#main" data-i="skip">Sari la conținut</a>
@@ -255,19 +256,19 @@ details.lang ul{max-height:70vh;overflow-y:auto;column-count:1}
   <ul class="info"><li data-i="i1">Gratuit pentru vizitatori</li><li data-i="i2">Compatibil cu Mastodon și tot Fediversul</li><li data-i="i3">Cod sursă deschis (AGPL)</li></ul>
 </div></section>
 
-<section id="azi"><div class="wrap">
-  <h2 data-i="new_h">Cele mai noi videoclipuri în română</h2>
+<section id="populare"><div class="wrap">
+  <h2 data-i="pop_h">Cele mai populare videoclipuri în română</h2>
   <p class="muted" id="updated"></p>
   <p class="today" id="today-sum"></p>
+  <p class="muted" id="pop-sub"></p>
+  <div class="vgrid" id="pop-grid"><p class="muted" data-i="loading">Se încarcă…</p></div>
+</div></section>
+
+<section id="azi"><div class="wrap">
+  <h2 data-i="new_h">Cele mai noi videoclipuri în română</h2>
   <div class="toolbar"><input type="search" id="q" class="search" placeholder="" autocomplete="off" spellcheck="false"><div class="tabs" id="tabs" role="group"></div></div>
   <div class="vgrid" id="new-grid"><p class="muted" data-i="loading">Se încarcă…</p></div>
   <div id="tagbox" hidden><h3 class="sech" data-i="tags_h">Etichete populare</h3><div class="tagcloud" id="tags"></div></div>
-</div></section>
-
-<section id="populare"><div class="wrap">
-  <h2 data-i="pop_h">Cele mai populare videoclipuri în română</h2>
-  <p class="muted" id="pop-sub"></p>
-  <div class="vgrid" id="pop-grid"><p class="muted" data-i="loading">Se încarcă…</p></div>
 </div></section>
 
 <section id="instante"><div class="wrap">
@@ -333,6 +334,8 @@ details.lang ul{max-height:70vh;overflow-y:auto;column-count:1}
 <footer><div class="wrap">
   <nav aria-label="Footer">
     <a href="cum-alegem.html">Cum alegem / How we choose</a>
+    <a href="rss.xml">RSS</a>
+    <a href="mailto:alexio@trom.tf?subject=Propunere%20videoclip%20PeerTube.ro">Propune un videoclip / Suggest a video</a>
     <a href="#azi" data-i="nav_today">Azi</a>
     <a href="#instante" data-i="nav_inst">Instanțe</a>
     <a href="#despre" data-i="nav_about">Despre</a>
