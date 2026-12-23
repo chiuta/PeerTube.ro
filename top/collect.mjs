@@ -78,6 +78,8 @@ function fresh(list) {
   const seenF = new Set(), used = {};
   return [...list].sort((a, b) => Date.parse(b.date) - Date.parse(a.date)).filter((i) => {
     const key = `${i.cat} ${i.server}`, c = `c${i.cat}`;
+    // New uploads have had little community review, so this column is stricter than the top.
+    if (/exorcis|horror|horreur|terror|martyr|zombie|murder|\bkill(er|ing)?\b|tueur|asesin|trailer|bande.annonce/i.test(i.title)) return false;
     if (!i.date || now - Date.parse(i.date) > 30 * DAY || Date.parse(i.date) > now || seenF.has(i.url) || (used[key] || 0) >= 2 || (used[c] || 0) >= 6) return false;
     seenF.add(i.url); used[key] = (used[key] || 0) + 1; used[c] = (used[c] || 0) + 1; return true;
   }).map(({ url, date, title, server, duration, image, lang, cat }) => ({ url, date, title, server, duration, image, lang, cat }));
