@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T08:47:53.854Z",
+ "updated": "2026-12-23T08:50:15.341Z",
  "items": [
   {
    "platform": "peertube",
@@ -10,7 +10,7 @@
    "text": "Soutenez Blast, nouveau média indépendant : https://www.blast-info.fr/soutenir\r\n\r\nEn novembre 2025, l’Arcom annonce vouloir réguler les créateurs de contenus et médias influents pour la présidentielle. \r\nDes mesures aussi floues que les sanctions ...",
    "author": "blast, le souffle de l’info",
    "image": "https://video.blast-info.fr/lazy-static/thumbnails/369c180a-d4fb-45b6-8f18-f6944e7db742.jpg",
-   "lang": "",
+   "lang": "fr",
    "score": 4565
   },
   {
@@ -22,7 +22,7 @@
    "text": "Soutenez Blast, nouveau média indépendant : https://www.blast-info.fr/soutenir\r\n\r\n« Chère Sophia Aram, difficile de savoir si vous êtes plutôt une humoriste ratée qui tente, péniblement, de faire des éditoriaux, ou plutôt une éditorialiste ratée q...",
    "author": "blast, le souffle de l’info",
    "image": "https://video.blast-info.fr/lazy-static/thumbnails/9550e7a0-5b12-40bb-aef8-24c7c32336f1.jpg",
-   "lang": "",
+   "lang": "fr",
    "score": 4340
   },
   {
@@ -58,7 +58,7 @@
    "text": "Folding instructions for the 'divider-insert' model: an inlay to add compartments to other boxes.\r\n\r\nUnlike most dividers, that look more like fences, this model uses thick, double folded hollow walls. It takes to parts, that are put on top of eac...",
    "author": "templatemaker instructions",
    "image": "",
-   "lang": "",
+   "lang": "en",
    "score": 409
   },
   {
@@ -70,7 +70,7 @@
    "text": "The Lo-Fi Orchestra presents a version of Mike Oldfield's arrangement of In Dulci Jubilo.\r\n\r\nFull details of this recording can be found here: https://diyelectromusic.com/2026/12/13/lo-fi-orchestra-in-dulci-jubilo/\r\n\r\nYou can find an introduction ...",
    "author": "Lo-Fi Orchestra",
    "image": "",
-   "lang": "zxx",
+   "lang": "en",
    "score": 197
   },
   {
@@ -94,7 +94,7 @@
    "text": "Unterstuetzt mich direkt:\nKanalmitgliedschaft 👉https://www.youtube.com/channel/UCqboxXgo9yQ0oVO5anr_jtQ/join\nSupport via Paypal 👉 https://t.ly/paypalle\nSupport via Wero 👉 https://t.ly/weropalle\nMein Shop 👉 https://t.ly/PallesShop\nUnsere Commun...",
    "author": "Sascha Pallenberg",
    "image": "https://pallenberg.video/lazy-static/thumbnails/4f1c3c81-f559-48a8-b2bb-42701452de87.webp",
-   "lang": "de",
+   "lang": "",
    "score": 103
   },
   {
@@ -108,6 +108,18 @@
    "image": "",
    "lang": "en",
    "score": 91
+  },
+  {
+   "platform": "peertube",
+   "server": "makertube.net",
+   "url": "https://makertube.net/videos/watch/fe3772ce-feca-415b-b08c-3303c7e54f99",
+   "date": "2026-12-09T15:39:41.649Z",
+   "title": "I found synth heaven: 5000+ instruments in one warehouse #shorts",
+   "text": "The smem in Fribourg, Switzerland: the Swiss Museum for Electronic Music Instruments. 5000+ synthesizers, drum machines, effects, organs and consoles, and a small team that keeps them playable. You can even book a playroom session and try them you...",
+   "author": "polykitsynth",
+   "image": "",
+   "lang": "en",
+   "score": 75
   },
   {
    "platform": "peertube",
@@ -172,98 +184,122 @@
   {
    "platform": "peertube",
    "server": "phpc.tv",
+   "url": "https://phpc.tv/videos/watch/b9a9610f-cdf7-4f02-97c1-2fa0193350e3",
+   "date": "2026-12-12T16:51:12.613Z",
+   "title": "Who decides what goes on php.net? #PHP",
+   "text": "Mark Randall has put a draft Website Consultation Policy on the PHP wiki. A contentious change would be announced on the list for at least 10 days, and if five eligible voters ask, it waits for a full RFC. If a change skips that step, 10 voters co...",
+   "author": "Artisan Build",
+   "image": "https://phpc.tv/lazy-static/thumbnails/415d4cc9-5498-4db2-9dfe-6929b23514c1.jpg",
+   "lang": "en",
+   "score": 21
+  },
+  {
+   "platform": "peertube",
+   "server": "phpc.tv",
+   "url": "https://phpc.tv/videos/watch/3bcc6551-0912-4649-bdf6-60103d840ada",
+   "date": "2026-12-11T14:55:20.058Z",
+   "title": "Effortless Software Development",
+   "text": "Made with Restream Studio. Livestream on 30+ platforms at once via https://restream.io\n\nSoftware development can be an eternal struggle, or it can be code that pretty much writes itself. In this talk, we’ll look at how simple acceptance tests and ...",
+   "author": "MergePHP",
+   "image": "https://phpc.tv/lazy-static/thumbnails/dbb4301d-3f5c-4ffe-8610-7c528e9bde6d.jpg",
+   "lang": "en",
+   "score": 19
+  },
+  {
+   "platform": "peertube",
+   "server": "phpc.tv",
+   "url": "https://phpc.tv/videos/watch/d098e7a8-ee5c-4ff9-bc01-6dcaff422f4d",
+   "date": "2026-12-20T16:23:22.479Z",
+   "title": "Is it time to upgrade PHP? Yes: 15 security fixes. #PHP",
+   "text": "PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14 and 8.6.1 fix 15 security advisories on every branch, 5 rated critical. One affects PDO's default prepared statements on a MySQL connection using gb18030. If you copied FPM's sample status page onto a server, rep...",
+   "author": "Artisan Build",
+   "image": "https://phpc.tv/lazy-static/thumbnails/cf17deb6-6335-41d7-b56b-7b782e19f034.jpg",
+   "lang": "en",
+   "score": 11
+  },
+  {
+   "platform": "peertube",
+   "server": "phpc.tv",
    "url": "https://phpc.tv/videos/watch/e5f31e9a-f11f-4b40-a7b7-d04b64a4e76f",
    "date": "2026-12-15T21:06:02.055Z",
    "title": "Taylor Otwell on Why Laravel Went Beyond PHP (Full Interview)",
    "text": "If you liked it, a subscribe, like, or comment below would mean the world 🙏 Thanks for watching!\n\n❤️ sponsor this channel: https://nunomaduro.com/sponsorships 🙌🏻 this video was made possible by:\n🛠️ jetbrains / code with phpstorm for world-clas...",
    "author": "Nuno Maduro",
    "image": "https://phpc.tv/lazy-static/thumbnails/4f14d5cb-2941-4810-a9e9-73da575a15d7.jpg",
-   "lang": "",
+   "lang": "en",
    "score": 10
   },
   {
    "platform": "peertube",
    "server": "phpc.tv",
-   "url": "https://phpc.tv/videos/watch/8371c4bb-aec1-44b6-913b-71eb9a964975",
-   "date": "2026-12-18T00:27:25.744Z",
-   "title": "This Week In PHP Internals | Dec 17, 2026",
-   "text": "Someone tested an AI code reviewer on 100 pull requests to PHP itself, for $18.14. Artem Ukrainskiy's bot matched about half of what maintainers asked for, raised issues nobody else had, and drew a proposal for an opt-in trial, plus a two-word rep...",
-   "author": "Artisan Build",
-   "image": "https://phpc.tv/lazy-static/thumbnails/05f0947c-8099-4dd5-91f9-b1d35728a6a2.jpg",
-   "lang": "en",
-   "score": 7
-  },
-  {
-   "platform": "peertube",
-   "server": "phpc.tv",
-   "url": "https://phpc.tv/videos/watch/b9c21b7c-6add-4e19-94ae-a001394d3f7a",
-   "date": "2026-12-18T16:23:24.251Z",
-   "title": "An AI reviewed 100 PHP pull requests. The reply: two words. #PHP",
-   "text": "Someone tested an AI code reviewer on 100 pull requests to php-src, and one of the replies on the list was just two words. Plus this week's security releases, the bool conversions vote, and a new cap on pull requests to php-src.\n\nWhat would you wa...",
-   "author": "Artisan Build",
-   "image": "https://phpc.tv/lazy-static/thumbnails/8512e19c-9858-4562-893d-4f8af9691fcb.jpg",
-   "lang": "en",
-   "score": 3
-  },
-  {
-   "platform": "peertube",
-   "server": "phpc.tv",
-   "url": "https://phpc.tv/videos/watch/16b03b91-583e-4e81-b6fc-f899f1378888",
-   "date": "2026-12-21T06:38:27.508Z",
-   "title": "La review qu'on aurait dû faire depuis toujours : la review à l'ère des agents IA -  Gaël CRISPYN",
-   "text": "Plus d'informations sur cette conférence : https://afup.org/talks/5705-la-review-qu-on-aurait-du-faire-depuis-toujours-reprendre-sa-place-de-reviewer-humain-a-l-ere-des-agents-ia\n\nCette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activit...",
-   "author": "AFUP",
-   "image": "https://phpc.tv/lazy-static/thumbnails/3d9bdd06-0171-4dfb-9734-ffc0fa45cbe9.webp",
-   "lang": "fr",
-   "score": 3
-  },
-  {
-   "platform": "peertube",
-   "server": "phpc.tv",
-   "url": "https://phpc.tv/videos/watch/432f5d0c-1816-461f-8ca1-6a4abcfd7805",
-   "date": "2026-12-18T12:29:16.726Z",
-   "title": "This AI setup built Laravel Rust (w/ Taylor Otwell)",
+   "url": "https://phpc.tv/videos/watch/606ebbcd-3a1c-4f1b-be74-a6ee34055cc3",
+   "date": "2026-12-11T14:06:41.621Z",
+   "title": "Laravel is now on Rust. PHP internals are still discussing a new website.",
    "text": "If you liked it, a tiny subscribe, like, or comment below would mean the world 🙏 Thanks for watching!\n\n❤️ sponsor this channel: https://nunomaduro.com/sponsorships 🙌🏻 this video was made possible by:\n🛠️ jetbrains / code with phpstorm for world...",
    "author": "Nuno Maduro",
-   "image": "https://phpc.tv/lazy-static/thumbnails/4d7a3a3d-67ae-4de8-83b6-4670640ca4a8.webp",
-   "lang": "",
-   "score": 3
+   "image": "https://phpc.tv/lazy-static/thumbnails/87b91751-b8cd-4e28-a125-6396a6d497ab.webp",
+   "lang": "en",
+   "score": 9
   },
   {
    "platform": "mastodon",
-   "server": "fosstodon.org",
+   "server": "mastodon.social",
    "url": "https://mastodon.social/@cmconseils/117831082066055525",
-   "date": "2026-12-22T17:13:46.000Z",
+   "date": "2026-12-22T17:13:46.252Z",
    "title": "",
    "text": "Before everyone starts posting their impressive achievements of 2026, here's a little appreciation for those whose biggest achievement this year was simply getting through it.\n\nNot every year has to be extraordinary.",
-   "author": "cmconseils@mastodon.social",
+   "author": "cmconseils",
    "image": "",
    "lang": "en",
-   "score": 2255
+   "score": 2269
   },
   {
    "platform": "mastodon",
-   "server": "fosstodon.org",
-   "url": "https://newsie.social/@ProPublica/117832208360555812",
-   "date": "2026-12-22T22:00:12.000Z",
+   "server": "mastodon.social",
+   "url": "https://mastodon.social/@blogdiva/117831231961238451",
+   "date": "2026-12-22T17:51:53.472Z",
    "title": "",
-   "text": "NEW: We Found the Crypto Wallets Used to Funnel Hundreds of Millions to Trump and His Sons\n\nA web of previously undiscovered transactions shows how the Trumps’ cryptocurrency company has served as a conduit to rapidly move $366 million to the president and his sons, almost like a",
-   "author": "ProPublica@newsie.social",
-   "image": "https://cdn.fosstodon.org/cache/preview_cards/images/072/089/776/original/d4e8698f033c40c9.jpg",
+   "text": "capitalism didn't build the Starship Enterprise. it is understood that Earth had to embrace a #socialism rooted in the Universal Declaration of Human Rights, for Man to go where no man has gone before.\n\nRoddenberry may have been vague; but it’s understood the #StarTrek world radi",
+   "author": "blogdiva",
+   "image": "",
    "lang": "en",
-   "score": 825
+   "score": 1073
   },
   {
    "platform": "mastodon",
-   "server": "fosstodon.org",
+   "server": "mastodon.social",
    "url": "https://universeodon.com/@georgetakei/117832210022045030",
    "date": "2026-12-22T22:00:37.000Z",
    "title": "",
    "text": "The Onion strikes again! 🤣",
    "author": "georgetakei@universeodon.com",
-   "image": "https://cdn.fosstodon.org/cache/media_attachments/files/117/832/210/656/669/961/small/932a1ee4c829fd9e.jpeg",
+   "image": "https://files.mastodon.social/cache/media_attachments/files/117/832/210/757/646/190/small/332a65c428ddeaa3.jpeg",
    "lang": "en",
-   "score": 819
+   "score": 836
+  },
+  {
+   "platform": "mastodon",
+   "server": "mastodon.social",
+   "url": "https://newsie.social/@ProPublica/117832208360555812",
+   "date": "2026-12-22T22:00:12.000Z",
+   "title": "",
+   "text": "NEW: We Found the Crypto Wallets Used to Funnel Hundreds of Millions to Trump and His Sons\n\nA web of previously undiscovered transactions shows how the Trumps’ cryptocurrency company has served as a conduit to rapidly move $366 million to the president and his sons, almost like a",
+   "author": "ProPublica@newsie.social",
+   "image": "https://files.mastodon.social/cache/preview_cards/images/219/694/835/original/1331d7353125b536.jpg",
+   "lang": "en",
+   "score": 835
+  },
+  {
+   "platform": "mastodon",
+   "server": "social.tchncs.de",
+   "url": "https://floss.social/@forgejo/117831604053194879",
+   "date": "2026-12-22T19:26:31.000Z",
+   "title": "",
+   "text": "There's an unpatched vulnerability affecting Forgejo instances (the malicious actor must sign-in to exploit) through Forgejo Actions.\n\nAs a temporary mitigation, we recommend that such instances disable Forgejo Actions until a fix is available by setting configuration option `ENA",
+   "author": "forgejo@floss.social",
+   "image": "",
+   "lang": "en",
+   "score": 747
   },
   {
    "platform": "mastodon",
@@ -275,11 +311,23 @@
    "author": "zer0billionaires",
    "image": "https://files.mastodon.social/media_attachments/files/117/832/449/146/756/466/small/33dd500060797aab.jpeg",
    "lang": "en",
-   "score": 720
+   "score": 721
   },
   {
    "platform": "mastodon",
-   "server": "mastodon.social",
+   "server": "mastodon.uno",
+   "url": "https://sauropods.win/@futurebird/117831842022932787",
+   "date": "2026-12-22T20:27:02.000Z",
+   "title": "",
+   "text": "For a moment my heart leapt with joy at the thought of a massive caterpillar— but I think someone just lost their faux fur collar.",
+   "author": "futurebird@sauropods.win",
+   "image": "https://cdn.masto.host/mastodonuno/cache/media_attachments/files/117/831/842/457/841/763/small/5764574a9f254d52.png",
+   "lang": "en",
+   "score": 696
+  },
+  {
+   "platform": "mastodon",
+   "server": "mastodon.scot",
    "url": "https://ecoevo.social/@benlockwood/117832641912758064",
    "date": "2026-12-22T23:50:27.000Z",
    "title": "",
@@ -287,11 +335,59 @@
    "author": "benlockwood@ecoevo.social",
    "image": "",
    "lang": "en",
-   "score": 708
+   "score": 692
   },
   {
    "platform": "mastodon",
-   "server": "mastodon.social",
+   "server": "troet.cafe",
+   "url": "https://chaos.social/@kattascha/117831592091358430",
+   "date": "2026-12-22T19:23:28.000Z",
+   "title": "",
+   "text": "Das ist kein Versehen. Das ist kein bedauerlicher Einzelfall. Das ist die AfD im Jahr 2026, wenn man sie an der Macht frei schalten & walten lässt. https://www.spiegel.de/politik/deutschland/rechtsextremer-gewalttaeter-wird-bueroleiter-des-justizministers-a-fc73b9e6-4387-4646-8af",
+   "author": "kattascha@chaos.social",
+   "image": "https://media.troet.cafe/troet/cache/media_attachments/files/117/831/592/399/115/856/small/192161d7ec24e0fc.png",
+   "lang": "de",
+   "score": 649
+  },
+  {
+   "platform": "mastodon",
+   "server": "mastodon.online",
+   "url": "https://lgbtqia.space/@thepurpleoctopus/117832494401897849",
+   "date": "2026-12-22T23:12:56.000Z",
+   "title": "",
+   "text": "You do not owe the world an inspirational account of how you overcame the terrible things it did to you.\n\nYou are perfectly entitled to remain rather cross about the whole affair.",
+   "author": "thepurpleoctopus@lgbtqia.space",
+   "image": "",
+   "lang": "en",
+   "score": 608
+  },
+  {
+   "platform": "mastodon",
+   "server": "chaos.social",
+   "url": "https://mastodon.social/@CatsOfYore/117832141879789323",
+   "date": "2026-12-22T21:43:17.000Z",
+   "title": "",
+   "text": "When I started crocheting earlier this year I was determined not to buy any pattern books because I’d probably just end up finding stuff through ravelry instead. However I did buy this specific pattern set as a Christmas gift to myself. To be clear, these patterns are very popula",
+   "author": "CatsOfYore@mastodon.social",
+   "image": "https://assets.chaos.social/cache/media_attachments/files/117/832/142/999/399/205/small/a8cd28f1aa2d3845.png",
+   "lang": "en",
+   "score": 511
+  },
+  {
+   "platform": "mastodon",
+   "server": "mamot.fr",
+   "url": "https://mastodon.social/@jwz/117831917983906640",
+   "date": "2026-12-22T20:46:21.000Z",
+   "title": "",
+   "text": "Meta seeded 82 TB of pirated books in largest known piracy operation in history.\n\nLawsuit claims 2,000 AWS servers seeded torrents for 21 months: Rights holders suing Meta are alleging that the company assisted a massive piracy repository, Anna's...\nhttps://jwz.org/b/ylEE",
+   "author": "jwz@mastodon.social",
+   "image": "https://static.mamot.fr/cache/media_attachments/files/117/831/918/236/643/222/small/4e458396fb427d79.png",
+   "lang": "en",
+   "score": 487
+  },
+  {
+   "platform": "mastodon",
+   "server": "chaos.social",
    "url": "https://digipres.club/@foone/117833357198076434",
    "date": "2026-12-23T02:52:22.000Z",
    "title": "",
@@ -299,43 +395,103 @@
    "author": "foone@digipres.club",
    "image": "",
    "lang": "en",
-   "score": 448
+   "score": 440
   },
   {
    "platform": "mastodon",
-   "server": "mastodon.social",
+   "server": "social.tchncs.de",
+   "url": "https://mas.to/@markwyner/117831755059285821",
+   "date": "2026-12-22T20:04:55.000Z",
+   "title": "",
+   "text": "If you’re wondering what an asshole looks like, look no further than @hloth.\n\nhttps://m.hloth.dev/@hloth/statuses/01MACQK1HKPCFBZX6KK2Y7K3N1\n\nDude thinks he’s being a hero, but he’s just using AI to harass maintainers of FOSS projects. He thinks because he has a robot, the world",
+   "author": "markwyner@mas.to",
+   "image": "",
+   "lang": "en",
+   "score": 428
+  },
+  {
+   "platform": "mastodon",
+   "server": "chaos.social",
+   "url": "https://sfba.social/@NorcalGma2/117833005674925588",
+   "date": "2026-12-23T01:22:58.000Z",
+   "title": "",
+   "text": "Occasionally when my husband scoots to the edge of his recliner Summer will jump over the arm rest and settle into the warm spot. \nHe is thrilled when she is close. \nThey talk and talk. \nThey play who gets to have the top paw. \nThey make each other feel loved. \nWe really needed t",
+   "author": "NorcalGma2@sfba.social",
+   "image": "https://assets.chaos.social/cache/media_attachments/files/117/833/006/129/485/482/small/63500721bf71d233.jpg",
+   "lang": "en",
+   "score": 426
+  },
+  {
+   "platform": "mastodon",
+   "server": "masto.es",
+   "url": "https://aus.social/@bastardsheep/117832418680561235",
+   "date": "2026-12-22T22:53:41.000Z",
+   "title": "",
+   "text": "He's makin a list.\nIt's kept in plain text.\nAn elf just got phished, you know what is next.\nSanta Claus has leaked 2.2 billion user's names, addresses, naughty/nice statuses, and the times they are asleep in their homes.",
+   "author": "bastardsheep@aus.social",
+   "image": "",
+   "lang": "en",
+   "score": 393
+  },
+  {
+   "platform": "mastodon",
+   "server": "fosstodon.org",
    "url": "https://floss.social/@GIMP/117833628989601705",
    "date": "2026-12-23T04:01:29.000Z",
    "title": "",
    "text": "https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/\n\nThe GIMP team is proud to announce the birth of its new non-profit organization named “WLBR”.\n\nWe now have two fiscal hosts: WLBR in the European Union and the GNOME Foundation in the United States.\n\nThis",
    "author": "GIMP@floss.social",
-   "image": "https://files.mastodon.social/cache/media_attachments/files/117/833/629/293/094/033/small/64bf69c59df0f5f1.png",
+   "image": "https://cdn.fosstodon.org/cache/media_attachments/files/117/833/629/100/858/419/small/846ac1b60bea980c.png",
    "lang": "en",
    "score": 383
   },
   {
    "platform": "mastodon",
-   "server": "mastodon.social",
+   "server": "social.tchncs.de",
    "url": "https://mastodon.social/@sundogplanets/117833345264244678",
-   "date": "2026-12-23T02:49:19.920Z",
+   "date": "2026-12-23T02:49:19.000Z",
    "title": "",
    "text": "Ok this is too funny not to share.  Working my way through watching Star Trek #TNG and turns out that Sarjenka the little alien girl who ham-radio-chats with Data likes giant plastic celestial spheres as much as I do!  I LOVE teaching with this thing!",
-   "author": "sundogplanets",
-   "image": "https://files.mastodon.social/media_attachments/files/117/833/312/748/159/523/small/2bc34c3132adfc06.png",
+   "author": "sundogplanets@mastodon.social",
+   "image": "https://f2.tchncs.de/cache/media_attachments/files/117/833/347/655/002/412/small/f3d48c58e66d1926.png",
    "lang": "en",
-   "score": 378
+   "score": 375
   },
   {
    "platform": "mastodon",
-   "server": "mastodon.online",
+   "server": "chaos.social",
    "url": "https://infosec.exchange/@catsalad/117833631708586073",
    "date": "2026-12-23T04:02:10.000Z",
    "title": "",
    "text": "The void stares into the void",
    "author": "catsalad@infosec.exchange",
-   "image": "https://files.mastodon.online/cache/media_attachments/files/117/833/631/863/429/536/small/ee6355b18c5934db.png",
+   "image": "https://assets.chaos.social/cache/media_attachments/files/117/833/631/857/734/582/small/cc62683dd0de80be.png",
    "lang": "en",
-   "score": 347
+   "score": 372
+  },
+  {
+   "platform": "mastodon",
+   "server": "mastodon.scot",
+   "url": "https://wetdry.world/@eblu/117832824910409251",
+   "date": "2026-12-23T00:36:59.000Z",
+   "title": "",
+   "text": "the real most important rule of fedi is that you must Never succumb to the green goblin mask of maintaining a sole focus on technology here. it will kill you from the inside out",
+   "author": "eblu@wetdry.world",
+   "image": "",
+   "lang": "en",
+   "score": 344
+  },
+  {
+   "platform": "mastodon",
+   "server": "social.tchncs.de",
+   "url": "https://mastodon.social/@benroyce/117832064359476568",
+   "date": "2026-12-22T21:23:34.000Z",
+   "title": "",
+   "text": "\"Forget #impeachment. #Democrat’s bill would instantly boot 3 #conservative #SupremeCourt #justices\"\n\n\" #ReformTheCourtAct, put forward by Sen. #ElissaSlotkin (D- #Michigan), would permit justices to serve on the court for a maximum of 18 years or until they turn 75, whichever co",
+   "author": "benroyce@mastodon.social",
+   "image": "https://f2.tchncs.de/cache/preview_cards/images/051/322/607/original/db9fdf493b511dad.jpg",
+   "lang": "en",
+   "score": 330
   },
   {
    "platform": "mastodon",
@@ -351,171 +507,27 @@
   },
   {
    "platform": "mastodon",
-   "server": "fosstodon.org",
-   "url": "https://mstdn.social/@stux/117832478207141953",
-   "date": "2026-12-22T23:08:49.000Z",
+   "server": "troet.cafe",
+   "url": "https://systemli.social/@anneroth/117831703717973189",
+   "date": "2026-12-22T19:51:51.000Z",
    "title": "",
-   "text": "Created a ‘Job Board’ group on #Gram for any creative / designers / photographers to offer their services and for people looking to hire \n\nOn software like Pixelfed, Lemmy, etc just search for the URL:\n\nhttps://gram.social/groups/1041109549242370307\n\nYou can also find it on Masto",
-   "author": "stux@mstdn.social",
-   "image": "https://cdn.fosstodon.org/cache/preview_cards/images/072/091/493/original/d62dc12f023795d3.jpg",
-   "lang": "en",
-   "score": 248
-  },
-  {
-   "platform": "mastodon",
-   "server": "mastodon.online",
-   "url": "https://void.lgbt/objects/36fcd27f-57a6-4037-b8a8-4bce336c9baf",
-   "date": "2026-12-23T00:43:05.493Z",
-   "title": "",
-   "text": "Oh my god\nTrans positive message from... CHARLIE THE UNICORN???\nhttps://youtu.be/djuNWT92cOk",
-   "author": "ActuallyAubrey@void.lgbt",
-   "image": "https://files.mastodon.online/cache/preview_cards/images/118/940/579/original/f9ff8566e8bc0011.jpg",
-   "lang": "en",
-   "score": 235
-  },
-  {
-   "platform": "mastodon",
-   "server": "fosstodon.org",
-   "url": "https://infosec.exchange/@jerry/117833390086629217",
-   "date": "2026-12-23T03:00:43.000Z",
-   "title": "",
-   "text": "Its almost time to start planning for infosec.exchange’s 10th birthday party 🥳 \n\nI have not figured out how to send cake over IP though",
-   "author": "jerry@infosec.exchange",
+   "text": "RE: https://troet.cafe/@ndaktuell/117830792587615621\n\nAnwält*innen: Werden nicht reingelassen.\nSecurity: Kein Zutritt für niemand!\nPolizei: Weiß von nichts.\nGericht: So geht das nicht.\nEs ändert sich: Nichts.\nRechtsstaat: Staunt.",
+   "author": "anneroth@systemli.social",
    "image": "",
-   "lang": "en",
-   "score": 223
+   "lang": "de",
+   "score": 310
   },
   {
    "platform": "mastodon",
-   "server": "mastodon.online",
-   "url": "https://zeroes.ca/@broadwaybabyto/117833693992053049",
-   "date": "2026-12-23T04:18:01.000Z",
+   "server": "chaos.social",
+   "url": "https://mastodon.social/@iskropixel/117832998055609487",
+   "date": "2026-12-23T01:21:01.000Z",
    "title": "",
-   "text": "Breaking: The airlines who pressured Biden to reduce Covid isolation and actively encouraged people to fly sick… are now full of people flying while sick.\n\nPassengers are urging people to just stay home. \n\nFlight attendants work while Covid positive.\n\nPlease…. If you absolutely m",
-   "author": "broadwaybabyto@zeroes.ca",
-   "image": "https://files.mastodon.online/cache/preview_cards/images/118/954/415/original/0377c2d379b9f92b.png",
+   "text": "There’s something beautiful about a cat sitting by the window. 🐈🪟\n\n#PixelArt #MastoArt #CatArt #SpriteArt #Cats",
+   "author": "iskropixel@mastodon.social",
+   "image": "https://assets.chaos.social/cache/media_attachments/files/117/833/024/042/115/202/small/7e099669bafaed5f.png",
    "lang": "en",
-   "score": 194
-  },
-  {
-   "platform": "mastodon",
-   "server": "mastodon.scot",
-   "url": "https://mastodon.social/@donni/117833634543276330",
-   "date": "2026-12-23T04:02:53.000Z",
-   "title": "",
-   "text": "Quick question, does anyone know how to become normal",
-   "author": "donni@mastodon.social",
-   "image": "",
-   "lang": "en",
-   "score": 194
-  },
-  {
-   "platform": "mastodon",
-   "server": "mastodon.online",
-   "url": "https://mastodon.online/@billyjoebowers/117833124703837886",
-   "date": "2026-12-23T01:53:14.432Z",
-   "title": "",
-   "text": "Just saw another commercial \"When you call talk to a real person, no AI\"\n\n\"No AI\" is rapidly becoming a selling point.",
-   "author": "billyjoebowers",
-   "image": "",
-   "lang": "en",
-   "score": 193
-  },
-  {
-   "platform": "mastodon",
-   "server": "social.coop",
-   "url": "https://mastodonapp.uk/@GetCarter/117833871642077564",
-   "date": "2026-12-23T05:03:11.000Z",
-   "title": "",
-   "text": "The peat bog tends to be about 1 to 3 metres deep here - but further north in Sutherland it can be up to 10 metres thick. In any case, it's seriously wet at the moment.",
-   "author": "GetCarter@mastodonapp.uk",
-   "image": "https://social-coop-media.ams3.cdn.digitaloceanspaces.com/cache/media_attachments/files/117/833/871/718/348/558/small/d59f1e6fe5006e3c.jpg",
-   "lang": "en",
-   "score": 159
-  },
-  {
-   "platform": "mastodon",
-   "server": "mastodon.scot",
-   "url": "https://mastodon.social/@randahl/117834219473668021",
-   "date": "2026-12-23T06:31:39.000Z",
-   "title": "",
-   "text": "Politics for sale.\n\nUsing AI analysis, a source has helped Pro Publica identify Trump's crypto accounts and track how Trump and his two sons has received hundreds of millions of dollars via crypto transactions in exchange for favors from the Trump administration.\n\nhttps://www.pro",
-   "author": "randahl@mastodon.social",
-   "image": "https://media.mastodon.scot/cache/preview_cards/images/047/503/481/original/36e8c9faa2a9dee4.jpg",
-   "lang": "en",
-   "score": 143
-  },
-  {
-   "platform": "mastodon",
-   "server": "mastodon.scot",
-   "url": "https://mastodon.world/@paninid/117834047734322138",
-   "date": "2026-12-23T05:47:58.000Z",
-   "title": "",
-   "text": "👀",
-   "author": "paninid@mastodon.world",
-   "image": "https://media.mastodon.scot/cache/media_attachments/files/117/834/047/787/912/392/small/cfe169725334728e.png",
-   "lang": "en",
-   "score": 115
-  },
-  {
-   "platform": "mastodon",
-   "server": "mastodon.scot",
-   "url": "https://mastodon.social/@medieval_illuminations/117834095272171418",
-   "date": "2026-12-23T06:00:04.000Z",
-   "title": "",
-   "text": "😝. Bute Psalter, Paris ca. 1285. LA, The J. Paul Getty Museum, Ms. 46, fol. 12r.\n#medieval #MedievalArt",
-   "author": "medieval_illuminations@mastodon.social",
-   "image": "https://media.mastodon.scot/cache/media_attachments/files/117/834/095/810/917/198/small/c7c6b1525a39f0b9.jpg",
-   "lang": "en",
-   "score": 84
-  },
-  {
-   "platform": "mastodon",
-   "server": "social.coop",
-   "url": "https://mastodon.social/@Gargron/117834334795873919",
-   "date": "2026-12-23T07:00:58.000Z",
-   "title": "",
-   "text": "I'm feeling depressed because I feel like one of my hobbies (Blood on the Clocktower) is imploding. First there was an exposé about the founder of the company that made the game which made a lot of people (including myself) pull out of its Patreon; now that people are looking for",
-   "author": "Gargron@mastodon.social",
-   "image": "",
-   "lang": "en",
-   "score": 83
-  },
-  {
-   "platform": "mastodon",
-   "server": "mastodon.scot",
-   "url": "https://aus.social/@firstdogonthemoon/117834382281488722",
-   "date": "2026-12-23T07:13:03.000Z",
-   "title": "",
-   "text": "Last cartoon for the year - merry christmas jerks https://www.theguardian.com/commentisfree/picture/2026/dec/23/2026-in-review-did-it-suck-massively-yes-were-there-good-bits-yes",
-   "author": "firstdogonthemoon@aus.social",
-   "image": "https://media.mastodon.scot/cache/preview_cards/images/047/508/835/original/4f1b9c3582188f82.jpg",
-   "lang": "en",
-   "score": 80
-  },
-  {
-   "platform": "mastodon",
-   "server": "social.coop",
-   "url": "https://sfba.social/@drahardja/117833795246007443",
-   "date": "2026-12-23T04:43:46.000Z",
-   "title": "",
-   "text": "We need a #Svenska #Swedish speaker to help us review the Swedish translation of https://whynoai.info — if you speak Swedish and can help, please drop me a DM!\n\n#translation",
-   "author": "drahardja@sfba.social",
-   "image": "",
-   "lang": "en",
-   "score": 53
-  },
-  {
-   "platform": "mastodon",
-   "server": "social.coop",
-   "url": "https://beige.party/@maxleibman/117834290862278460",
-   "date": "2026-12-23T06:49:48.000Z",
-   "title": "",
-   "text": "An AI-pilled acquaintance has been sending me links and screenshots to stories from X, the Everything App™, along the lines of \n\n“Elon said Grok would save you money. I turned that around and told Grok to make me money, and it turned $100 into $3,846.27 in 9 hours” \n\nor \n\n“ChatGP",
-   "author": "maxleibman@beige.party",
-   "image": "",
-   "lang": "en",
-   "score": 37
+   "score": 304
   },
   {
    "platform": "lemmy",
@@ -538,7 +550,7 @@
    "text": "The biggest theft of intellectual property in history. Millions of people's life's work was taken without their consent to be fed to a plagiarism machine. The plagiarism machine built to replace them and destroy their industries - then given easy access to everyone, anywhere, emp",
    "author": "rayray",
    "image": "https://lemmy.world/pictrs/image/4868d290-42c1-41d6-b239-69b2c86e3688.webp",
-   "lang": "",
+   "lang": "en",
    "score": 877
   },
   {
@@ -551,7 +563,7 @@
    "author": "OttoVonNoob",
    "image": "https://programming.dev/pictrs/image/b71e3211-b5e6-4f8c-8bdf-9d7edfa1deb6.png",
    "lang": "",
-   "score": 640
+   "score": 641
   },
   {
    "platform": "lemmy",
@@ -562,7 +574,7 @@
    "text": "Non-paywall link\n\nAmerican consumers hoping companies disburse tariff refunds back to them are losing the legal battle to make sure it happens.\n\nU.S. district judge Charles Breyer of the Northern District of California agreed on Saturday to dismiss a class action lawsuit against",
    "author": "MicroWave",
    "image": "https://lemmy.world/pictrs/image/305a4480-b4f1-4cc9-8c32-2c29f8900586.jpeg",
-   "lang": "",
+   "lang": "en",
    "score": 635
   },
   {
@@ -622,8 +634,8 @@
    "text": "\\- source: \"the internet\"",
    "author": "OpenStars",
    "image": "https://programming.dev/pictrs/image/c5e90ab8-5082-4910-a98a-bb0039e37c5c.jpeg",
-   "lang": "",
-   "score": 344
+   "lang": "en",
+   "score": 346
   },
   {
    "platform": "lemmy",
@@ -634,8 +646,8 @@
    "text": "- source by Randall Munroe under CC BY-NC 2.5\r\n- explainxkcd/1301\r\n\r\nHover Text:\rI have never been lied to by data in a .txt file which has been hand-aligned.\r\n\r\n:::spoiler Transcript (from explainxkcd)\r\n\r\n[Caption above the bar chart:]\r\nTrustworthiness of Information by File Ext",
    "author": "mac",
    "image": "https://programming.dev/pictrs/image/1a0663fd-ed43-4a9e-a2e9-f9293b76ce14.png",
-   "lang": "",
-   "score": 269
+   "lang": "en",
+   "score": 270
   },
   {
    "platform": "lemmy",
@@ -646,7 +658,7 @@
    "text": "- source by Randall Munroe under CC BY-NC 2.5\r\n- explainxkcd/1303\r\n\r\nHover Text:\rIt's ok, they'll always let you opt out! Like they did with the YouTube real name profile thing.\r\n\r\n:::spoiler Transcript (from explainxkcd)\r\n\r\n[Cueball is sitting at a desk, using a desktop computer",
    "author": "mac",
    "image": "https://programming.dev/pictrs/image/b75803f8-facf-4cfd-b991-d0ff1dd869f5.png",
-   "lang": "",
+   "lang": "en",
    "score": 266
   },
   {
@@ -671,7 +683,7 @@
    "author": "JPDev",
    "image": "https://programming.dev/pictrs/image/ae038213-3ca2-43e7-bacc-cc43f436db5c.webp",
    "lang": "",
-   "score": 208
+   "score": 209
   },
   {
    "platform": "lemmy",
@@ -682,8 +694,68 @@
    "text": "Ukraine used a domestically produced ballistic missile against a Russian military target for the first time, President Volodymyr Zelensky announced on Dec. 22.\n\"Ukraine's FP-7 — our ballistic missile — was used against a Russian military target today. Successfully,\" Zelensky said",
    "author": "Burstar",
    "image": "https://assets.kyivindependent.com/content/images/2026/12/Screenshot-2026-12-22-at-10_58_54_20261222-085923_20261222-090131-16x9.png",
-   "lang": "",
+   "lang": "en",
    "score": 143
+  },
+  {
+   "platform": "lemmy",
+   "server": "feddit.org",
+   "url": "https://reddthat.com/post/78766226",
+   "date": "2026-12-22T13:08:41.335Z",
+   "title": "Vandal destroys €11 million of sculptures during 30 minute rampage in Roman villa - Precious ancient statues were smashed and defaced with s",
+   "text": "",
+   "author": "throws_lemy",
+   "image": "https://static.independent.co.uk/2026/12/22/9/18/torlonia-hero.jpeg?trim=0,1,0,0&width=1200&height=800&crop=1200:800",
+   "lang": "en",
+   "score": 111
+  },
+  {
+   "platform": "lemmy",
+   "server": "feddit.org",
+   "url": "https://sopuli.xyz/post/56376530",
+   "date": "2026-12-22T18:40:09.294Z",
+   "title": "Ich⛓️💥iel",
+   "text": "",
+   "author": "futurepoint",
+   "image": "https://sopuli.xyz/pictrs/image/fce873c7-f797-4eb5-8e9c-6e948d316cde.webp",
+   "lang": "",
+   "score": 110
+  },
+  {
+   "platform": "lemmy",
+   "server": "feddit.org",
+   "url": "https://lemmy.zip/post/77413693",
+   "date": "2026-12-23T03:59:13.381Z",
+   "title": "Doxxing exposes nearly all French journalists, with records dating back to 1945",
+   "text": "A massive doxxing attack targeting nearly all of France’s professional journalists threatens their safety and that of their relatives. An attacker apparently downloaded and published the entire database of the central press credentials authority, as of Nov. 6, 2026. The exposed i",
+   "author": "schizoidman",
+   "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/4/3/6/9/carte_de_presse-1bec3ed7d3d8b979.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+   "lang": "en",
+   "score": 99
+  },
+  {
+   "platform": "lemmy",
+   "server": "feddit.org",
+   "url": "https://lemmy.world/post/56052292",
+   "date": "2026-12-22T16:48:35.005Z",
+   "title": "US tells Europe: Make a security deal with Putin or we won’t protect Ukraine",
+   "text": "Kushner says the US will consider a Ukraine security guarantee only after Europe and Russia agree a new security framework; European officials resist such talks before a ceasefire, exposing a transatlantic dilemma.",
+   "author": "chleb",
+   "image": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/12/21/GettyImages-2310175661-scaled.jpg",
+   "lang": "en",
+   "score": 92
+  },
+  {
+   "platform": "lemmy",
+   "server": "feddit.org",
+   "url": "https://scribe.disroot.org/post/13168876",
+   "date": "2026-12-22T09:07:42.889Z",
+   "title": "EU Probes Deadly Serbia Factory Blast Linked to Russian GRU",
+   "text": "...\n\nThe disaster at the Prva Iskra defense plant near Belgrade killed 16 people, injured more than 1,700 and caused widespread destruction, forcing thousands of residents to evacuate.\n\n...\n\nThe delegation from Eurojust, the EU’s criminal justice cooperation agency, comprises thr",
+   "author": "tardigrade",
+   "image": "https://static.kyivpost.com/storage/2026/12/12/c637609631aab533594ddf64395faa59.png?w=1200&q=90&f=jpg",
+   "lang": "en",
+   "score": 92
   },
   {
    "platform": "lemmy",
@@ -696,6 +768,54 @@
    "image": "https://i0.wp.com/lamebook.com/wp-content/uploads/2026/12/494055447_122239696478224894_7525213490347338741_n.webp?w=525&ssl=1",
    "lang": "",
    "score": 77
+  },
+  {
+   "platform": "lemmy",
+   "server": "szmer.info",
+   "url": "https://infosec.pub/post/56559676",
+   "date": "2026-12-22T17:25:09.730Z",
+   "title": "ICE smashed a car window and abducted 8-year-old Barbara Nicolle. Nearly 50 days later she is still alone 400 miles away at Dilley Concentra",
+   "text": "Video Source",
+   "author": "CubitOom",
+   "image": "",
+   "lang": "",
+   "score": 73
+  },
+  {
+   "platform": "lemmy",
+   "server": "szmer.info",
+   "url": "https://infosec.pub/post/56564401",
+   "date": "2026-12-22T19:39:02.682Z",
+   "title": "Why There’s No ICE Body-Cam Footage. The agency has spent millions equipping officers with cameras. Most aren’t turning them on.",
+   "text": "When an ICE officer shot an unarmed man in the back in San Antonio earlier this month, the body camera strapped to the officer’s chest was little more than a shiny ornament. It wasn’t activated when the officer tried to make the arrest, or when the man started running away, or wh",
+   "author": "CubitOom",
+   "image": "",
+   "lang": "en",
+   "score": 26
+  },
+  {
+   "platform": "lemmy",
+   "server": "jlai.lu",
+   "url": "https://lemmy.zip/post/77404427",
+   "date": "2026-12-23T00:20:55.749Z",
+   "title": "Was jealous of the ps5 controller...",
+   "text": "I saw a set of arc branded controllers on reddit and was disappointed I couldn't find any steam controller so I made my own! Was a PITA to install and might remove the d pad but pretty happy with how it turned out!",
+   "author": "Dangerhart",
+   "image": "https://jlai.lu/pictrs/image/cd70592e-2a34-4b98-9e94-922d21b2bbc6.avif",
+   "lang": "en",
+   "score": 19
+  },
+  {
+   "platform": "lemmy",
+   "server": "feddit.dk",
+   "url": "https://feddit.dk/post/27107896",
+   "date": "2026-12-22T10:51:34.173Z",
+   "title": "Zelenskyj melder om første succesfulde angreb med eget missil",
+   "text": "",
+   "author": "SorteKanin",
+   "image": "https://asset.dr.dk/drdk/umbraco-images/oujpen2a/317.png?im=SmartCrop%2Csize%3D%281200%2C675%29",
+   "lang": "",
+   "score": 11
   },
   {
    "platform": "piefed",
@@ -719,7 +839,7 @@
    "author": "TheImpressiveX",
    "image": "https://media.piefed.social/posts/6O/V4/6OV4LD2qM5kyHY0_512.webp",
    "lang": "",
-   "score": 84
+   "score": 85
   },
   {
    "platform": "piefed",
@@ -730,7 +850,7 @@
    "text": "",
    "author": "Arda",
    "image": "https://media.piefed.social/posts/sP/cE/sPcE3E4nHL4hpop.webp",
-   "lang": "",
+   "lang": "en",
    "score": 78
   },
   {
@@ -766,7 +886,7 @@
    "text": "I am not sure if one should post things which have been posted relatively recently in other communites. This one was posted 4 weeks ago on books@lemmy.world, but is otherwise a new addition to this specific list. Is that okay?",
    "author": "willprove",
    "image": "",
-   "lang": "",
+   "lang": "en",
    "score": 24
   },
   {
@@ -790,7 +910,7 @@
    "text": "We don't see it too often, but Hergé could really take his 'LC' art to another level in shots like this.  Then again, he also employed drawing assistants to help with fine details such as the tree and ornaments.  My guess is that Bob de Moor (*Balthazar*) in fact drew the foregro",
    "author": "JohnnyEnzyme",
    "image": "https://media.piefed.social/posts/K0/i4/K0i4XUDMaJXk8GS.webp",
-   "lang": "",
+   "lang": "en",
    "score": 22
   },
   {
@@ -802,20 +922,8 @@
    "text": "A pretty big stable upgrade is here with Mesa 26.3.3, bringing lots of bug fixes just ahead of the holidays for Linux graphics drivers.",
    "author": "SirSquidFly",
    "image": "https://media.piefed.social/posts/bU/vA/bUvAJVnwCE79pRa_512.webp",
-   "lang": "",
+   "lang": "en",
    "score": 21
-  },
-  {
-   "platform": "piefed",
-   "server": "piefed.social",
-   "url": "https://piefed.social/c/european@piefed.social/p/2758454/us-tells-europe-make-a-security-deal-with-putin-or-we-wont-protect-ukraine",
-   "date": "2026-12-22T08:49:40.843Z",
-   "title": "US tells Europe: Make a security deal with Putin or we won’t protect Ukraine",
-   "text": "",
-   "author": "misk",
-   "image": "https://media.piefed.social/posts/Wp/RY/WpRY8rA3yU6z6OH_512.webp",
-   "lang": "",
-   "score": 17
   },
   {
    "platform": "piefed",
@@ -826,8 +934,20 @@
    "text": "It's that time of year - GamingOnLinux is winding down for a holiday break, and what a year it has been. One of the wildest on record.",
    "author": "SirSquidFly",
    "image": "https://media.piefed.social/posts/yq/Zn/yqZn2KwPhas14Yp_512.webp",
-   "lang": "",
+   "lang": "en",
    "score": 17
+  },
+  {
+   "platform": "piefed",
+   "server": "piefed.social",
+   "url": "https://pawb.social/post/54536539",
+   "date": "2026-12-22T13:48:30.123Z",
+   "title": "An ornament at the office",
+   "text": "My work put up a Christmas tree, and left a bunch of blank ornaments and markers around to draw with. When I had a spare few minutes to do something, I figured I'd make a dad joke of some kind, with this being what I ended up with.\n\nThe markers bled pretty bad into the wood, and",
+   "author": "Foxfire",
+   "image": "https://media.piefed.social/posts/7m/kD/7mkDMDjB5X0Axer.webp",
+   "lang": "en",
+   "score": 12
   },
   {
    "platform": "piefed",
@@ -844,25 +964,13 @@
   {
    "platform": "piefed",
    "server": "piefed.social",
-   "url": "https://pawb.social/post/54536539",
-   "date": "2026-12-22T13:48:30.123Z",
-   "title": "An ornament at the office",
-   "text": "My work put up a Christmas tree, and left a bunch of blank ornaments and markers around to draw with. When I had a spare few minutes to do something, I figured I'd make a dad joke of some kind, with this being what I ended up with.\n\nThe markers bled pretty bad into the wood, and",
-   "author": "Foxfire",
-   "image": "https://media.piefed.social/posts/7m/kD/7mkDMDjB5X0Axer.webp",
-   "lang": "",
-   "score": 12
-  },
-  {
-   "platform": "piefed",
-   "server": "piefed.social",
    "url": "https://piefed.social/c/cultcinema@piefed.social/p/2761625/silent-night-deadly-night-1984-dir-charles-e-sellier-jr-he-kills-if-you-ve-been-naughty",
    "date": "2026-12-22T22:34:40.379Z",
    "title": "Silent Night, Deadly Night (1984) Dir. Charles E. Sellier Jr. - He kills if you've been naughty",
    "text": "This is the one I watch every year as is tradition.\r\n\r\nBilly Chapman, as a small child, is brought to visit his demented grandfather who says some outright unhinged shit to him for no reason at all, and then on the way home he watches his parents get murdered by a guy dressed lik",
    "author": "EddieEpoxy",
    "image": "https://media.piefed.social/posts/MH/cA/MHcAwpiL6RP5ufo.webp",
-   "lang": "",
+   "lang": "en",
    "score": 11
   },
   {
@@ -874,7 +982,7 @@
    "text": "",
    "author": "LadyButterfly",
    "image": "",
-   "lang": "",
+   "lang": "en",
    "score": 10
   },
   {
@@ -886,7 +994,7 @@
    "text": "I have more screenshots but don't know how to attach more than one.",
    "author": "Fan_of_Franz_Liszt",
    "image": "https://media.piefed.social/posts/1Y/9d/1Y9daMITyu4f8b5.webp",
-   "lang": "",
+   "lang": "en",
    "score": 10
   },
   {
@@ -898,7 +1006,7 @@
    "text": "I'm not the first one to say this, but popcorn is perhaps the best snack while trying to lose weight. The best preparation is to air-pop at home. \n\r\nIn 100 grams of air-popped popcorn, there are:\n\r\n387 kcal\n\r\n5 g of fat (1g saturated fat)\n\r\n78 g of carbohydrates\n\r\n14 g of fibre",
    "author": "AlertEgg",
    "image": "",
-   "lang": "",
+   "lang": "en",
    "score": 9
   },
   {
@@ -910,7 +1018,7 @@
    "text": "I'm very supportive of restaurants not having to pay an extra 3.5% credit card fee just to sell me stuff, but cash isn't a great alternative. Let me pay with Zelle or Venmo or something.\n\nNot sure if this is a problem now everywhere or if it's just a USA thing.",
    "author": "FriedSoftShellCrab",
    "image": "",
-   "lang": "",
+   "lang": "en",
    "score": 9
   },
   {
@@ -922,7 +1030,7 @@
    "text": "",
    "author": "BoozeOrWater",
    "image": "",
-   "lang": "",
+   "lang": "en",
    "score": 7
   },
   {
@@ -934,19 +1042,31 @@
    "text": "Read free online or download .epub: https://moxon.cc/titles/moxon-1797971916157-739042715.html\r\n\r\n*The streets are diseased. The future is infected.*\r\n\r\nIt’s the near future, and Jonny Qabbala, a drug dealer and former government bounty hunter, is out to avenge the murder of a fr",
    "author": "quantumlover",
    "image": "https://media.piefed.social/posts/es/t5/est5htVP5ahp2er.webp",
-   "lang": "",
+   "lang": "en",
    "score": 7
   },
   {
    "platform": "piefed",
    "server": "piefed.social",
-   "url": "https://lemmy.world/post/56069144",
-   "date": "2026-12-23T00:51:02.708Z",
-   "title": "The Woman Who Mapped the Moon",
-   "text": "",
-   "author": "monica_b1998",
-   "image": "https://media.piefed.social/posts/X4/mN/X4mNhXWlOrlRudd.webp",
-   "lang": "",
+   "url": "https://piefed.blahaj.zone/c/movies@piefed.social/p/1159401/what-lesser-known-christmas-movies-are-pretty-decent",
+   "date": "2026-12-23T05:40:06.747Z",
+   "title": "What lesser known Christmas movies are pretty decent?",
+   "text": "I watched Last Christmas Sunday and it was a frothy, easy, fun film. Any others?",
+   "author": "LadyButterfly",
+   "image": "",
+   "lang": "en",
+   "score": 7
+  },
+  {
+   "platform": "piefed",
+   "server": "piefed.social",
+   "url": "https://piefed.social/c/piefed_help@piefed.social/p/2759423/a-post-shows-no-comments-even-though-there-are-11-comments",
+   "date": "2026-12-22T13:45:57.591Z",
+   "title": "A post shows no comments, even though there are 11 comments",
+   "text": "There's a post in the Serbia community that's supposed to have 11 comments. But when I click on that post, the 11 comments aren't visible:\r\n\r\nhttps://piefed.social/c/serbia@piefed.social/p/2725106/megathread-serbia-general-discussion-opsta-diskusija-year-month#post_replies",
+   "author": "Orbit",
+   "image": "",
+   "lang": "en",
    "score": 6
   },
   {
@@ -976,24 +1096,24 @@
   {
    "platform": "mbin",
    "server": "fedia.io",
-   "url": "https://fedia.io/m/news%40lemmy.world/t/4688744",
-   "date": "2026-12-22T12:02:54.000Z",
-   "title": "Sony will receive $500 million in tariff refunds, but a judge says it won’t have to give any to PS5 customers who paid hundreds more for the",
-   "text": "Non-paywall link\n\nAmerican consumers hoping companies disburse tariff refunds back to them are losing the legal battle to make sure it happens.\n\nU.S. district judge Charles Breyer of the Northern District of California agreed on Saturday to dismiss a class action lawsuit against",
-   "author": "@MicroWave@lemmy.world",
-   "image": "https://media.fedia.io/ac/6b/ac6bd0a6529a44707e32fff7ec6afcf38a1aba3bc704a064847e9f4e2d5da263.jpg",
-   "lang": "en",
-   "score": 610
-  },
-  {
-   "platform": "mbin",
-   "server": "fedia.io",
    "url": "https://fedia.io/m/programmer_humor%40programming.dev/t/4689945",
    "date": "2026-12-22T17:54:55.000Z",
    "title": "A welcomed surprise",
    "text": "",
    "author": "@OttoVonNoob@lemmy.ca",
    "image": "https://media.fedia.io/a1/52/a152aae59c414dc54b8cb72f73f47eedf58cbd45b04d11d85c9f769b86dabde9.png",
+   "lang": "en",
+   "score": 611
+  },
+  {
+   "platform": "mbin",
+   "server": "fedia.io",
+   "url": "https://fedia.io/m/news%40lemmy.world/t/4688744",
+   "date": "2026-12-22T12:02:54.000Z",
+   "title": "Sony will receive $500 million in tariff refunds, but a judge says it won’t have to give any to PS5 customers who paid hundreds more for the",
+   "text": "Non-paywall link\n\nAmerican consumers hoping companies disburse tariff refunds back to them are losing the legal battle to make sure it happens.\n\nU.S. district judge Charles Breyer of the Northern District of California agreed on Saturday to dismiss a class action lawsuit against",
+   "author": "@MicroWave@lemmy.world",
+   "image": "https://media.fedia.io/ac/6b/ac6bd0a6529a44707e32fff7ec6afcf38a1aba3bc704a064847e9f4e2d5da263.jpg",
    "lang": "en",
    "score": 610
   },
@@ -1031,7 +1151,7 @@
    "author": "@Gormadt@lemmy.blahaj.zone",
    "image": "https://media.fedia.io/c8/07/c807e101932ac7614a8ff60907b39725a51fdf3559530a77f70b74a3d6ff4499.webp",
    "lang": "en",
-   "score": 574
+   "score": 575
   },
   {
    "platform": "mbin",
@@ -1079,7 +1199,7 @@
    "author": "@throws_lemy@lemmy.nz",
    "image": "https://media.fedia.io/8f/ac/8fac95cc5e52f780b609e57a1cf88995408295c1d18d1b352b7176137391ebb6.jpg",
    "lang": "en",
-   "score": 422
+   "score": 423
   },
   {
    "platform": "mbin",
@@ -1091,7 +1211,7 @@
    "author": "@unixtoad@lemmy.zip",
    "image": "https://media.fedia.io/4d/e3/4de37f89a544cec5bff479f8c9052ad062c9c5c1fd97359e805cc92b72ba08cb.avif",
    "lang": "en",
-   "score": 420
+   "score": 421
   },
   {
    "platform": "mbin",
@@ -1163,7 +1283,7 @@
    "author": "@cannedtuna@lemmy.world",
    "image": "https://media.fedia.io/25/c0/25c029bdd03c0a2ee90bc4517d78b11ef744099851cb98648fd1a3b4188fed64.jpg",
    "lang": "en",
-   "score": 375
+   "score": 378
   },
   {
    "platform": "mbin",
@@ -1216,6 +1336,18 @@
   {
    "platform": "mbin",
    "server": "fedia.io",
+   "url": "https://fedia.io/m/technology%40lemmy.world/t/4690358",
+   "date": "2026-12-22T19:47:27.000Z",
+   "title": "Police accused of searching 96,486 Flock cameras to track a former officer who criticized them",
+   "text": "cross-posted from: https://feddit.online/c/tech@feddit.online/p/2218266/police-accused-of-searching-96486-flock-cameras-to-track-a-former-officer-who-criticize",
+   "author": "@Beep@feddit.online",
+   "image": "https://media.fedia.io/a2/ea/a2eae63f58e938c39523fdb298ce4034138396ebc2a3a17e6f6202c31077292f.png",
+   "lang": "en",
+   "score": 362
+  },
+  {
+   "platform": "mbin",
+   "server": "fedia.io",
    "url": "https://fedia.io/m/PurchaseWithPurpose%40lemmy.world/t/4689635",
    "date": "2026-12-22T16:42:38.000Z",
    "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in the largest known piracy operation in history - 2000 servers ran torrents",
@@ -1224,18 +1356,6 @@
    "image": "https://media.fedia.io/ca/4f/ca4f4db2f010e00b190faecd62f0efdda18ac3b8fefff7a0c9fcc71ebe747b67.jpg",
    "lang": "en",
    "score": 362
-  },
-  {
-   "platform": "mbin",
-   "server": "fedia.io",
-   "url": "https://fedia.io/m/technology%40lemmy.world/t/4690358",
-   "date": "2026-12-22T19:47:27.000Z",
-   "title": "Police accused of searching 96,486 Flock cameras to track a former officer who criticized them",
-   "text": "cross-posted from: https://feddit.online/c/tech@feddit.online/p/2218266/police-accused-of-searching-96486-flock-cameras-to-track-a-former-officer-who-criticize",
-   "author": "@Beep@feddit.online",
-   "image": "https://media.fedia.io/a2/ea/a2eae63f58e938c39523fdb298ce4034138396ebc2a3a17e6f6202c31077292f.png",
-   "lang": "en",
-   "score": 361
   },
   {
    "platform": "pixelfed",
@@ -1247,7 +1367,7 @@
    "author": "meoralis",
    "image": "https://pxscdn.com/public/m/_v2/784737912139012875/2c9ee8317-a36d16/74kxCMc5OA1y/iclYkcnIA1S0ujf0UJbAYe6y39uRDod4Vk7zjKJA_thumb.jpg",
    "lang": "en",
-   "score": 714
+   "score": 715
   },
   {
    "platform": "pixelfed",
@@ -1271,7 +1391,7 @@
    "author": "Jess.Stetson",
    "image": "https://pxscdn.com/public/m/_v2/787879165920376064/2c9ee8317-a36d16/XX6UUAOmH2gj/rqohGXlsL6mrQoz22I8TK8flaiexdEEgOebnzA0q_thumb.jpg",
    "lang": "",
-   "score": 213
+   "score": 215
   },
   {
    "platform": "pixelfed",
@@ -1300,6 +1420,18 @@
   {
    "platform": "pixelfed",
    "server": "pixelfed.social",
+   "url": "https://pixelfed.social/p/Jess.Stetson/1041126831143954138",
+   "date": "2026-12-22T23:06:19.000Z",
+   "title": "",
+   "text": "Day 356\n\n#365project\n\nI know what you're thinking... Oh brother, not another moody dusk landscape from this chick. Well, when dusk keeps coming mere hours after I crawl my ass out of bed, this is what you're getting. \n\nBut good news... I'm in SINGLE DIGITS! 🥳 Only 9 more days of",
+   "author": "Jess.Stetson",
+   "image": "https://pxscdn.com/public/m/_v2/787879165920376064/2c9ee8317-a36d16/FNfA9vAzQBFK/9g7A8k5eEIPkMVmmZvpDz4jSoxe0C5Kg2XFExN4x_thumb.jpg",
+   "lang": "en",
+   "score": 154
+  },
+  {
+   "platform": "pixelfed",
+   "server": "pixelfed.social",
    "url": "https://pixelfed.social/p/dase/1040983104670148957",
    "date": "2026-12-22T13:35:12.000Z",
    "title": "",
@@ -1308,18 +1440,6 @@
    "image": "https://pxscdn.com/public/m/_v2/383259376921035108/2c9ee8317-a36d16/WfeC0LAq5D7Y/kEGHXhgWrz4QWBQoniWxF99VoKcDuXDmG6q9sHM9_thumb.jpg",
    "lang": "de",
    "score": 150
-  },
-  {
-   "platform": "pixelfed",
-   "server": "pixelfed.social",
-   "url": "https://pixelfed.social/p/Jess.Stetson/1041126831143954138",
-   "date": "2026-12-22T23:06:19.000Z",
-   "title": "",
-   "text": "Day 356\n\n#365project\n\nI know what you're thinking... Oh brother, not another moody dusk landscape from this chick. Well, when dusk keeps coming mere hours after I crawl my ass out of bed, this is what you're getting. \n\nBut good news... I'm in SINGLE DIGITS! 🥳 Only 9 more days of",
-   "author": "Jess.Stetson",
-   "image": "https://pxscdn.com/public/m/_v2/787879165920376064/2c9ee8317-a36d16/FNfA9vAzQBFK/9g7A8k5eEIPkMVmmZvpDz4jSoxe0C5Kg2XFExN4x_thumb.jpg",
-   "lang": "",
-   "score": 149
   },
   {
    "platform": "pixelfed",
@@ -1391,19 +1511,7 @@
    "author": "fotopsia",
    "image": "https://pxscdn.com/public/m/_v2/834863410434107551/2c9ee8317-a36d16/ForBvwZVo9yw/yLMW8y8MZWM141T9Fu4DB7rkJVqqv9NfIOHENAbW_thumb.jpg",
    "lang": "ca",
-   "score": 117
-  },
-  {
-   "platform": "pixelfed",
-   "server": "pixelfed.social",
-   "url": "https://pixelfed.social/p/AverageS/1040931897543668204",
-   "date": "2026-12-22T10:11:43.000Z",
-   "title": "",
-   "text": "Camera Roll: Animals of 2026\n\nHere is my selection of my favourite animal and insect sightings from my walks around Ireland over the past year. From common frogs in damp moss to grazing horses framed against the Sugarloaf in County Wicklow. Hope you enjoy!\n\nSee the full set of pi",
-   "author": "AverageS",
-   "image": "https://pxscdn.com/public/m/_v2/785436164326486137/2c9ee8317-a36d16/Pluqm72Or7z8/WgkCJBkf3rMaSC2L8jkS2uBPPPi8OJSogYRPNxU1_thumb.jpg",
-   "lang": "",
-   "score": 116
+   "score": 118
   },
   {
    "platform": "pixelfed",
@@ -1415,7 +1523,19 @@
    "author": "utunuttu",
    "image": "https://pxscdn.com/public/m/_v2/787442441049352817/2c9ee8317-a36d16/l7NCibUQ7NBB/U0CFraENbZqYJHYhRPm7EkB5ZMoUM1rJHWmQn5ZQ_thumb.jpg",
    "lang": "",
-   "score": 114
+   "score": 117
+  },
+  {
+   "platform": "pixelfed",
+   "server": "pixelfed.social",
+   "url": "https://pixelfed.social/p/AverageS/1040931897543668204",
+   "date": "2026-12-22T10:11:43.000Z",
+   "title": "",
+   "text": "Camera Roll: Animals of 2026\n\nHere is my selection of my favourite animal and insect sightings from my walks around Ireland over the past year. From common frogs in damp moss to grazing horses framed against the Sugarloaf in County Wicklow. Hope you enjoy!\n\nSee the full set of pi",
+   "author": "AverageS",
+   "image": "https://pxscdn.com/public/m/_v2/785436164326486137/2c9ee8317-a36d16/Pluqm72Or7z8/WgkCJBkf3rMaSC2L8jkS2uBPPPi8OJSogYRPNxU1_thumb.jpg",
+   "lang": "en",
+   "score": 116
   },
   {
    "platform": "pixelfed",
@@ -1474,8 +1594,8 @@
    "text": "Dense fog over the water, and something massive slowly emerging—with no way to tell where it begins or ends 👻😳.        -        Dichte mist over het water, en iets groots dat langzaam opdoemt zonder dat je ziet waar het begint of eindigt 👻😳. \n\n#spooky #monster #scary #nature #fog",
    "author": "gonny.veldman",
    "image": "https://pxscdn.com/public/m/_v2/842364818200835592/2c9ee8317-a36d16/TbHrIuCsPHwY/IbWtQshVGCHewNoNNo3QeAhL9wGelFOWswZHzwcM_thumb.jpg",
-   "lang": "",
-   "score": 87
+   "lang": "en",
+   "score": 88
   },
   {
    "platform": "pixelfed",
@@ -1498,7 +1618,7 @@
    "text": "Recap III/Favs This Year:\n\nNew & Old\n\nFavs this Year: Near the end of the year, I want to post some of my favourites this year. I took most of them this year, but not all. A few I re-discovered this year, on my external harddrives or cloud storage places.\n\n#FavsthisYear #analogue",
    "author": "Grannybeelee",
    "image": "https://pxscdn.com/public/m/_v2/785466777727574973/2c9ee8317-a36d16/csG0mycXIGRT/HGZ0uiQqCU38Ahk1LjsTxm2UD6rreWsv4LBxvD6Z_thumb.jpg",
-   "lang": "",
+   "lang": "en",
    "score": 83
   },
   {
@@ -1534,8 +1654,8 @@
    "text": "GMO「お名前.com」、全サーバー再開の翌日にまた不正アクセス。パスワード流出のおそれ https://smhn.info/202612-onamae-sd-plan-unauthorized-access-password-reset",
    "author": "smhn",
    "image": "",
-   "lang": "",
-   "score": 579
+   "lang": "ja",
+   "score": 586
   },
   {
    "platform": "misskey",
@@ -1546,7 +1666,7 @@
    "text": "犬だね",
    "author": "shuumai",
    "image": "",
-   "lang": "",
+   "lang": "ja",
    "score": 394
   },
   {
@@ -1559,7 +1679,7 @@
    "author": "hmzdk3721",
    "image": "https://media.misskeyusercontent.jp/io/thumbnail-e8ac335d-fe5d-425f-82d3-3b95237d4d82.webp",
    "lang": "",
-   "score": 310
+   "score": 314
   },
   {
    "platform": "misskey",
@@ -1570,8 +1690,8 @@
    "text": "『愛と運命に─。』#FemmeFA #ファムFA",
    "author": "kinako_ame",
    "image": "https://media.misskeyusercontent.jp/io/thumbnail-9f8bbd61-a338-44c8-b527-a215c9d324d6.webp",
-   "lang": "",
-   "score": 186
+   "lang": "ja",
+   "score": 191
   },
   {
    "platform": "misskey",
@@ -1582,7 +1702,7 @@
    "text": "#イーロン・マスクに消されたイラストを再掲する",
    "author": "sonota_oozei",
    "image": "https://media.misskeyusercontent.jp/io/thumbnail-ce5c028f-3a3a-4774-9f71-bda7bc511127.webp",
-   "lang": "",
+   "lang": "ja",
    "score": 183
   },
   {
@@ -1594,7 +1714,7 @@
    "text": ":anagi_kowai::attakaku_site_ne:\n\n[“凍死”が増えている!?　家の中でも注意したい低体温症の対処法と予防法](https://weathernews.jp/news/202612/090141/)",
    "author": "Miama_rein",
    "image": "",
-   "lang": "",
+   "lang": "ja",
    "score": 161
   },
   {
@@ -1606,7 +1726,7 @@
    "text": "misskey登録してみました\nX以外のSNSは久しぶりなので少し緊張している...！",
    "author": "Tyomao",
    "image": "",
-   "lang": "",
+   "lang": "ja",
    "score": 160
   },
   {
@@ -1630,8 +1750,20 @@
    "text": "コミケ109 荷物確認など警備強化\nhttps://news.yahoo.co.jp/pickup/6607315",
    "author": "yahoo_news",
    "image": "",
-   "lang": "",
-   "score": 143
+   "lang": "ja",
+   "score": 144
+  },
+  {
+   "platform": "misskey",
+   "server": "misskey.io",
+   "url": "https://misskey.io/notes/av345g4mtyqz20os",
+   "date": "2026-12-23T03:04:24.550Z",
+   "title": "",
+   "text": "お名刺新調いたした:bia_doya:",
+   "author": "Colon_BR",
+   "image": "https://media.misskeyusercontent.jp/io/thumbnail-a9a81a9a-71c3-44dd-8b56-25daa11b51dd.webp",
+   "lang": "ja",
+   "score": 136
   },
   {
    "platform": "misskey",
@@ -1642,8 +1774,8 @@
    "text": "朝活で描いたデフォルメ",
    "author": "majidedekaipurin",
    "image": "https://media.misskeyusercontent.jp/io/thumbnail-8d0ba7bd-1bed-43b3-af09-16e46da213e4.webp",
-   "lang": "",
-   "score": 121
+   "lang": "ja",
+   "score": 124
   },
   {
    "platform": "misskey",
@@ -1690,7 +1822,7 @@
    "text": "ポーズがかわいすぎるんですが… #神戸どうぶつ王国 #シンリンオオカミ",
    "author": "chengren21",
    "image": "https://media.misskeyusercontent.jp/io/thumbnail-6263cb74-ed2c-424b-a467-478b7a851271.webp",
-   "lang": "",
+   "lang": "ja",
    "score": 99
   },
   {
@@ -1702,7 +1834,7 @@
    "text": "よし、と─────。",
    "author": "yagigoat",
    "image": "",
-   "lang": "",
+   "lang": "ja",
    "score": 98
   },
   {
@@ -1714,7 +1846,7 @@
    "text": "レッドブルアップルジンジャーｶｼｭｯ",
    "author": "shuumai",
    "image": "",
-   "lang": "",
+   "lang": "ja",
    "score": 97
   },
   {
@@ -1726,7 +1858,7 @@
    "text": "お仕事の宣伝。\nえぶりでいホストのアニメーションを担当しました。12話中 6話分作ってます。頑張りました。\nhttps://www.tv-tokyo.co.jp/anime/everydayhost/",
    "author": "iremonpan",
    "image": "",
-   "lang": "",
+   "lang": "ja",
    "score": 84
   },
   {
@@ -1738,7 +1870,7 @@
    "text": "ねずみの絵",
    "author": "azuuu00000",
    "image": "https://media.misskeyusercontent.jp/io/thumbnail-0e02ff0f-b758-45f5-8aa4-38f4899ac904.webp",
-   "lang": "",
+   "lang": "ja",
    "score": 82
   },
   {
@@ -1750,7 +1882,7 @@
    "text": "イラスト向きのデフォルメと漫画向きのデフォルメがあるんだよなぁ #みんなのデフォ絵と等身絵の比較が見たい",
    "author": "sniflaye",
    "image": "https://media.misskeyusercontent.jp/io/thumbnail-567fe83c-8998-4672-8174-c98ff8269356.webp",
-   "lang": "",
+   "lang": "ja",
    "score": 60
   },
   {
@@ -1810,7 +1942,7 @@
    "text": "Since the nerve wracking itching has died down, I present to you... #sharkmaid on my arm, my newest #tattoo! Photographs absolutely horrible the way it's on my lower arm and wraps around, and needs some finish on the face, since... well, five hours in things got a little swollen",
    "author": "thatfrisiangirlish",
    "image": "https://cdn.blahaj.zone/files/thumbnail-63a442a2-3ebc-401c-a9d4-ffe1aeda4421.webp",
-   "lang": "",
+   "lang": "en",
    "score": 8
   },
   {
@@ -1822,7 +1954,7 @@
    "text": "So far I’m not particularly impressed with the latest #hbomberguy video presenting it as though there are no alternatives to big corpo tech: \n\nI think I’ve never in my live paid for a software-subscription and what little pay-software I use is pretty much all stuff I could do wit",
    "author": "Fiona",
    "image": "",
-   "lang": "",
+   "lang": "en",
    "score": 8
   },
   {
@@ -1834,7 +1966,7 @@
    "text": "I may be one of those people that should come with a manual, but I still believe that my manual is much more logical and simple than that of the vast majority of people, and everyone is just confused by it because is so different from the incoherent mess of a manual that everyone",
    "author": "Fiona",
    "image": "",
-   "lang": "",
+   "lang": "en",
    "score": 7
   },
   {
@@ -1846,7 +1978,7 @@
    "text": "This is the face I make when I wake up and turn on the news, just D:",
    "author": "abbiistabbii",
    "image": "",
-   "lang": "",
+   "lang": "en",
    "score": 5
   },
   {
@@ -1858,7 +1990,7 @@
    "text": "A notification came up on my phone that just said \"Sigourney Weaver, Actress\" and I went \"NO, NOT HER\" and I checked the news and it turned out she was just going on Desert Island Disks.",
    "author": "abbiistabbii",
    "image": "",
-   "lang": "",
+   "lang": "en",
    "score": 5
   },
   {
@@ -1870,7 +2002,7 @@
    "text": "\"You're overthinking\", no, I am not. This is the appropriate amount of thinking for how my brain is built, and probably not enough.\n\nI have a 3-5 business days latency period for feeling things... no, that's not right. I have that latency period for working out what I'm feeling,",
    "author": "thatfrisiangirlish",
    "image": "",
-   "lang": "",
+   "lang": "en",
    "score": 4
   },
   {
@@ -1882,7 +2014,7 @@
    "text": "Maow\n\nNew here, not totally sure what we're gonna use this space for yet. Kinda happy lurking for now but wanted to make some kind of intro post cos the longer we leave it the bigger a mental barrier it becomes when we do decide to engage more.\n\nSo, like, hi, hello, and other thi",
    "author": "VaporousVoid",
    "image": "",
-   "lang": "",
+   "lang": "en",
    "score": 2
   },
   {
@@ -1906,7 +2038,7 @@
    "text": "What is it called, when you are too basic and boring for fun and spicy people but too fun and spicy for basic and boring people?",
    "author": "basicbitch",
    "image": "",
-   "lang": "",
+   "lang": "en",
    "score": 2
   },
   {
@@ -1930,7 +2062,7 @@
    "text": "Looking after a cat for a week: no problem\nDealing with all the photos: awful",
    "author": "Lollievie",
    "image": "",
-   "lang": "",
+   "lang": "en",
    "score": 1
   },
   {
@@ -1942,7 +2074,7 @@
    "text": "We as a society need an enbyarchy and a requirement to be a docile person to ever hold power over someone else.",
    "author": "stgiga",
    "image": "",
-   "lang": "",
+   "lang": "en",
    "score": 1
   },
   {
@@ -2240,7 +2372,7 @@
    "text": "",
    "author": "",
    "image": "https://mobilizon.fr/media/c755cb7fd610fab17739fe8429f9225d748b1448c2743b1983065f012fbecb2c.jpg?name=boeket-1380899.jpg",
-   "lang": "",
+   "lang": "en",
    "score": 0,
    "event": "2027-11-14T08:00:00Z"
   },
@@ -2258,8 +2390,15 @@
    "event": "2027-11-12T19:00:00Z"
   }
  ],
+ "languages": {
+  "fr": 28,
+  "en": 60,
+  "de": 60,
+  "ja": 44,
+  "es": 13,
+  "it": 11
+ },
  "errors": [
-  "lemmy slrpnk.net: 404 https://slrpnk.net/api/v3/post/list?sort=TopDay&limit=25&type_=Local",
   "peertube fair.tube: The operation was aborted due to timeout"
  ]
 }
