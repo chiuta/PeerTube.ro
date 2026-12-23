@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:07:04.865Z",
+ "updated": "2026-12-23T12:52:59.234Z",
  "items": [
   {
    "platform": "peertube",
@@ -16,8 +16,8 @@
    "duration": 1229,
    "image": "",
    "lang": "de",
-   "score": 5412,
-   "views": 4637,
+   "score": 5413,
+   "views": 4638,
    "likes": 155,
    "rank": 1,
    "window": 14
@@ -35,8 +35,8 @@
    "duration": 6170,
    "image": "https://video.blast-info.fr/lazy-static/thumbnails/369c180a-d4fb-45b6-8f18-f6944e7db742.jpg",
    "lang": "fr",
-   "score": 4661,
-   "views": 4566,
+   "score": 4683,
+   "views": 4588,
    "likes": 19,
    "rank": 2,
    "window": 14
@@ -54,8 +54,8 @@
    "duration": 1180,
    "image": "https://video.blast-info.fr/lazy-static/thumbnails/9550e7a0-5b12-40bb-aef8-24c7c32336f1.jpg",
    "lang": "fr",
-   "score": 4361,
-   "views": 4271,
+   "score": 4365,
+   "views": 4275,
    "likes": 18,
    "rank": 3,
    "window": 14
@@ -75,8 +75,8 @@
    "duration": 712,
    "image": "",
    "lang": "de",
-   "score": 3767,
-   "views": 3182,
+   "score": 3769,
+   "views": 3184,
    "likes": 117,
    "rank": 4,
    "window": 14
@@ -102,48 +102,6 @@
   },
   {
    "platform": "peertube",
-   "server": "tilvids.com",
-   "url": "https://tilvids.com/videos/watch/e4b07da2-dfc3-423a-ad5b-441f05c7bd85",
-   "date": "2026-12-19T09:21:55.750Z",
-   "title": "GitLab caught prompt-injecting, a \"safe\" AUR and Ubuntu Studio dev quits - Linux Weekly News",
-   "text": "Check out Internxt and get 85% off the first month of your annual plan: https://internxt.com/thelinuxexp\r\n\r\nGrab a brand new laptop or desktop running Linux: https://www.tuxedocomputers.com/en#\r\n\r\n\r\n👏 SUPPORT THE CHANNEL:\r\nGet access to:\r\n- a Dai...",
-   "author": "The Linux Experiment",
-   "tags": [
-    "science & technology"
-   ],
-   "licence": "Attribution - Share Alike",
-   "duration": 2048,
-   "image": "https://tilvids.com/lazy-static/thumbnails/9a5894a9-fe9b-492a-9884-ba98c04393af.jpg",
-   "lang": "en",
-   "score": 814,
-   "views": 534,
-   "likes": 56,
-   "rank": 6,
-   "window": 14
-  },
-  {
-   "platform": "peertube",
-   "server": "tilvids.com",
-   "url": "https://tilvids.com/videos/watch/bed509c8-2b46-4cca-90d8-e2a8e9d0ed17",
-   "date": "2026-12-11T12:56:52.775Z",
-   "title": "KDE gets big donations, A.I. has broken certain forms of encryption - Linux Weekly News",
-   "text": "Need help navigating compliance to various supply chain regulations? Download TuxCare's free guide: https://tuxcare.com/open-source-compliance/?utm_source=youtube&utm_campaign=SecureChain%20Compliance%20Guide&utm_term=the_linux_experiment\r\n\r\nGrab ...",
-   "author": "The Linux Experiment",
-   "tags": [
-    "science & technology"
-   ],
-   "licence": "Attribution - Share Alike",
-   "duration": 1643,
-   "image": "https://tilvids.com/lazy-static/thumbnails/774c035a-b5e3-4d18-bee4-7480008c6950.jpg",
-   "lang": "en",
-   "score": 796,
-   "views": 526,
-   "likes": 54,
-   "rank": 7,
-   "window": 14
-  },
-  {
-   "platform": "peertube",
    "server": "friprogramvarusyndikatet.tv",
    "url": "https://friprogramvarusyndikatet.tv/videos/watch/444fbc32-6321-405e-b0b2-b86d02228689",
    "date": "2026-12-17T18:48:58.573Z",
@@ -157,10 +115,10 @@
    "duration": 5581,
    "image": "https://friprogramvarusyndikatet.tv/lazy-static/thumbnails/51209e54-7d41-46da-8683-038950a20d51.png",
    "lang": "en",
-   "score": 727,
-   "views": 652,
+   "score": 729,
+   "views": 654,
    "likes": 15,
-   "rank": 8,
+   "rank": 6,
    "window": 14
   },
   {
@@ -182,7 +140,7 @@
    "score": 700,
    "views": 640,
    "likes": 12,
-   "rank": 9,
+   "rank": 7,
    "window": 14
   },
   {
@@ -203,7 +161,7 @@
    "score": 481,
    "views": 331,
    "likes": 30,
-   "rank": 10,
+   "rank": 8,
    "window": 14
   },
   {
@@ -225,7 +183,7 @@
    "score": 429,
    "views": 424,
    "likes": 1,
-   "rank": 11,
+   "rank": 9,
    "window": 14
   },
   {
@@ -241,10 +199,29 @@
    "duration": 87,
    "image": "https://grypstube.uni-greifswald.de/lazy-static/thumbnails/acf50c98-2505-469c-a6a2-196d93041082.jpg",
    "lang": "",
-   "score": 419,
-   "views": 414,
+   "score": 422,
+   "views": 417,
    "likes": 1,
-   "rank": 12,
+   "rank": 10,
+   "window": 14
+  },
+  {
+   "platform": "peertube",
+   "server": "bideoak.argia.eus",
+   "url": "https://bideoak.argia.eus/videos/watch/d504c4e9-da99-499e-93c6-bf2f6980510e",
+   "date": "2026-12-22T18:00:22.665Z",
+   "title": "BTLN 1x08: Finala",
+   "text": "Igandeko finaleko emozioa guztiak gorputzean, tranpolinez betetako saio batekin gatoz bi egun beranduago. Andoni Egañak erromantizismoaren atea ireki zuen Maialeni abestutako bertso eder harekin, eta halaxe daude Lide Arregi, Oihana Arana, Asier G...",
+   "author": "ARGIA.eus",
+   "tags": [],
+   "licence": "Attribution - Share Alike",
+   "duration": 4688,
+   "image": "https://bideoak.argia.eus/lazy-static/thumbnails/a0742f34-95b7-4776-967c-bf05a5de6695.jpg",
+   "lang": "",
+   "score": 415,
+   "views": 410,
+   "likes": 1,
+   "rank": 11,
    "window": 14
   },
   {
@@ -265,26 +242,7 @@
    "score": 414,
    "views": 294,
    "likes": 24,
-   "rank": 13,
-   "window": 14
-  },
-  {
-   "platform": "peertube",
-   "server": "bideoak.argia.eus",
-   "url": "https://bideoak.argia.eus/videos/watch/d504c4e9-da99-499e-93c6-bf2f6980510e",
-   "date": "2026-12-22T18:00:22.665Z",
-   "title": "BTLN 1x08: Finala",
-   "text": "Igandeko finaleko emozioa guztiak gorputzean, tranpolinez betetako saio batekin gatoz bi egun beranduago. Andoni Egañak erromantizismoaren atea ireki zuen Maialeni abestutako bertso eder harekin, eta halaxe daude Lide Arregi, Oihana Arana, Asier G...",
-   "author": "ARGIA.eus",
-   "tags": [],
-   "licence": "Attribution - Share Alike",
-   "duration": 4688,
-   "image": "https://bideoak.argia.eus/lazy-static/thumbnails/a0742f34-95b7-4776-967c-bf05a5de6695.jpg",
-   "lang": "",
-   "score": 397,
-   "views": 392,
-   "likes": 1,
-   "rank": 14,
+   "rank": 12,
    "window": 14
   },
   {
@@ -307,7 +265,7 @@
    "score": 393,
    "views": 383,
    "likes": 2,
-   "rank": 15,
+   "rank": 13,
    "window": 14
   },
   {
@@ -328,7 +286,7 @@
    "score": 388,
    "views": 308,
    "likes": 16,
-   "rank": 16,
+   "rank": 14,
    "window": 14
   },
   {
@@ -349,7 +307,7 @@
    "score": 387,
    "views": 357,
    "likes": 6,
-   "rank": 17,
+   "rank": 15,
    "window": 14
   },
   {
@@ -368,7 +326,7 @@
    "score": 354,
    "views": 324,
    "likes": 6,
-   "rank": 18,
+   "rank": 16,
    "window": 14
   },
   {
@@ -389,7 +347,7 @@
    "score": 336,
    "views": 271,
    "likes": 13,
-   "rank": 19,
+   "rank": 17,
    "window": 14
   },
   {
@@ -410,7 +368,7 @@
    "score": 315,
    "views": 260,
    "likes": 11,
-   "rank": 20,
+   "rank": 18,
    "window": 14
   },
   {
@@ -431,7 +389,7 @@
    "score": 274,
    "views": 194,
    "likes": 16,
-   "rank": 21,
+   "rank": 19,
    "window": 14
   },
   {
@@ -452,7 +410,7 @@
    "score": 265,
    "views": 180,
    "likes": 17,
-   "rank": 22,
+   "rank": 20,
    "window": 14
   },
   {
@@ -473,7 +431,7 @@
    "score": 259,
    "views": 164,
    "likes": 19,
-   "rank": 23,
+   "rank": 21,
    "window": 14
   },
   {
@@ -494,7 +452,7 @@
    "score": 253,
    "views": 188,
    "likes": 13,
-   "rank": 24,
+   "rank": 22,
    "window": 14
   },
   {
@@ -515,7 +473,7 @@
    "score": 251,
    "views": 176,
    "likes": 15,
-   "rank": 25,
+   "rank": 23,
    "window": 14
   },
   {
@@ -534,7 +492,7 @@
    "score": 246,
    "views": 236,
    "likes": 2,
-   "rank": 26,
+   "rank": 24,
    "window": 14
   },
   {
@@ -553,7 +511,7 @@
    "score": 240,
    "views": 210,
    "likes": 6,
-   "rank": 27,
+   "rank": 25,
    "window": 14
   },
   {
@@ -574,7 +532,7 @@
    "score": 240,
    "views": 185,
    "likes": 11,
-   "rank": 28,
+   "rank": 26,
    "window": 14
   },
   {
@@ -595,7 +553,7 @@
    "score": 240,
    "views": 150,
    "likes": 18,
-   "rank": 29,
+   "rank": 27,
    "window": 14
   },
   {
@@ -616,7 +574,28 @@
    "score": 230,
    "views": 190,
    "likes": 8,
-   "rank": 30,
+   "rank": 28,
+   "window": 14
+  },
+  {
+   "platform": "peertube",
+   "server": "makertube.net",
+   "url": "https://makertube.net/videos/watch/9f64eb43-8b12-4aa8-8964-56edd43e34db",
+   "date": "2026-12-13T12:28:45.905Z",
+   "title": "Lo-Fi Orchestra - In Dulci Jubilo",
+   "text": "The Lo-Fi Orchestra presents a version of Mike Oldfield's arrangement of In Dulci Jubilo.\r\n\r\nFull details of this recording can be found here: https://diyelectromusic.com/2026/12/13/lo-fi-orchestra-in-dulci-jubilo/\r\n\r\nYou can find an introduction ...",
+   "author": "Lo-Fi Orchestra",
+   "tags": [
+    "science & technology"
+   ],
+   "licence": "Attribution - Share Alike",
+   "duration": 129,
+   "image": "",
+   "lang": "en",
+   "score": 215,
+   "views": 170,
+   "likes": 9,
+   "rank": 29,
    "window": 14
   },
   {
@@ -637,28 +616,7 @@
    "score": 214,
    "views": 169,
    "likes": 9,
-   "rank": 31,
-   "window": 14
-  },
-  {
-   "platform": "peertube",
-   "server": "makertube.net",
-   "url": "https://makertube.net/videos/watch/9f64eb43-8b12-4aa8-8964-56edd43e34db",
-   "date": "2026-12-13T12:28:45.905Z",
-   "title": "Lo-Fi Orchestra - In Dulci Jubilo",
-   "text": "The Lo-Fi Orchestra presents a version of Mike Oldfield's arrangement of In Dulci Jubilo.\r\n\r\nFull details of this recording can be found here: https://diyelectromusic.com/2026/12/13/lo-fi-orchestra-in-dulci-jubilo/\r\n\r\nYou can find an introduction ...",
-   "author": "Lo-Fi Orchestra",
-   "tags": [
-    "science & technology"
-   ],
-   "licence": "Attribution - Share Alike",
-   "duration": 129,
-   "image": "",
-   "lang": "en",
-   "score": 213,
-   "views": 168,
-   "likes": 9,
-   "rank": 32,
+   "rank": 30,
    "window": 14
   },
   {
@@ -674,10 +632,10 @@
    "duration": 978,
    "image": "https://video.lemediatv.fr/lazy-static/thumbnails/10e6b7c3-1e4b-46ff-ab5e-e43a7556ab50.webp",
    "lang": "fr",
-   "score": 208,
-   "views": 133,
+   "score": 209,
+   "views": 134,
    "likes": 15,
-   "rank": 33,
+   "rank": 31,
    "window": 14
   },
   {
@@ -698,7 +656,7 @@
    "score": 193,
    "views": 153,
    "likes": 8,
-   "rank": 34,
+   "rank": 32,
    "window": 14
   },
   {
@@ -719,7 +677,7 @@
    "score": 190,
    "views": 180,
    "likes": 2,
-   "rank": 35,
+   "rank": 33,
    "window": 14
   },
   {
@@ -740,7 +698,7 @@
    "score": 189,
    "views": 164,
    "likes": 5,
-   "rank": 36,
+   "rank": 34,
    "window": 14
   },
   {
@@ -759,28 +717,28 @@
    "score": 186,
    "views": 181,
    "likes": 1,
-   "rank": 37,
+   "rank": 35,
    "window": 14
   },
   {
    "platform": "peertube",
    "server": "neat.tube",
-   "url": "https://neat.tube/videos/watch/5eaec048-b680-4831-831f-e209ed248076",
-   "date": "2026-12-12T00:00:00.000Z",
-   "title": "They Hacked Their Own Customers to Fix a Breach?",
-   "text": "Router maker GL.iNet has admitted to opening unencrypted, root-level reverse shells on customer devices without asking - the reason? A secret attempt to clean up malware after a breach of its GoodCloud remote management platform. Join us for This ...",
+   "url": "https://neat.tube/videos/watch/57d471dd-ad50-43ae-b4fb-dbb4bd9d6075",
+   "date": "2026-12-19T00:00:00.000Z",
+   "title": "Did Canada Just Kill Online Anonymity?",
+   "text": "Canada's Parliament has officially passed Bill C-22, the Lawful Access Act. Police can now demand your subscriber and account data from ISPs and tech companies with fewer guardrails than ever. Join us for This Week In Privacy #82, where we'll also...",
    "author": "Privacy Guides",
    "tags": [
     "science & technology"
    ],
    "licence": "",
-   "duration": 6357,
-   "image": "https://neat.tube/lazy-static/thumbnails/37b1fbe8-515f-4165-a55a-f28e9bddd5a5.jpg",
+   "duration": 6059,
+   "image": "https://neat.tube/lazy-static/thumbnails/a7b482b5-a922-4029-b4a4-ed70b33b8ea0.jpg",
    "lang": "en",
    "score": 183,
-   "views": 173,
-   "likes": 2,
-   "rank": 38,
+   "views": 158,
+   "likes": 5,
+   "rank": 36,
    "window": 14
   },
   {
@@ -799,7 +757,7 @@
    "score": 168,
    "views": 133,
    "likes": 7,
-   "rank": 39,
+   "rank": 37,
    "window": 14
   },
   {
@@ -818,7 +776,7 @@
    "score": 160,
    "views": 140,
    "likes": 4,
-   "rank": 40,
+   "rank": 38,
    "window": 14
   },
   {
@@ -836,10 +794,10 @@
    "duration": 10993,
    "image": "https://peertube.dair-institute.org/lazy-static/thumbnails/77b1ba89-784b-421c-9c38-568d6baa99dd.png",
    "lang": "en",
-   "score": 155,
-   "views": 140,
+   "score": 156,
+   "views": 141,
    "likes": 3,
-   "rank": 41,
+   "rank": 39,
    "window": 14
   },
   {
@@ -860,7 +818,7 @@
    "score": 154,
    "views": 104,
    "likes": 10,
-   "rank": 42,
+   "rank": 40,
    "window": 14
   },
   {
@@ -879,7 +837,7 @@
    "score": 148,
    "views": 133,
    "likes": 3,
-   "rank": 43,
+   "rank": 41,
    "window": 14
   },
   {
@@ -900,49 +858,7 @@
    "score": 147,
    "views": 27,
    "likes": 24,
-   "rank": 44,
-   "window": 14
-  },
-  {
-   "platform": "peertube",
-   "server": "skeptikon.fr",
-   "url": "https://skeptikon.fr/videos/watch/30dbff28-8ef0-4198-8241-4936900534bb",
-   "date": "2026-12-11T20:23:24.861Z",
-   "title": "Sarkozy, la Libye et les victimes du DC-10 - Entretien avec Constantin Maxudian",
-   "text": "Dans cette vidéo hors-série, nous recevons Constantin Maxudian, auteur d'une série documentaire sur le procès de l'affaire du financement libyen de la campagne de Nicolas Sarkozy, qu'il aborde sous un angle méconnu : celui de l'attentat du DC-10. ...",
-   "author": "Histony",
-   "tags": [
-    "news & politics"
-   ],
-   "licence": "CC BY 4.0",
-   "duration": 10649,
-   "image": "https://skeptikon.fr/lazy-static/thumbnails/69497dc8-8807-4471-86b8-3a65bbc89d29.jpg",
-   "lang": "fr",
-   "score": 145,
-   "views": 130,
-   "likes": 3,
-   "rank": 45,
-   "window": 14
-  },
-  {
-   "platform": "peertube",
-   "server": "skeptikon.fr",
-   "url": "https://skeptikon.fr/videos/watch/c5e80814-7b1d-4b8c-8c7b-7f061bd7f87b",
-   "date": "2026-12-10T18:54:12.577Z",
-   "title": "Et si les anarchistes avaient raison ? - L'anarchisme (TJ 7.1)",
-   "text": "C’est quoi la philosophie anarchiste ? Et d’abord, à quoi est-ce que les anarchistes s'opposent exactement ? L’Etat, le pouvoir, l’autorité… ? Et pourquoi ? Et à l’inverse, quels sont les arguments des défenseurs de l’État pour nous imposer d’obéi...",
-   "author": "Philoxime",
-   "tags": [
-    "education"
-   ],
-   "licence": "",
-   "duration": 2210,
-   "image": "https://skeptikon.fr/lazy-static/thumbnails/1a58d5ac-4ed3-452a-a14d-9f4114a80d74.webp",
-   "lang": "fr",
-   "score": 143,
-   "views": 123,
-   "likes": 4,
-   "rank": 46,
+   "rank": 42,
    "window": 14
   },
   {
@@ -960,30 +876,110 @@
    "duration": 3545,
    "image": "https://tube.the-morpheus.de/lazy-static/thumbnails/3272789d-3329-4bed-87e3-c2acdeb144a1.jpg",
    "lang": "de",
-   "score": 141,
-   "views": 91,
+   "score": 142,
+   "views": 92,
    "likes": 10,
+   "rank": 43,
+   "window": 14
+  },
+  {
+   "platform": "peertube",
+   "server": "video.lemediatv.fr",
+   "url": "https://video.lemediatv.fr/videos/watch/d1423ce4-c5de-494f-8348-76e36ba14ca7",
+   "date": "2026-12-10T19:36:20.454Z",
+   "title": "MEDIAPART ACCUSE MÉLENCHON D'AVOIR RELAYÉ DES CONTENUS ANTISÉMITES",
+   "text": "🚨 SANS VOUS, LE MÉDIA VA DISPARAÎTRE  👉 https://lemediatv.fr/urgence2027\n\nSIGNEZ LA PÉTITION ! 👉  https://amnistie-lyceens.fr/\n\n🔴 Soutenez le Média ! 👉 https://soutenez.lemediatv.fr (CB - SEPA - Chèque)\n⚠️ Le Média est également diffusé sur l...",
+   "author": "Le Média",
+   "tags": [],
+   "licence": "Attribution - Non Commercial - No Derivatives",
+   "duration": 3195,
+   "image": "https://video.lemediatv.fr/lazy-static/thumbnails/c5a77877-712b-4dc9-8ec6-24087e37c47e.jpg",
+   "lang": "fr",
+   "score": 138,
+   "views": 103,
+   "likes": 7,
+   "rank": 44,
+   "window": 14
+  },
+  {
+   "platform": "peertube",
+   "server": "video.canadiancivil.com",
+   "url": "https://video.canadiancivil.com/videos/watch/6e1c6d82-3a62-4a63-9c97-8fae5af55fe2",
+   "date": "2026-12-10T18:44:44.851Z",
+   "title": "Radar, Cameras, or Mirrors: What’s Best for Seeing Behind You on a Bike?",
+   "text": "There have been a bunch of new products — some of which are pretty high-tech — to hit the market recently to help people on bikes detect vehicles behind them. So I decided to test them against the tried-and-true way of having eyes in the back of y...",
+   "author": "Shifter",
+   "tags": [
+    "entertainment"
+   ],
+   "licence": "",
+   "duration": 867,
+   "image": "https://video.canadiancivil.com/lazy-static/thumbnails/36f2883e-b253-4486-971a-598ceecd8d09.jpg",
+   "lang": "en",
+   "score": 126,
+   "views": 56,
+   "likes": 14,
+   "rank": 45,
+   "window": 14
+  },
+  {
+   "platform": "peertube",
+   "server": "tube.fdn.fr",
+   "url": "https://tube.fdn.fr/videos/watch/99109b3d-1417-4ae8-99f4-08aff1be9dd9",
+   "date": "2026-12-19T08:00:27.399Z",
+   "title": "Éric Coquerel aux macronistes : «dans n'importe quelle démocratie, vous ne pourriez être devant moi»»",
+   "text": "",
+   "author": "Mini vidéos que je mets dans le Khrys'presso",
+   "tags": [],
+   "licence": "",
+   "duration": 109,
+   "image": "https://tube.fdn.fr/lazy-static/thumbnails/cbe7ce2c-6d1a-44b8-93b1-70eb57a20f0a.jpg",
+   "lang": "",
+   "score": 125,
+   "views": 115,
+   "likes": 2,
+   "rank": 46,
+   "window": 14
+  },
+  {
+   "platform": "peertube",
+   "server": "peertube.stream",
+   "url": "https://peertube.stream/videos/watch/719a2a34-eb4c-431b-8176-83d91beffa08",
+   "date": "2026-12-15T11:57:59.865Z",
+   "title": "Marine Tondelier rejoint Mélenchon - Le journal des briques #147",
+   "text": "Pour vous abonner par mail, flux RSS ou Fediverse : https://lejournaldesbriques.fr\r\nVous pouvez soutenir les briques ici : https://liberapay.com/LeJournalDesBriques\r\nOu ici pour un soutien ponctuel : https://donate.stripe.com/aFa14m6lDcRVgZY4ym9EI...",
+   "author": "Le journal des briques",
+   "tags": [
+    "news & politics"
+   ],
+   "licence": "Attribution - Share Alike",
+   "duration": 302,
+   "image": "https://peertube.stream/lazy-static/thumbnails/6f7247e9-8fab-420d-b852-35a5c1ae8ed8.jpg",
+   "lang": "fr",
+   "score": 124,
+   "views": 119,
+   "likes": 1,
    "rank": 47,
    "window": 14
   },
   {
    "platform": "peertube",
-   "server": "tilvids.com",
-   "url": "https://tilvids.com/videos/watch/49127043-c243-4972-a3ab-61d45226a5db",
-   "date": "2026-12-14T07:22:18.435Z",
-   "title": "Firefox Is Finally Innovating Again... And Vivaldi Is Fighting Back Against Ads",
-   "text": "A good ol browser watch! Vivaldi rebuilt their ad blocker from the ground up and re-added it back to the kitchen sink approach they've been going with and Firefox is actually innovating again (not that they weren't, but you know, naysayers and all...",
-   "author": "Linux User Space",
+   "server": "video.davduf.net",
+   "url": "https://video.davduf.net/videos/watch/aeb67048-6348-4454-8606-86ac98c2c31c",
+   "date": "2026-12-10T19:50:57.962Z",
+   "title": "Laurent Joly: Droite/Extrême droite. Deux siècles d’union et de pièges",
+   "text": "https://auposte.media/emissions/le-piege-la-droite-face-a-l-extreme-droite-de-la-restauration-a-marine-le-pen\r\n\r\n📢 Seul média indépendant 100% LIVE et LIBRE | Parce que nous croyons en la rencontre. Plutôt qu'au formatage. Libertés publiques, pol...",
+   "author": "Au Poste",
    "tags": [
-    "entertainment"
+    "news & politics"
    ],
-   "licence": "Attribution - Share Alike",
-   "duration": 1139,
-   "image": "https://tilvids.com/lazy-static/thumbnails/a6f62790-429c-48a8-b1ff-eded4c365e2b.png",
-   "lang": "en",
-   "score": 138,
-   "views": 98,
-   "likes": 8,
+   "licence": "",
+   "duration": 6604,
+   "image": "https://video.davduf.net/lazy-static/thumbnails/62446831-25ea-4373-9ff6-9f3225ffc9c1.jpg",
+   "lang": "fr",
+   "score": 122,
+   "views": 117,
+   "likes": 1,
    "rank": 48,
    "window": 14
   }
@@ -994,11 +990,11 @@
   "de": 60,
   "fr": 60,
   "nl": 32,
-  "ar": 15,
+  "ar": 17,
   "it": 32,
-  "eu": 17,
+  "eu": 4,
   "el": 6,
-  "pl": 11,
+  "pl": 12,
   "pt": 60,
   "es": 43,
   "ro": 5,
@@ -1014,9 +1010,8 @@
   "sk": 1,
   "ca": 1,
   "tr": 1,
-  "uk": 31,
+  "uk": 30,
   "tok": 17,
-  "mi": 1,
   "vi": 1,
   "no": 3,
   "nn": 2,
@@ -1028,27 +1023,27 @@
   "id": 1,
   "bn": 1
  },
- "instances": 1607,
+ "instances": 1592,
  "errors": [
   "peertube.ichigo.everydayimshuflin.com: fetch failed",
+  "tilvids.com: The operation was aborted due to timeout",
+  "fair.tube: The operation was aborted due to timeout",
+  "peertube2.cpy.re: The operation was aborted due to timeout",
+  "skeptikon.fr: The operation was aborted due to timeout",
   "peertube.tweb.tv: fetch failed",
   "videos.cloudron.io: 502 https://videos.cloudron.io/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
-  "fair.tube: The operation was aborted due to timeout",
+  "video.triplea.fr: fetch failed",
   "toobnix.org: The operation was aborted due to timeout",
   "tube.hoga.fr: The operation was aborted due to timeout",
   "tube.portes-imaginaire.org: The operation was aborted due to timeout",
+  "peertube.luckow.org: fetch failed",
   "peertube.s2s.video: The operation was aborted due to timeout",
-  "spectra.video: The operation was aborted due to timeout",
-  "peertube.luckow.org: The operation was aborted due to timeout",
-  "peertube.kyriog.eu: fetch failed",
-  "tv.gravitons.org: 403 https://tv.gravitons.org/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
-  "irrsinn.video: The operation was aborted due to timeout",
-  "vid.kinuseka.us: 502 https://vid.kinuseka.us/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
-  "twctube.twc-zone.eu: The operation was aborted due to timeout",
-  "tv.arns.lt: 404 https://tv.arns.lt/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
+  "twctube.twc-zone.eu: fetch failed",
   "tube.nogafa.org: The operation was aborted due to timeout",
-  "tube.croustifed.net: 503 https://tube.croustifed.net/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
-  "mytube.cooltux.net: 503 https://mytube.cooltux.net/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
-  "videos.ahp-numerique.fr: 502 https://videos.ahp-numerique.fr/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false"
+  "video.ut0pia.org: The operation was aborted due to timeout",
+  "rankett.net: The operation was aborted due to timeout",
+  "peertube.kyriog.eu: fetch failed",
+  "vid.kinuseka.us: 502 https://vid.kinuseka.us/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
+  "video.software-fuer-engagierte.de: The operation was aborted due to timeout"
  ]
 }
