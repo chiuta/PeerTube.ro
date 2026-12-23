@@ -19,3 +19,7 @@ h1,h2{font-family:inherit}
 .vcard .vwhy{font-size:.75rem;border-top:1px dashed var(--line);padding-top:.35rem;margin-top:.35rem}
 .vwrap{display:flex;flex-direction:column;min-width:0}.vwrap>.vcard{flex:1}
 .vreport{align-self:flex-end;display:inline-flex;align-items:center;min-height:44px;padding:0 .5rem;font-size:.8rem;opacity:.75}
+/* videos first: compact hero */
+.hero{padding:24px 0 8px}.hero .eyebrow,.hero .kw,.hero .cta-row,.hero .info{display:none}
+#azi{padding-top:16px}.today{font-weight:600;margin:.2rem 0 .8rem}
+@media (max-width:600px){.hero .tagline{display:none}}

@@ -2,7 +2,7 @@
 <html lang="ro">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' 'sha256-lFBMrQIBTAbx2yJO15JqgIcSF1SgbyUZIKih0RyiAJo=' 'sha256-Cz4vLXJX1WGta4epiZWze0GC6nSeXrQUPV6CMYi/Zsc=' 'sha256-WhOSAgHlsmpvrz8wgH2Q7CAFlyc4JK1871nBCVl5s8g=' 'sha256-Q+2l4kAYgtkzbLfFpglmxRk7wY5kR5Kj/d8zeQLe6+Q='; style-src 'self' 'sha256-zuki0sC87y5jddUaCPKXEGKyXiGuJy+XNOy2brcZumM='; img-src https: data: blob:; connect-src 'self' https:; manifest-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' 'sha256-lFBMrQIBTAbx2yJO15JqgIcSF1SgbyUZIKih0RyiAJo=' 'sha256-Cz4vLXJX1WGta4epiZWze0GC6nSeXrQUPV6CMYi/Zsc=' 'sha256-WhOSAgHlsmpvrz8wgH2Q7CAFlyc4JK1871nBCVl5s8g=' 'sha256-wV3WLF+XlRtJIzfobsK2bNZiw/QXqcBAaaSjW/CYnuY='; style-src 'self' 'sha256-zuki0sC87y5jddUaCPKXEGKyXiGuJy+XNOy2brcZumM='; img-src https: data: blob:; connect-src 'self' https:; manifest-src 'self'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PeerTube.ro — video liber, federat, fără reclame</title>
@@ -258,9 +258,10 @@ details.lang ul{max-height:70vh;overflow-y:auto;column-count:1}
 <section id="azi"><div class="wrap">
   <h2 data-i="new_h">Cele mai noi videoclipuri în română</h2>
   <p class="muted" id="updated"></p>
+  <p class="today" id="today-sum"></p>
   <div class="toolbar"><input type="search" id="q" class="search" placeholder="" autocomplete="off" spellcheck="false"><div class="tabs" id="tabs" role="group"></div></div>
-  <div id="tagbox" hidden><h3 class="sech" data-i="tags_h">Etichete populare</h3><div class="tagcloud" id="tags"></div></div>
   <div class="vgrid" id="new-grid"><p class="muted" data-i="loading">Se încarcă…</p></div>
+  <div id="tagbox" hidden><h3 class="sech" data-i="tags_h">Etichete populare</h3><div class="tagcloud" id="tags"></div></div>
 </div></section>
 
 <section id="populare"><div class="wrap">
@@ -569,6 +570,8 @@ details.lang ul{max-height:70vh;overflow-y:auto;column-count:1}
       fill("new-grid",flt(d.newest),MK);
       fill("pop-grid",flt(d.popular),MK);
       stamp(st.data);
+      var sum=document.getElementById("today-sum"),top=arr(d.tags,3).map(function(x){return Array.isArray(x)?"#"+S(x[0],30):""}).join(" ");
+      if(sum)sum.textContent=d.newest.length?"🎬 "+d.newest.length+" · 🔥 "+d.popular.length+" · 🖥 "+d.instances.filter(function(i){return i.up===true}).length+"   "+top:"";
     }catch(e){}
   }
   function stale(d){return !d||!d.generatedAt||(Date.now()-new Date(d.generatedAt))>48*3600e3||!(d.newest&&d.newest.length)}
