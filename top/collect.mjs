@@ -95,7 +95,8 @@ for (const [k, list] of Object.entries(langs)) {
   const dir = new URL(`${k}/`, import.meta.url);
   await mkdir(dir, { recursive: true });
   await writeFile(new URL('data.json', dir), JSON.stringify({ updated: new Date().toISOString(), items: list }) + '\n');
-  await writeFile(new URL('index.html', dir), template.replace('<html lang="ro">', `<html lang="${k}" data-fixed="${k}"${['ar', 'fa', 'he'].includes(k) ? ' dir="rtl"' : ''}>`)
+  const ui = JSON.parse(await readFile(new URL(`i18n/${k}.json`, import.meta.url), 'utf8').catch(() => readFile(new URL('i18n/en.json', import.meta.url), 'utf8')));
+  await writeFile(new URL('index.html', dir), template.replace('Cele mai apreciate videoclipuri publice din PeerTube, actualizate zilnic.', ui.sub).replace('<html lang="ro">', `<html lang="${k}" data-fixed="${k}"${['ar', 'fa', 'he', 'yi'].includes(k) ? ' dir="rtl"' : ''}>`)
     .replace('href="https://peertube.ro/top/"', `href="https://peertube.ro/top/${k}/"`).replace('href="style.css"', 'href="../style.css"')
     .replace('src="app.js"', 'src="../app.js"').replace('href="../"', 'href="../../"'));
 }
