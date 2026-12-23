@@ -32,7 +32,7 @@ function item(platform, server, o) {
   const url = safeUrl(o.url, true), date = isoDate(o.date);
   const title = cleanText(o.title, 140), text = cleanText(o.text, 280);
   if (!url || o.sensitive || o.live || !(num(o.likes) >= 1) || !familyFriendly({ title, desc: String(o.text ?? '').slice(0, 1000), tags: String(o.tags || '').split(' '), channel: o.author }) || !goodQuality({ title, duration: o.duration }) || BLOCK.test(`${title} ${text} ${o.author} ${o.tags || ''} ${o.group || ''}`)) return null;
-  return { platform, server, url, date, title, text, author: cleanText(o.author, 80), tags: (o.tagList || []).map((t) => cleanText(t, 30).toLowerCase()).filter(Boolean).slice(0, 6), duration: num(o.duration, 1e6), image: safeUrl(o.image, true) || '',
+  return { platform, server, url, date, title, text, author: cleanText(o.author, 80), tags: (o.tagList || []).map((t) => cleanText(t, 30).toLowerCase()).filter(Boolean).slice(0, 6), licence: cleanText(o.licence || '').slice(0, 60), duration: num(o.duration, 1e6), image: safeUrl(o.image, true) || '',
     lang: language(`${title} ${text}`, /^[a-z]{2,3}/i.exec(o.lang || '')?.[0].toLowerCase() || ''), score: num(o.score, 1e7), views: num(o.views, 1e7), likes: num(o.likes, 1e6) };
 }
 
@@ -42,7 +42,7 @@ async function videos(h) {
   const first = await get('-trending');
   const more = first.length < 100 ? [] : (await Promise.all(['-likes', '-publishedAt'].map((x) => get(x).catch(() => [])))).flat();
   return [...first, ...more].map((v) => item('peertube', h, {
-    url: v.url, date: v.publishedAt, title: v.name, text: v.truncatedDescription, author: v.channel?.displayName, tags: (v.tags || []).join(' '), tagList: [v.category?.id && v.category.id !== 18 ? v.category.label : '', ...(`${v.name} ${v.truncatedDescription || ''}`.match(/(?<![\p{L}\p{N}&\/])#\p{L}[\p{L}\p{N}_]{2,24}/gu) || []).map((t) => t.slice(1))], duration: v.duration, live: v.isLive,
+    url: v.url, date: v.publishedAt, title: v.name, text: v.truncatedDescription, author: v.channel?.displayName, tags: (v.tags || []).join(' '), tagList: [v.category?.id && v.category.id !== 18 ? v.category.label : '', ...(`${v.name} ${v.truncatedDescription || ''}`.match(/(?<![\p{L}\p{N}&\/])#\p{L}[\p{L}\p{N}_]{2,24}/gu) || []).map((t) => t.slice(1))], licence: v.licence?.id ? v.licence.label : '', duration: v.duration, live: v.isLive,
     image: v.thumbnailPath && `https://${h}${v.thumbnailPath}`, lang: v.language?.id, sensitive: v.nsfw, views: v.views, likes: v.likes, score: num(v.views) + 5 * num(v.likes) }));
 }
 

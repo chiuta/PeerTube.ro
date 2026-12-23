@@ -2,7 +2,7 @@
 <html lang="ro">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' 'sha256-lFBMrQIBTAbx2yJO15JqgIcSF1SgbyUZIKih0RyiAJo=' 'sha256-Cz4vLXJX1WGta4epiZWze0GC6nSeXrQUPV6CMYi/Zsc=' 'sha256-WhOSAgHlsmpvrz8wgH2Q7CAFlyc4JK1871nBCVl5s8g=' 'sha256-jp3903/KoHomifaO/AN5jLNt+IxO2vzWpyzcs24NoWQ='; style-src 'self' 'sha256-zuki0sC87y5jddUaCPKXEGKyXiGuJy+XNOy2brcZumM='; img-src https: data: blob:; connect-src 'self' https:; manifest-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' 'sha256-lFBMrQIBTAbx2yJO15JqgIcSF1SgbyUZIKih0RyiAJo=' 'sha256-Cz4vLXJX1WGta4epiZWze0GC6nSeXrQUPV6CMYi/Zsc=' 'sha256-WhOSAgHlsmpvrz8wgH2Q7CAFlyc4JK1871nBCVl5s8g=' 'sha256-Q+2l4kAYgtkzbLfFpglmxRk7wY5kR5Kj/d8zeQLe6+Q='; style-src 'self' 'sha256-zuki0sC87y5jddUaCPKXEGKyXiGuJy+XNOy2brcZumM='; img-src https: data: blob:; connect-src 'self' https:; manifest-src 'self'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PeerTube.ro — video liber, federat, fără reclame</title>
@@ -331,6 +331,7 @@ details.lang ul{max-height:70vh;overflow-y:auto;column-count:1}
 
 <footer><div class="wrap">
   <nav aria-label="Footer">
+    <a href="cum-alegem.html">Cum alegem / How we choose</a>
     <a href="#azi" data-i="nav_today">Azi</a>
     <a href="#instante" data-i="nav_inst">Instanțe</a>
     <a href="#despre" data-i="nav_about">Despre</a>
@@ -472,7 +473,7 @@ details.lang ul{max-height:70vh;overflow-y:auto;column-count:1}
   function dur(s){s=N(s);var h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60,p=function(n){return String(n).padStart(2,"0")};return h?h+":"+p(m)+":"+p(x):m+":"+p(x)}
   function NORM(v){
     v=obj(v);if(!v)return null;var url=U(v.url);if(!url)return null;
-    return {url:url,title:S(v.title,200),thumb:U(v.thumb,true),duration:N(v.duration),channel:S(v.channel,80),host:HOST(v.host),views:N(v.views),likes:N(v.likes),
+    return {url:url,title:S(v.title,200),thumb:U(v.thumb,true),duration:N(v.duration),channel:S(v.channel,80),host:HOST(v.host),views:N(v.views),likes:N(v.likes),licence:S(v.licence,60),
       publishedAt:ISO(v.publishedAt),tags:tagsOf(v.tags),platform:"",text:"",author:{name:"",acct:""}};
   }
   var WHY={ro:["Scor","după dată"],en:["Score","by date"],fr:["Score","par date"],it:["Punteggio","per data"],es:["Puntuación","por fecha"],pt:["Pontuação","por data"],de:["Punktzahl","nach Datum"],hu:["Pontszám","dátum szerint"],uk:["Бали","за датою"],tr:["Puan","tarihe göre"],crh:["Puan","tarihke köre"],ru:["Баллы","по дате"],sr:["Бодови","по датуму"],sk:["Skóre","podľa dátumu"],bg:["Точки","по дата"],hr:["Bodovi","po datumu"],el:["Βαθμολογία","κατά ημερομηνία"],yi:["פּונקטן","לויט דאַטע"],cs:["Skóre","podle data"],pl:["Punkty","według daty"],hy:["Միավոր","ըստ ամսաթվի"],rue:["Бали","подля датума"],sq:["Pikët","sipas datës"],mk:["Поени","по датум"],rmy:["Punktură","pala data"],eo:["Poentaro","laŭ dato"],la:["Puncta","secundum diem"]};
@@ -492,8 +493,11 @@ details.lang ul{max-height:70vh;overflow-y:auto;column-count:1}
     b.appendChild(el("span","vmeta",[v.channel,v.host].filter(Boolean).join(" · ")));
     b.appendChild(el("span","vmeta",num(v.views)+" "+t("views")+(ago(v.publishedAt)?" · "+ago(v.publishedAt):"")));
     if(v.tags.length)b.appendChild(el("span","vmeta vtags",v.tags.slice(0,3).map(function(g){return "#"+g}).join(" ")));
+    if(v.licence)b.appendChild(el("span","vmeta","© "+v.licence));
     if(v.by)b.appendChild(el("span","vmeta vwhy",why(v)));
-    a.appendChild(b);return a;
+    a.appendChild(b);
+    var w=el("div","vwrap"),r=el("a","vreport",I.lang()==="ro"?"⚑ Raportează":"⚑ Report");r.href="mailto:alexio@trom.tf?subject=Raportare%20PeerTube.ro&body="+encodeURIComponent(v.url);
+    w.appendChild(a);w.appendChild(r);return w;
   }
   function VID(){return el("span")}
   function fill(id,items,mk){

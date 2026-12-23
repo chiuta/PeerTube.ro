@@ -356,6 +356,7 @@ function normVideo(v, queriedHost) {
   const chanName = clean(v.channel?.name, 80).toLowerCase();
   return {
     id: uuid || url, title: clean(v.name, 160), url, thumb,
+    licence: v.licence?.id ? clean(v.licence.label, 60) : '',
     duration: num(v.duration), views: num(v.views, 1e10), likes: num(v.likes, 1e9),
     publishedAt: Number.isFinite(t) ? new Date(t).toISOString() : null,
     tags: arr(v.tags).map((x) => String(x).toLowerCase().replace(/[^\p{L}\p{N}_]+/gu, '').slice(0, 40)).filter((x) => x.length >= 2).slice(0, 5),

@@ -51,6 +51,8 @@ function card(i) {
   const s = button(`${on ? '★' : '☆'} ${u.save}`, 'save', () => { saved = on ? saved.filter((x) => x.url !== i.url) : [i, ...saved].slice(0, 200); store.set('top-saved', saved); render(); });
   s.setAttribute('aria-pressed', on); act.append(s); body.append(act);
   const d = el('details'); d.append(el('summary', (C[L] || C.en).why), why(i)); body.append(d);
+  if (i.licence) act.append(el('span', `© ${i.licence}`, 'author'));
+  const r = el('a', L === 'ro' ? '⚑ Raportează' : '⚑ Report', 'report'); r.href = `mailto:alexio@trom.tf?subject=Raportare%20PeerTube.ro&body=${encodeURIComponent(i.url)}`; act.append(r);
   c.append(thumb(i), body); return c;
 }
 const BLOCKTAG = /^(misc|unknown)$/;

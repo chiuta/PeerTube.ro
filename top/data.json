@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:22:04.573Z",
+ "updated": "2026-12-23T11:11:47.641Z",
  "items": [
   {
    "platform": "peertube",
@@ -12,11 +12,12 @@
    "tags": [
     "news & politics"
    ],
+   "licence": "Attribution - Non Commercial",
    "duration": 1229,
    "image": "",
    "lang": "de",
-   "score": 5405,
-   "views": 4630,
+   "score": 5408,
+   "views": 4633,
    "likes": 155,
    "rank": 1,
    "window": 14
@@ -30,11 +31,12 @@
    "text": "Soutenez Blast, nouveau média indépendant : https://www.blast-info.fr/soutenir\r\n\r\nEn novembre 2025, l’Arcom annonce vouloir réguler les créateurs de contenus et médias influents pour la présidentielle. \r\nDes mesures aussi floues que les sanctions ...",
    "author": "blast, le souffle de l’info",
    "tags": [],
+   "licence": "",
    "duration": 6170,
    "image": "https://video.blast-info.fr/lazy-static/thumbnails/369c180a-d4fb-45b6-8f18-f6944e7db742.jpg",
    "lang": "fr",
-   "score": 4610,
-   "views": 4515,
+   "score": 4634,
+   "views": 4539,
    "likes": 19,
    "rank": 2,
    "window": 14
@@ -48,11 +50,12 @@
    "text": "Soutenez Blast, nouveau média indépendant : https://www.blast-info.fr/soutenir\r\n\r\n« Chère Sophia Aram, difficile de savoir si vous êtes plutôt une humoriste ratée qui tente, péniblement, de faire des éditoriaux, ou plutôt une éditorialiste ratée q...",
    "author": "blast, le souffle de l’info",
    "tags": [],
+   "licence": "",
    "duration": 1180,
    "image": "https://video.blast-info.fr/lazy-static/thumbnails/9550e7a0-5b12-40bb-aef8-24c7c32336f1.jpg",
    "lang": "fr",
-   "score": 4351,
-   "views": 4261,
+   "score": 4354,
+   "views": 4264,
    "likes": 18,
    "rank": 3,
    "window": 14
@@ -68,33 +71,14 @@
    "tags": [
     "news & politics"
    ],
+   "licence": "Attribution - Non Commercial",
    "duration": 712,
    "image": "",
    "lang": "de",
-   "score": 3756,
-   "views": 3171,
+   "score": 3763,
+   "views": 3178,
    "likes": 117,
    "rank": 4,
-   "window": 14
-  },
-  {
-   "platform": "peertube",
-   "server": "tilvids.com",
-   "url": "https://tilvids.com/videos/watch/110fc651-2cf4-4893-874a-b9e2c8d51255",
-   "date": "2026-12-09T11:07:21.343Z",
-   "title": "Is Firefox getting GOOD again? A look at all they've done in a year!",
-   "text": "Try out Joplin, one of the best Open Source Note taking apps, and use code LINUXEXPERIMENT for 25% off your first billing cycle for Joplin Cloud: https://joplinapp.org/?source=TheLinuxEXP\r\n\r\n\r\nGrab a brand new laptop or desktop running Linux: http...",
-   "author": "The Linux Experiment",
-   "tags": [
-    "science & technology"
-   ],
-   "duration": 1522,
-   "image": "https://tilvids.com/lazy-static/thumbnails/91176178-bc42-4816-ac5a-e5a0c556aa08.jpg",
-   "lang": "en",
-   "score": 1480,
-   "views": 1005,
-   "likes": 95,
-   "rank": 5,
    "window": 14
   },
   {
@@ -106,13 +90,14 @@
    "text": "",
    "author": "قناة الأسرة كل الأسرة",
    "tags": [],
+   "licence": "",
    "duration": 3038,
    "image": "https://meyon.com.ye/lazy-static/thumbnails/f6c28689-0f08-4402-848f-81fac9ffca4b.jpg",
    "lang": "ar",
    "score": 976,
    "views": 971,
    "likes": 1,
-   "rank": 6,
+   "rank": 5,
    "window": 14
   },
   {
@@ -126,12 +111,34 @@
    "tags": [
     "science & technology"
    ],
+   "licence": "Attribution - Share Alike",
    "duration": 2048,
    "image": "https://tilvids.com/lazy-static/thumbnails/9a5894a9-fe9b-492a-9884-ba98c04393af.jpg",
    "lang": "en",
    "score": 805,
    "views": 530,
    "likes": 55,
+   "rank": 6,
+   "window": 14
+  },
+  {
+   "platform": "peertube",
+   "server": "tilvids.com",
+   "url": "https://tilvids.com/videos/watch/bed509c8-2b46-4cca-90d8-e2a8e9d0ed17",
+   "date": "2026-12-11T12:56:52.775Z",
+   "title": "KDE gets big donations, A.I. has broken certain forms of encryption - Linux Weekly News",
+   "text": "Need help navigating compliance to various supply chain regulations? Download TuxCare's free guide: https://tuxcare.com/open-source-compliance/?utm_source=youtube&utm_campaign=SecureChain%20Compliance%20Guide&utm_term=the_linux_experiment\r\n\r\nGrab ...",
+   "author": "The Linux Experiment",
+   "tags": [
+    "science & technology"
+   ],
+   "licence": "Attribution - Share Alike",
+   "duration": 1643,
+   "image": "https://tilvids.com/lazy-static/thumbnails/774c035a-b5e3-4d18-bee4-7480008c6950.jpg",
+   "lang": "en",
+   "score": 795,
+   "views": 525,
+   "likes": 54,
    "rank": 7,
    "window": 14
   },
@@ -146,11 +153,12 @@
    "tags": [
     "science & technology"
    ],
+   "licence": "Attribution - Share Alike",
    "duration": 5581,
    "image": "https://friprogramvarusyndikatet.tv/lazy-static/thumbnails/51209e54-7d41-46da-8683-038950a20d51.png",
    "lang": "en",
-   "score": 725,
-   "views": 650,
+   "score": 727,
+   "views": 652,
    "likes": 15,
    "rank": 8,
    "window": 14
@@ -167,6 +175,7 @@
     "entertainment",
     "qualityland"
    ],
+   "licence": "Attribution - Non Commercial",
    "duration": 76,
    "image": "",
    "lang": "",
@@ -187,6 +196,7 @@
    "tags": [
     "science & technology"
    ],
+   "licence": "Attribution - No Derivatives",
    "duration": 689,
    "image": "",
    "lang": "de",
@@ -208,6 +218,7 @@
     "news & politics",
     "τονήμα"
    ],
+   "licence": "CC BY-NC-SA 4.0",
    "duration": 5129,
    "image": "https://video.omniatv.com/lazy-static/thumbnails/2b5ee7a8-ec6a-406b-abfc-634b04aa4c11.png",
    "lang": "el",
@@ -226,11 +237,12 @@
    "text": "",
    "author": "Universitätsrechenzentrum",
    "tags": [],
+   "licence": "",
    "duration": 87,
    "image": "https://grypstube.uni-greifswald.de/lazy-static/thumbnails/acf50c98-2505-469c-a6a2-196d93041082.jpg",
    "lang": "",
-   "score": 415,
-   "views": 410,
+   "score": 416,
+   "views": 411,
    "likes": 1,
    "rank": 12,
    "window": 14
@@ -246,6 +258,7 @@
    "tags": [
     "science & technology"
    ],
+   "licence": "Attribution - No Derivatives",
    "duration": 942,
    "image": "",
    "lang": "de",
@@ -253,46 +266,6 @@
    "views": 293,
    "likes": 24,
    "rank": 13,
-   "window": 14
-  },
-  {
-   "platform": "peertube",
-   "server": "peertube.heise.de",
-   "url": "https://peertube.heise.de/videos/watch/74277526-74e7-4fc3-8f8c-39b7b2eea103",
-   "date": "2026-12-11T14:00:50.551Z",
-   "title": "Lokale KI macht tippen überflüssig",
-   "text": "Endlich Selbstgespräche führen, ohne dass die Cloud mithört.\r\n\r\n► Wie sich dieser Channel finanziert: https://www.youtube.com/watch?v=xWLRoMP3rLU&t \r\n\r\n► DER 3003-HYPE-NEWSLETTER: https://ct.de/hype\r\n\r\n► Links aus dem Video:\r\nWispr Flow: https://w...",
-   "author": "c’t 3003",
-   "tags": [
-    "science & technology"
-   ],
-   "duration": 1168,
-   "image": "",
-   "lang": "de",
-   "score": 388,
-   "views": 308,
-   "likes": 16,
-   "rank": 14,
-   "window": 14
-  },
-  {
-   "platform": "peertube",
-   "server": "friprogramvarusyndikatet.tv",
-   "url": "https://friprogramvarusyndikatet.tv/videos/watch/0ef866cf-4a5b-442a-b605-2ecf1c1ad26b",
-   "date": "2026-12-11T15:35:42.519Z",
-   "title": "Santa's news",
-   "text": "Santa Sami's report from the Santa workshop at HQ. Greetings from Santa's team and some delivery updates. \r\n\r\nSubtitles by Friprogramvarusyndikatet.",
-   "author": "Jolla",
-   "tags": [
-    "science & technology"
-   ],
-   "duration": 150,
-   "image": "https://friprogramvarusyndikatet.tv/lazy-static/thumbnails/8487ba43-c2f1-489f-b427-07185c94f123.jpg",
-   "lang": "en",
-   "score": 387,
-   "views": 357,
-   "likes": 6,
-   "rank": 15,
    "window": 14
   },
   {
@@ -308,31 +281,56 @@
     "الحاصل",
     "الحاصل8"
    ],
+   "licence": "Attribution",
    "duration": 2511,
    "image": "https://meyon.com.ye/lazy-static/thumbnails/8ac2464c-994c-417d-a854-60d44b61adc8.jpg",
    "lang": "ar",
-   "score": 385,
-   "views": 375,
+   "score": 393,
+   "views": 383,
    "likes": 2,
-   "rank": 16,
+   "rank": 14,
    "window": 14
   },
   {
    "platform": "peertube",
-   "server": "indymotion.fr",
-   "url": "https://indymotion.fr/videos/watch/925d6ef2-ded4-434e-b710-05eeecfbbddf",
-   "date": "2026-12-10T18:24:05.800Z",
-   "title": "Olivier Besancenot choque le plateau de BFM sur le mouvement social",
-   "text": "Olivier Besancenot, membre du Nouveau Parti Anticapitaliste, est invité sur le plateau de BFM pour parler salaire, manifestation, mouvements sociaux, et présidentielles.\n\nPour changer le système :\nRéclamer le RIC constituant : https://petitions.as...",
-   "author": "ethique_et_tac",
-   "tags": [],
-   "duration": 647,
-   "image": "https://indymotion.fr/lazy-static/thumbnails/de147417-eb88-44b0-b4de-bbe623afc1b9.jpg",
-   "lang": "fr",
-   "score": 354,
-   "views": 324,
+   "server": "peertube.heise.de",
+   "url": "https://peertube.heise.de/videos/watch/74277526-74e7-4fc3-8f8c-39b7b2eea103",
+   "date": "2026-12-11T14:00:50.551Z",
+   "title": "Lokale KI macht tippen überflüssig",
+   "text": "Endlich Selbstgespräche führen, ohne dass die Cloud mithört.\r\n\r\n► Wie sich dieser Channel finanziert: https://www.youtube.com/watch?v=xWLRoMP3rLU&t \r\n\r\n► DER 3003-HYPE-NEWSLETTER: https://ct.de/hype\r\n\r\n► Links aus dem Video:\r\nWispr Flow: https://w...",
+   "author": "c’t 3003",
+   "tags": [
+    "science & technology"
+   ],
+   "licence": "Attribution - No Derivatives",
+   "duration": 1168,
+   "image": "",
+   "lang": "de",
+   "score": 388,
+   "views": 308,
+   "likes": 16,
+   "rank": 15,
+   "window": 14
+  },
+  {
+   "platform": "peertube",
+   "server": "friprogramvarusyndikatet.tv",
+   "url": "https://friprogramvarusyndikatet.tv/videos/watch/0ef866cf-4a5b-442a-b605-2ecf1c1ad26b",
+   "date": "2026-12-11T15:35:42.519Z",
+   "title": "Santa's news",
+   "text": "Santa Sami's report from the Santa workshop at HQ. Greetings from Santa's team and some delivery updates. \r\n\r\nSubtitles by Friprogramvarusyndikatet.",
+   "author": "Jolla",
+   "tags": [
+    "science & technology"
+   ],
+   "licence": "Attribution - Share Alike",
+   "duration": 150,
+   "image": "https://friprogramvarusyndikatet.tv/lazy-static/thumbnails/8487ba43-c2f1-489f-b427-07185c94f123.jpg",
+   "lang": "en",
+   "score": 387,
+   "views": 357,
    "likes": 6,
-   "rank": 17,
+   "rank": 16,
    "window": 14
   },
   {
@@ -344,12 +342,32 @@
    "text": "Igandeko finaleko emozioa guztiak gorputzean, tranpolinez betetako saio batekin gatoz bi egun beranduago. Andoni Egañak erromantizismoaren atea ireki zuen Maialeni abestutako bertso eder harekin, eta halaxe daude Lide Arregi, Oihana Arana, Asier G...",
    "author": "ARGIA.eus",
    "tags": [],
+   "licence": "Attribution - Share Alike",
    "duration": 4688,
    "image": "https://bideoak.argia.eus/lazy-static/thumbnails/a0742f34-95b7-4776-967c-bf05a5de6695.jpg",
    "lang": "",
-   "score": 344,
-   "views": 339,
+   "score": 368,
+   "views": 363,
    "likes": 1,
+   "rank": 17,
+   "window": 14
+  },
+  {
+   "platform": "peertube",
+   "server": "indymotion.fr",
+   "url": "https://indymotion.fr/videos/watch/925d6ef2-ded4-434e-b710-05eeecfbbddf",
+   "date": "2026-12-10T18:24:05.800Z",
+   "title": "Olivier Besancenot choque le plateau de BFM sur le mouvement social",
+   "text": "Olivier Besancenot, membre du Nouveau Parti Anticapitaliste, est invité sur le plateau de BFM pour parler salaire, manifestation, mouvements sociaux, et présidentielles.\n\nPour changer le système :\nRéclamer le RIC constituant : https://petitions.as...",
+   "author": "ethique_et_tac",
+   "tags": [],
+   "licence": "Attribution - Non Commercial - No Derivatives",
+   "duration": 647,
+   "image": "https://indymotion.fr/lazy-static/thumbnails/de147417-eb88-44b0-b4de-bbe623afc1b9.jpg",
+   "lang": "fr",
+   "score": 354,
+   "views": 324,
+   "likes": 6,
    "rank": 18,
    "window": 14
   },
@@ -364,6 +382,7 @@
    "tags": [
     "gaming"
    ],
+   "licence": "Attribution - Non Commercial - No Derivatives",
    "duration": 403,
    "image": "https://peertube.doesstuff.social/lazy-static/thumbnails/c10bd031-b280-4950-9534-58dbfd5286a8.jpg",
    "lang": "en",
@@ -384,6 +403,7 @@
    "tags": [
     "activism"
    ],
+   "licence": "Attribution - No Derivatives",
    "duration": 339,
    "image": "https://framatube.org/lazy-static/thumbnails/4826c956-d63d-4e71-b238-5146505f21f8.jpg",
    "lang": "en",
@@ -404,6 +424,7 @@
    "tags": [
     "gaming"
    ],
+   "licence": "Attribution - Non Commercial - No Derivatives",
    "duration": 552,
    "image": "https://peertube.doesstuff.social/lazy-static/thumbnails/717cb1f9-a027-4e8d-9568-bba8dc258657.jpg",
    "lang": "en",
@@ -424,6 +445,7 @@
    "tags": [
     "education"
    ],
+   "licence": "All Rights Reserved",
    "duration": 874,
    "image": "",
    "lang": "pl",
@@ -444,6 +466,7 @@
    "tags": [
     "science & technology"
    ],
+   "licence": "All Rights Reserved",
    "duration": 1306,
    "image": "https://tube.the-morpheus.de/lazy-static/thumbnails/2467b854-4f9f-4bd4-9844-6645cabed970.jpg",
    "lang": "de",
@@ -464,6 +487,7 @@
    "tags": [
     "science & technology"
    ],
+   "licence": "",
    "duration": 2442,
    "image": "",
    "lang": "en",
@@ -484,6 +508,7 @@
    "tags": [
     "animals"
    ],
+   "licence": "All Rights Reserved",
    "duration": 761,
    "image": "",
    "lang": "pt",
@@ -502,6 +527,7 @@
    "text": "Je suis désolé, mais je ne peux pas t'aider là-dessus. https://www.reddit.com/comments/1yo2qje",
    "author": "Krobot Reddit",
    "tags": [],
+   "licence": "",
    "duration": 91,
    "image": "https://koreus.tv/lazy-static/thumbnails/e6c88036-664d-4754-ae85-c398811649f2.jpg",
    "lang": "fr",
@@ -520,6 +546,7 @@
    "text": "⚠️ PLUS QUE 5 JOURS pour précommander notre grosse ENQUÊTE SUR LE SCANDALE DE LA DETTE PUBLIQUE, ici 👉 https://fr.ulule.com/blitz-elucid/ \n⌛ On compte sur vous ! \n\n▷ ABONNEZ-VOUS À ÉLUCID POUR FAIRE VIVRE L’INFORMATION LIBRE ! 👉 https://elucid.m...",
    "author": "elucid_media",
    "tags": [],
+   "licence": "Attribution - Non Commercial - No Derivatives",
    "duration": 6591,
    "image": "https://indymotion.fr/lazy-static/thumbnails/ef5f8d62-2839-45b3-87d7-b422bf2348fc.webp",
    "lang": "fr",
@@ -540,6 +567,7 @@
    "tags": [
     "science & technology"
    ],
+   "licence": "All Rights Reserved",
    "duration": 1286,
    "image": "https://tube.the-morpheus.de/lazy-static/thumbnails/8969c871-a6f5-436f-a50b-d09112d2c4c4.jpg",
    "lang": "de",
@@ -560,6 +588,7 @@
    "tags": [
     "activism"
    ],
+   "licence": "Attribution - Share Alike",
    "duration": 500,
    "image": "https://peertube.uno/lazy-static/thumbnails/5079d426-f086-460a-9bbf-5b334d235cf4.jpg",
    "lang": "it",
@@ -580,6 +609,7 @@
    "tags": [
     "science & technology"
    ],
+   "licence": "",
    "duration": 1135,
    "image": "https://neat.tube/lazy-static/thumbnails/7e3cf122-7129-429d-a9f3-b7e858e2d238.jpg",
    "lang": "en",
@@ -600,6 +630,7 @@
    "tags": [
     "animals"
    ],
+   "licence": "Attribution - Non Commercial",
    "duration": 1212,
    "image": "",
    "lang": "pt",
@@ -620,11 +651,12 @@
    "tags": [
     "science & technology"
    ],
+   "licence": "Attribution - Share Alike",
    "duration": 129,
    "image": "",
    "lang": "en",
-   "score": 207,
-   "views": 162,
+   "score": 213,
+   "views": 168,
    "likes": 9,
    "rank": 32,
    "window": 14
@@ -638,6 +670,7 @@
    "text": "🚨 SANS VOUS, LE MÉDIA VA DISPARAÎTRE  👉 https://lemediatv.fr/urgence2027\n\nSIGNEZ LA PÉTITION ! 👉  https://amnistie-lyceens.fr/\n\nVincent Bolloré s’est pris une tarte en direct alors qu’il se rendait à son procès pour corruption concernant ses ac...",
    "author": "Le Média",
    "tags": [],
+   "licence": "Attribution - Non Commercial - No Derivatives",
    "duration": 978,
    "image": "https://video.lemediatv.fr/lazy-static/thumbnails/10e6b7c3-1e4b-46ff-ab5e-e43a7556ab50.webp",
    "lang": "fr",
@@ -658,6 +691,7 @@
    "tags": [
     "news & politics"
    ],
+   "licence": "Attribution - Share Alike",
    "duration": 272,
    "image": "https://peertube.stream/lazy-static/thumbnails/1fe054ed-4f23-4f06-ad7a-b34dca518a1e.jpg",
    "lang": "fr",
@@ -678,6 +712,7 @@
    "tags": [
     "news & politics"
    ],
+   "licence": "Attribution - Share Alike",
    "duration": 259,
    "image": "https://peertube.stream/lazy-static/thumbnails/1ec4d58b-5ac7-4eb3-81a7-a9c709646464.jpg",
    "lang": "fr",
@@ -698,6 +733,7 @@
    "tags": [
     "education"
    ],
+   "licence": "Attribution - No Derivatives",
    "duration": 61,
    "image": "",
    "lang": "en",
@@ -718,6 +754,7 @@
    "tags": [
     "science & technology"
    ],
+   "licence": "",
    "duration": 6025,
    "image": "",
    "lang": "en",
@@ -736,6 +773,7 @@
    "text": "Fils de Moab https://www.reddit.com/comments/1yhyk30",
    "author": "Krobot Reddit",
    "tags": [],
+   "licence": "",
    "duration": 144,
    "image": "https://koreus.tv/lazy-static/thumbnails/532a4601-9bc2-4173-a762-32cb751ea3cc.jpg",
    "lang": "",
@@ -756,6 +794,7 @@
    "tags": [
     "science & technology"
    ],
+   "licence": "",
    "duration": 6357,
    "image": "https://neat.tube/lazy-static/thumbnails/37b1fbe8-515f-4165-a55a-f28e9bddd5a5.jpg",
    "lang": "en",
@@ -774,6 +813,7 @@
    "text": "In December 2026 passenger trains finally started running once more between Coevorden and Neuenhaus, and I was there on the launch weekend. This is going to be an excellent cross border branch line, and it is about the best you can do with the inf...",
    "author": "#CrossBorderRail with Jon Worth",
    "tags": [],
+   "licence": "Attribution - Share Alike",
    "duration": 539,
    "image": "https://peertube.netzbegruenung.de/lazy-static/thumbnails/fe59f996-0364-4311-bacc-ec68a5a818f5.png",
    "lang": "en",
@@ -792,6 +832,7 @@
    "text": "«Tous les ans en tête du championnat de France de l'indécence et de la vulgarité, on trouve le RN»",
    "author": "Mini vidéos que je mets dans le Khrys'presso",
    "tags": [],
+   "licence": "",
    "duration": 170,
    "image": "https://tube.fdn.fr/lazy-static/thumbnails/8b1c5ccb-bf7d-4e17-8769-93929ac5f9f0.jpg",
    "lang": "",
@@ -812,6 +853,7 @@
    "tags": [
     "comedy"
    ],
+   "licence": "",
    "duration": 123,
    "image": "https://indymotion.fr/lazy-static/thumbnails/32a1802f-8083-4ff1-a5ea-9da36c086aac.jpg",
    "lang": "fr",
@@ -832,6 +874,7 @@
    "tags": [
     "science & technology"
    ],
+   "licence": "Attribution - Non Commercial - Share Alike",
    "duration": 10993,
    "image": "https://peertube.dair-institute.org/lazy-static/thumbnails/77b1ba89-784b-421c-9c38-568d6baa99dd.png",
    "lang": "en",
@@ -850,6 +893,7 @@
    "text": "On 14th December 2026 Dutch low cost train startup GoVolta launched their new Amsterdam - Paris service. You can find my review of the inaugural service, and my take on GoVolta here: https://peertube.netzbegruenung.de/w/31QBSMN6392mYcYPPTCCre\r\n\r\nH...",
    "author": "#CrossBorderRail with Jon Worth",
    "tags": [],
+   "licence": "Attribution - Share Alike",
    "duration": 278,
    "image": "https://peertube.netzbegruenung.de/lazy-static/thumbnails/4c876de9-57b9-4023-8248-39c54fcc4068.png",
    "lang": "en",
@@ -870,6 +914,7 @@
    "tags": [
     "science & technology"
    ],
+   "licence": "",
    "duration": 11189,
    "image": "https://blurt.media/lazy-static/thumbnails/47b61b5e-ff0b-4e55-9f67-dbbf7f705f79.png",
    "lang": "en",
@@ -890,6 +935,7 @@
    "tags": [
     "news & politics"
    ],
+   "licence": "CC BY 4.0",
    "duration": 10649,
    "image": "https://skeptikon.fr/lazy-static/thumbnails/69497dc8-8807-4471-86b8-3a65bbc89d29.jpg",
    "lang": "fr",
@@ -910,12 +956,13 @@
    "tags": [
     "education"
    ],
+   "licence": "",
    "duration": 2210,
    "image": "https://skeptikon.fr/lazy-static/thumbnails/1a58d5ac-4ed3-452a-a14d-9f4114a80d74.webp",
    "lang": "fr",
-   "score": 145,
-   "views": 120,
-   "likes": 5,
+   "score": 142,
+   "views": 122,
+   "likes": 4,
    "rank": 47,
    "window": 14
   },
@@ -930,6 +977,7 @@
    "tags": [
     "science & technology"
    ],
+   "licence": "All Rights Reserved",
    "duration": 3545,
    "image": "https://tube.the-morpheus.de/lazy-static/thumbnails/3272789d-3329-4bed-87e3-c2acdeb144a1.jpg",
    "lang": "de",
@@ -945,10 +993,10 @@
   "fi": 1,
   "de": 60,
   "fr": 60,
-  "nl": 29,
+  "nl": 26,
   "ar": 15,
-  "it": 32,
-  "eu": 17,
+  "it": 30,
+  "eu": 16,
   "el": 6,
   "pl": 12,
   "pt": 60,
@@ -956,7 +1004,7 @@
   "ro": 5,
   "cs": 6,
   "ru": 9,
-  "zh": 1,
+  "zh": 4,
   "sv": 2,
   "da": 4,
   "eo": 1,
@@ -967,9 +1015,8 @@
   "sk": 1,
   "ca": 1,
   "tr": 3,
-  "uk": 31,
+  "uk": 30,
   "tok": 17,
-  "mi": 1,
   "vi": 1,
   "no": 3,
   "nn": 2,
@@ -982,27 +1029,27 @@
   "id": 1,
   "bn": 1
  },
- "instances": 1615,
+ "instances": 1531,
  "errors": [
-  "tube.fede.re: The operation was aborted due to timeout",
-  "tube.tchncs.de: The operation was aborted due to timeout",
   "peertube.ichigo.everydayimshuflin.com: fetch failed",
   "peertube.tweb.tv: fetch failed",
   "videos.cloudron.io: 502 https://videos.cloudron.io/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
-  "video.triplea.fr: fetch failed",
+  "tube.portes-imaginaire.org: The operation was aborted due to timeout",
   "peertube.s2s.video: The operation was aborted due to timeout",
-  "peertube.luckow.org: fetch failed",
-  "twctube.twc-zone.eu: fetch failed",
-  "tube.nogafa.org: The operation was aborted due to timeout",
-  "veedeo.org: 502 https://veedeo.org/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
   "peertube.kyriog.eu: fetch failed",
+  "veedeo.org: 502 https://veedeo.org/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
   "vid.kinuseka.us: 502 https://vid.kinuseka.us/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
+  "tv.gravitons.org: 403 https://tv.gravitons.org/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
+  "peertube.luckow.org: The operation was aborted due to timeout",
   "tv.arns.lt: 404 https://tv.arns.lt/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
-  "pastafriday.club: The operation was aborted due to timeout",
-  "tube.croustifed.net: fetch failed",
-  "mytube.cooltux.net: fetch failed",
-  "peertube.mesnumeriques.fr: fetch failed",
+  "twctube.twc-zone.eu: The operation was aborted due to timeout",
+  "tube.nogafa.org: The operation was aborted due to timeout",
+  "tube.croustifed.net: 503 https://tube.croustifed.net/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
+  "mytube.cooltux.net: 503 https://mytube.cooltux.net/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
   "videos.ahp-numerique.fr: 502 https://videos.ahp-numerique.fr/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
-  "media.mwit.ac.th: 403 https://media.mwit.ac.th/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false"
+  "media.mwit.ac.th: 403 https://media.mwit.ac.th/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
+  "pastafriday.club: The operation was aborted due to timeout",
+  "peertube.mesnumeriques.fr: The operation was aborted due to timeout",
+  "piter.tube: 503 https://piter.tube/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false"
  ]
 }
