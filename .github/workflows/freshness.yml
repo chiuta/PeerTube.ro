@@ -1,0 +1,22 @@
+# Fails (and so e-mails the owner) when the automatic data has stopped updating.
+name: Vechimea datelor / Data freshness
+on:
+  schedule:
+    - cron: '37 11 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  freshness:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: |
+          node -e '
+            const fs = require("fs"); let bad = 0;
+            for (const [f, k, h] of [["data.json", "generatedAt", 24], ["top/data.json", "updated", 36]]) {
+              const age = (Date.now() - Date.parse(JSON.parse(fs.readFileSync(f))[k])) / 36e5;
+              console.log(f, age.toFixed(1), "h"); if (!(age < h)) bad = 1;
+            }
+            process.exit(bad);'

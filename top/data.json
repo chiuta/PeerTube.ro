@@ -31,28 +31,6 @@
   {
    "platform": "peertube",
    "server": "video.blast-info.fr",
-   "url": "https://video.blast-info.fr/videos/watch/49b02472-3b90-4290-a47d-5e0c1c8c498c",
-   "date": "2026-12-17T20:36:24.778Z",
-   "title": "Arcom : l'État déclare la guerre aux médias indés et aux réseaux sociaux",
-   "text": "Soutenez Blast, nouveau média indépendant : https://www.blast-info.fr/soutenir\r\n\r\nEn novembre 2025, l’Arcom annonce vouloir réguler les créateurs de contenus et médias influents pour la présidentielle. \r\nDes mesures aussi floues que les sanctions ...",
-   "author": "blast, le souffle de l’info",
-   "tags": [],
-   "licence": "",
-   "duration": 6170,
-   "image": "https://video.blast-info.fr/lazy-static/thumbnails/369c180a-d4fb-45b6-8f18-f6944e7db742.jpg",
-   "cat": 0,
-   "cid": 2,
-   "uuid": "49b02472-3b90-4290-a47d-5e0c1c8c498c",
-   "lang": "fr",
-   "score": 4736,
-   "views": 4641,
-   "likes": 19,
-   "rank": 2,
-   "window": 14
-  },
-  {
-   "platform": "peertube",
-   "server": "video.blast-info.fr",
    "url": "https://video.blast-info.fr/videos/watch/ce9a3650-f29f-4480-b3b2-579cadfc5ca5",
    "date": "2026-12-14T18:00:32.018Z",
    "title": "Sophia Aram : \"l’humoriste\" qui ne fait plus rire que l'extrême droite",
@@ -2074,22 +2052,6 @@
    "uuid": "8ed2fa95-030a-4e68-9dd8-e54959f35a40",
    "cc": [
     "en"
-   ]
-  },
-  {
-   "url": "https://peertube.uno/videos/watch/a3fca5bf-9005-4307-b11f-93206d0d6b18",
-   "date": "2026-12-06T16:31:11.892Z",
-   "title": "NAZA (2026) – Documentario completo in streaming SUB ITA | Gaza, guerra e responsabilità",
-   "server": "peertube.uno",
-   "duration": 4631,
-   "image": "https://peertube.uno/lazy-static/thumbnails/0128baa4-dd92-4274-9e5b-ce3623a6a9f7.webp",
-   "lang": "it",
-   "cat": 14,
-   "author": "FIlm Completi",
-   "cid": 8,
-   "uuid": "a3fca5bf-9005-4307-b11f-93206d0d6b18",
-   "cc": [
-    "he"
    ]
   },
   {

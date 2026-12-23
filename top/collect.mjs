@@ -31,7 +31,7 @@ const q = (h, p) => getJSON(`https://${h}${p}`, 10000, { retries: 0 });
 function item(platform, server, o) {
   const url = safeUrl(o.url, true), date = isoDate(o.date);
   const title = cleanText(o.title, 140), text = cleanText(o.text, 280);
-  if (!url || o.sensitive || o.live || !(num(o.likes) >= 1) || !familyFriendly({ title, desc: String(o.text ?? '').slice(0, 1000), tags: String(o.tags || '').split(' '), channel: o.author }) || !goodQuality({ title, duration: o.duration }) || BLOCK.test(`${title} ${text} ${o.author} ${o.tags || ''} ${o.group || ''}`)) return null;
+  if (!url || o.sensitive || o.live || !(num(o.likes) >= 1) || !familyFriendly({ url, title, desc: String(o.text ?? '').slice(0, 1000), tags: String(o.tags || '').split(' '), channel: o.author }) || !goodQuality({ title, duration: o.duration }) || BLOCK.test(`${title} ${text} ${o.author} ${o.tags || ''} ${o.group || ''}`)) return null;
   return { platform, server, url, date, title, text, author: cleanText(o.author, 80), tags: (o.tagList || []).map((t) => cleanText(t, 30).toLowerCase()).filter(Boolean).slice(0, 6), licence: cleanText(o.licence || '').slice(0, 60), duration: num(o.duration, 1e6), image: safeUrl(o.image, true) || '', cat: num(o.cat, 99), cid: num(o.cid, 1e9), uuid: /^[0-9a-f-]{36}$/i.test(o.uuid) ? o.uuid : '',
     lang: language(`${title} ${text}`, /^[a-z]{2,3}/i.exec(o.lang || '')?.[0].toLowerCase() || ''), score: num(o.score, 1e7), views: num(o.views, 1e7), likes: num(o.likes, 1e6) };
 }
@@ -72,14 +72,14 @@ const items = ranked.filter((i) => {
   if (!i.date || now - Date.parse(i.date) > 14 * DAY || seen.has(i.url) || (perServer[i.server] || 0) >= 3 || (authors[who] || 0) >= 2) return false;
   seen.add(i.url); perServer[i.server] = (perServer[i.server] || 0) + 1; authors[who] = (authors[who] || 0) + 1; return true;
 }).slice(0, MAIN).map((i, n) => ({ ...i, rank: n + 1, window: 14 }));
-if (!items.length) { console.error('Nothing collected', errors.slice(0, 20)); process.exit(1); }
+if (!items.length || items.length < (prev.items?.length || 0) / 2) { console.error('Too little collected; keeping the previous data.', errors.slice(0, 20)); process.exit(1); }
 // Left column: the newest videos of every category (last 30 days, same filters).
-function fresh(list) {
+function fresh(list, minLikes) {
   const seenF = new Set(), used = {};
   return [...list].sort((a, b) => Date.parse(b.date) - Date.parse(a.date)).filter((i) => {
     const key = `${i.cat} ${i.server}`, c = `c${i.cat}`;
     // New uploads have had little community review, so this column is stricter than the top.
-    if (/exorcis|horror|horreur|terror|martyr|zombie|murder|\bkill(er|ing)?\b|tueur|asesin|trailer|bande.annonce/i.test(i.title)) return false;
+    if (i.likes < minLikes || /exorcis|horror|horreur|terror|martyr|zombie|murder|\bkill(er|ing)?\b|tueur|asesin|trailer|bande.annonce/i.test(i.title)) return false;
     if (!i.date || now - Date.parse(i.date) > 30 * DAY || Date.parse(i.date) > now || seenF.has(i.url) || (used[key] || 0) >= 2 || (used[c] || 0) >= 6) return false;
     seenF.add(i.url); used[key] = (used[key] || 0) + 1; used[c] = (used[c] || 0) + 1; return true;
   }).map(({ url, date, title, server, duration, image, lang, cat, author, cid, uuid }) => ({ url, date, title, server, duration, image, lang, cat, author, cid, uuid }));
@@ -98,7 +98,7 @@ for (const days of [30, 400]) {
 }
 for (const k of Object.keys(langs)) if (langs[k].length < MIN_ITEMS || !/^[a-z]{2,3}$/.test(k)) delete langs[k];
 
-const freshAll = fresh(all), freshBy = Object.fromEntries(Object.keys(langs).map((k) => [k, fresh(all.filter((i) => i.lang === k))]));
+const freshAll = fresh(all, 3), freshBy = Object.fromEntries(Object.keys(langs).map((k) => [k, fresh(all.filter((i) => i.lang === k), 2)]));
 // Subtitle languages of the listed videos only (one request per video).
 const listed = [items, freshAll, ...Object.values(langs), ...Object.values(freshBy)].flat();
 const cc = new Map();

@@ -1,6 +1,7 @@
 // feed.mjs — PeerTube.ro collector. Finds Romanian-language videos and working Romanian PeerTube instances.
 // Used both by the 6-hourly GitHub Action (scripts/update.mjs) and, as a live fallback, by the page itself.
 // ---- shared helpers (no dependencies; Node >= 24 and modern browsers) ----
+import { readFileSync } from 'node:fs';
 const IS_NODE = typeof window === 'undefined';
 
 // Network policy (exported so tests can tune it): bounded body size, bounded retries, global deadline.
@@ -296,8 +297,14 @@ const UNFIT = new RegExp('(?<![\\p{L}\\p{N}])(?:' + [
 ].join('|') + ')(?![\\p{L}\\p{N}])', 'u');
 const BAD_CHANNELS = /^(nicolae ?fericitu|shining light studios|portalul timpului.*)$/;
 const RAW_NAME = /^(?:vid|video|video-output|img|pxl|mov|dsc|wa)[-_ ]?[\w-]*\d{4,}|\.(?:ts|mp4|mov|mkv|avi|webm)$|\bpage ?\d+$/i;
-export const familyFriendly = ({ title = '', desc = '', tags = [], channel = '' }) =>
-  !UNFIT.test(plain(`${title}. ${desc}. ${tags.join(' ')}. ${channel}`).normalize('NFC')) && !BAD_CHANNELS.test(plain(channel).trim());
+// War and violence, and titles that look like unauthorised film re-uploads: kept out of a family page.
+const SENSITIVE = /\b(gaza|genocid\w*|war crimes?|wars? in|guerra|guerre|krieg|r[ăa]zboi\w*|massacre\w*|masacr\w*|killed|killing|murder\w*|bombing|airstrikes?|terror\w*|horrors?|execution|suicide)\b|война|війна|геноцид/i;
+const PIRACY = /\b(film completo|full movie|pel[ií]cula completa|film complet|ganzer film|film subtitrat|sub[ -]?ita|in streaming|streaming (ita|vf|vostfr))\b/i;
+// Hand-maintained block list: addresses, servers or words (blocked.json).
+const LIST = JSON.parse(readFileSync(new URL('blocked.json', import.meta.url), 'utf8'));
+export const blocked = ({ url = '', title = '' }) => SENSITIVE.test(title) || PIRACY.test(title) || LIST.urls.includes(url) || LIST.hosts.some((h) => url.startsWith(`https://${h}/`)) || LIST.words.some((w) => title.toLowerCase().includes(w.toLowerCase()));
+export const familyFriendly = ({ url = '', title = '', desc = '', tags = [], channel = '' }) =>
+  !blocked({ url, title }) && !UNFIT.test(plain(`${title}. ${desc}. ${tags.join(' ')}. ${channel}`).normalize('NFC')) && !BAD_CHANNELS.test(plain(channel).trim());
 // at least a minute long, a real title (not a camera file name)
 export const goodQuality = ({ title = '', duration = 0 }) => duration >= 60 && title.trim().length >= 8 && !RAW_NAME.test(title.trim());
 

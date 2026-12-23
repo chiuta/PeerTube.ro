@@ -21,7 +21,7 @@ function why(i) {
 }
 function thumb(i) {
   const b = link(i.url, ''); b.className = 'thumb'; b.setAttribute('aria-label', `${S.play}: ${i.title}`);
-  if (i.image) { const im = el('img'); im.src = i.image; im.alt = ''; im.loading = 'lazy'; im.referrerPolicy = 'no-referrer'; im.onerror = () => im.remove(); b.append(im); }
+  if (i.image) { const im = el('img'); im.alt = ''; im.loading = 'lazy'; im.referrerPolicy = 'no-referrer'; pimg(im, i.image); im.onerror = () => im.remove(); b.append(im); }
   b.append(el('span', '▶', 'play')); if (i.duration) b.append(el('span', clock(i.duration), 'dur'));
   return b;
 }
@@ -99,13 +99,13 @@ function featured(show) {
   const chips = el('div', '', 'fcats'); chips.hidden = !featNew;
   chips.append(press(S.all || '✱', featCat === null, () => { featCat = null; }), ...cats.map((c) => press(S.cats?.[c] || '', featCat === c, () => { featCat = c; })));
   const title = el('h3'), a = link(cur.url, cur.title); if (cur.lang) a.dataset.lang = cur.lang; title.append(a);
-  const strip = el('div', '', 'fstrip'); strip.append(...list.map((i) => { const b = button('', '', () => { featUrl = i.url; featured(true); }); b.title = i.title; b.setAttribute('aria-label', i.title); b.setAttribute('aria-pressed', i === cur); const im = el('img'); im.src = i.image; im.alt = ''; im.loading = 'lazy'; im.referrerPolicy = 'no-referrer'; b.append(im); return b; }));
+  const strip = el('div', '', 'fstrip'); strip.append(...list.map((i) => { const b = button('', '', () => { featUrl = i.url; featured(true); }); b.title = i.title; b.setAttribute('aria-label', i.title); b.setAttribute('aria-pressed', i === cur); const im = el('img'); im.alt = ''; im.loading = 'lazy'; im.referrerPolicy = 'no-referrer'; pimg(im, i.image); b.append(im); return b; }));
   box.replaceChildren(head, chips, thumb(cur), title, el('small', `${cur.server} · ${when(cur.date)}`), strip);
 }
 function render() {
   const t = S, u = S, s = S, q = $('q').value.trim().toLowerCase();
   document.documentElement.lang = FIXED || L; $('sub').textContent = t.sub; $('q').placeholder = t.q; $('home').textContent = t.home; $('note').textContent = t.note;
-  $('upd').textContent = data.updated ? `${t.upd}: ${when(data.updated)}` : '';
+  $('upd').textContent = data.updated ? `${Date.now() - Date.parse(data.updated) > 1728e5 ? '⚠ ' : ''}${t.upd}: ${when(data.updated)}` : '';
   if (!FIXED) $('lang').options[0].textContent = t.langs;
   for (const [id, k] of [['htags', 'tags'], ['hlatest', 'latest'], ['more', 'more']]) $(id).textContent = u[k];
   $('saved').textContent = `★ ${u.saved} (${saved.length})`; $('saved').setAttribute('aria-pressed', onlySaved);
