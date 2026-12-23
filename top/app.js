@@ -50,7 +50,7 @@ function side() {
   for (const i of [...(data.fresh || data.items)].sort(SORTS.new)) { const k = i.cat >= 1 && i.cat <= 18 ? i.cat : 0; if (!groups.has(k)) groups.set(k, []); groups.get(k).push(i); }
   $('latest').replaceChildren(...[...groups].sort((a, b) => (a[0] || 99) - (b[0] || 99)).flatMap(([k, list]) => [el('h3', S.cats?.[k] || '', 'cat'), ...list.map((i) => {
     const c = el('article'); const a = link(i.url, i.title); if (i.lang) a.dataset.lang = i.lang;
-    const h = el('h4'); h.append(a); const d = el('div'); d.append(h, el('small', `${i.server} · ${when(i.date)}`)); c.append(thumb(i), d); return c;
+    const h = el('h4'); h.append(a); const d = el('div'); const s = el('small', i.server); s.append(el('span', when(i.date))); d.append(h, s); c.append(thumb(i), d); return c;
   })]));
 }
 function render() {
