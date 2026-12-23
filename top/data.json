@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T08:50:15.341Z",
+ "updated": "2026-12-23T08:51:35.651Z",
  "items": [
   {
    "platform": "peertube",
@@ -315,6 +315,18 @@
   },
   {
    "platform": "mastodon",
+   "server": "mastodon.scot",
+   "url": "https://ecoevo.social/@benlockwood/117832641912758064",
+   "date": "2026-12-22T23:50:27.000Z",
+   "title": "",
+   "text": "Dickens had it right. Christmas should be spent haunting the rich until they give up all their money just to make it stop",
+   "author": "benlockwood@ecoevo.social",
+   "image": "",
+   "lang": "en",
+   "score": 696
+  },
+  {
+   "platform": "mastodon",
    "server": "mastodon.uno",
    "url": "https://sauropods.win/@futurebird/117831842022932787",
    "date": "2026-12-22T20:27:02.000Z",
@@ -324,18 +336,6 @@
    "image": "https://cdn.masto.host/mastodonuno/cache/media_attachments/files/117/831/842/457/841/763/small/5764574a9f254d52.png",
    "lang": "en",
    "score": 696
-  },
-  {
-   "platform": "mastodon",
-   "server": "mastodon.scot",
-   "url": "https://ecoevo.social/@benlockwood/117832641912758064",
-   "date": "2026-12-22T23:50:27.000Z",
-   "title": "",
-   "text": "Dickens had it right. Christmas should be spent haunting the rich until they give up all their money just to make it stop",
-   "author": "benlockwood@ecoevo.social",
-   "image": "",
-   "lang": "en",
-   "score": 692
   },
   {
    "platform": "mastodon",
@@ -507,18 +507,6 @@
   },
   {
    "platform": "mastodon",
-   "server": "troet.cafe",
-   "url": "https://systemli.social/@anneroth/117831703717973189",
-   "date": "2026-12-22T19:51:51.000Z",
-   "title": "",
-   "text": "RE: https://troet.cafe/@ndaktuell/117830792587615621\n\nAnwält*innen: Werden nicht reingelassen.\nSecurity: Kein Zutritt für niemand!\nPolizei: Weiß von nichts.\nGericht: So geht das nicht.\nEs ändert sich: Nichts.\nRechtsstaat: Staunt.",
-   "author": "anneroth@systemli.social",
-   "image": "",
-   "lang": "de",
-   "score": 310
-  },
-  {
-   "platform": "mastodon",
    "server": "chaos.social",
    "url": "https://mastodon.social/@iskropixel/117832998055609487",
    "date": "2026-12-23T01:21:01.000Z",
@@ -528,6 +516,18 @@
    "image": "https://assets.chaos.social/cache/media_attachments/files/117/833/024/042/115/202/small/7e099669bafaed5f.png",
    "lang": "en",
    "score": 304
+  },
+  {
+   "platform": "mastodon",
+   "server": "mastodon.online",
+   "url": "https://mstdn.social/@stux/117832478207141953",
+   "date": "2026-12-22T23:08:49.000Z",
+   "title": "",
+   "text": "Created a ‘Job Board’ group on #Gram for any creative / designers / photographers to offer their services and for people looking to hire \n\nOn software like Pixelfed, Lemmy, etc just search for the URL:\n\nhttps://gram.social/groups/1041109549242370307\n\nYou can also find it on Masto",
+   "author": "stux@mstdn.social",
+   "image": "https://files.mastodon.online/cache/preview_cards/images/118/943/876/original/bae6a2791e6f13c0.jpg",
+   "lang": "en",
+   "score": 248
   },
   {
    "platform": "lemmy",
@@ -771,30 +771,6 @@
   },
   {
    "platform": "lemmy",
-   "server": "szmer.info",
-   "url": "https://infosec.pub/post/56559676",
-   "date": "2026-12-22T17:25:09.730Z",
-   "title": "ICE smashed a car window and abducted 8-year-old Barbara Nicolle. Nearly 50 days later she is still alone 400 miles away at Dilley Concentra",
-   "text": "Video Source",
-   "author": "CubitOom",
-   "image": "",
-   "lang": "",
-   "score": 73
-  },
-  {
-   "platform": "lemmy",
-   "server": "szmer.info",
-   "url": "https://infosec.pub/post/56564401",
-   "date": "2026-12-22T19:39:02.682Z",
-   "title": "Why There’s No ICE Body-Cam Footage. The agency has spent millions equipping officers with cameras. Most aren’t turning them on.",
-   "text": "When an ICE officer shot an unarmed man in the back in San Antonio earlier this month, the body camera strapped to the officer’s chest was little more than a shiny ornament. It wasn’t activated when the officer tried to make the arrest, or when the man started running away, or wh",
-   "author": "CubitOom",
-   "image": "",
-   "lang": "en",
-   "score": 26
-  },
-  {
-   "platform": "lemmy",
    "server": "jlai.lu",
    "url": "https://lemmy.zip/post/77404427",
    "date": "2026-12-23T00:20:55.749Z",
@@ -816,6 +792,30 @@
    "image": "https://asset.dr.dk/drdk/umbraco-images/oujpen2a/317.png?im=SmartCrop%2Csize%3D%281200%2C675%29",
    "lang": "",
    "score": 11
+  },
+  {
+   "platform": "lemmy",
+   "server": "feddit.dk",
+   "url": "https://feddit.dk/post/27125978",
+   "date": "2026-12-23T04:43:30.864Z",
+   "title": "Clint Eastwood er død. Han blev 96 år",
+   "text": "",
+   "author": "Tralle",
+   "image": "https://asset.dr.dk/drdk/umbraco-images/xiufzxm3/20250528-124438-a.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+   "lang": "",
+   "score": 10
+  },
+  {
+   "platform": "lemmy",
+   "server": "jlai.lu",
+   "url": "https://jlai.lu/post/47913552",
+   "date": "2026-12-22T13:38:26.974Z",
+   "title": "Un tiers des salariés (37%) ont un salaire net inférieur à celui qu'ils avaient en 2021, quand on prend on compte l'inflation",
+   "text": "",
+   "author": "Luk",
+   "image": "https://jlai.lu/pictrs/image/615f2fe7-df91-4132-9bcf-c225abf45fb4.jpeg",
+   "lang": "",
+   "score": 8
   },
   {
    "platform": "piefed",
@@ -1031,7 +1031,7 @@
    "author": "BoozeOrWater",
    "image": "",
    "lang": "en",
-   "score": 7
+   "score": 8
   },
   {
    "platform": "piefed",
@@ -1175,7 +1175,7 @@
    "author": "@ickplant@lemmy.world",
    "image": "https://media.fedia.io/d1/e1/d1e14ce8050e7eef10497a80ba6d731c75d51c4712d0705ccecdd9c0a97cc587.jpg",
    "lang": "en",
-   "score": 462
+   "score": 463
   },
   {
    "platform": "mbin",
@@ -1283,7 +1283,7 @@
    "author": "@cannedtuna@lemmy.world",
    "image": "https://media.fedia.io/25/c0/25c029bdd03c0a2ee90bc4517d78b11ef744099851cb98648fd1a3b4188fed64.jpg",
    "lang": "en",
-   "score": 378
+   "score": 379
   },
   {
    "platform": "mbin",
@@ -1295,7 +1295,7 @@
    "author": "@The_Picard_Maneuver@lemmy.world",
    "image": "https://media.fedia.io/82/4e/824ee2e28d4d7cd681e0cb12b1c59c922aa51b4a87928f2b1daa6c2e7dea5b9c.jpg",
    "lang": "en",
-   "score": 372
+   "score": 373
   },
   {
    "platform": "mbin",
@@ -1336,24 +1336,24 @@
   {
    "platform": "mbin",
    "server": "fedia.io",
-   "url": "https://fedia.io/m/technology%40lemmy.world/t/4690358",
-   "date": "2026-12-22T19:47:27.000Z",
-   "title": "Police accused of searching 96,486 Flock cameras to track a former officer who criticized them",
-   "text": "cross-posted from: https://feddit.online/c/tech@feddit.online/p/2218266/police-accused-of-searching-96486-flock-cameras-to-track-a-former-officer-who-criticize",
-   "author": "@Beep@feddit.online",
-   "image": "https://media.fedia.io/a2/ea/a2eae63f58e938c39523fdb298ce4034138396ebc2a3a17e6f6202c31077292f.png",
-   "lang": "en",
-   "score": 362
-  },
-  {
-   "platform": "mbin",
-   "server": "fedia.io",
    "url": "https://fedia.io/m/PurchaseWithPurpose%40lemmy.world/t/4689635",
    "date": "2026-12-22T16:42:38.000Z",
    "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in the largest known piracy operation in history - 2000 servers ran torrents",
    "text": "Don't tell me AI is not the theft of other people's work.\n\nSuch blatant disregard for the law should result in jail time, not a slap-on-the-wrist fine.",
    "author": "@FallenWalnut@lemmy.world",
    "image": "https://media.fedia.io/ca/4f/ca4f4db2f010e00b190faecd62f0efdda18ac3b8fefff7a0c9fcc71ebe747b67.jpg",
+   "lang": "en",
+   "score": 363
+  },
+  {
+   "platform": "mbin",
+   "server": "fedia.io",
+   "url": "https://fedia.io/m/technology%40lemmy.world/t/4690358",
+   "date": "2026-12-22T19:47:27.000Z",
+   "title": "Police accused of searching 96,486 Flock cameras to track a former officer who criticized them",
+   "text": "cross-posted from: https://feddit.online/c/tech@feddit.online/p/2218266/police-accused-of-searching-96486-flock-cameras-to-track-a-former-officer-who-criticize",
+   "author": "@Beep@feddit.online",
+   "image": "https://media.fedia.io/a2/ea/a2eae63f58e938c39523fdb298ce4034138396ebc2a3a17e6f6202c31077292f.png",
    "lang": "en",
    "score": 362
   },
@@ -1408,18 +1408,6 @@
   {
    "platform": "pixelfed",
    "server": "pixelfed.social",
-   "url": "https://pixelfed.social/p/Laszlo/1040920457453451413",
-   "date": "2026-12-22T09:26:16.000Z",
-   "title": "",
-   "text": "Spinne\n\n#nature",
-   "author": "Laszlo",
-   "image": "https://pxscdn.com/public/m/_v2/305979241479147520/2c9ee8317-a36d16/gdbwHTxxip6H/OYc20GFzH82qh2breJFVWoy3j7D4rpoyCvvSTKZv_thumb.jpg",
-   "lang": "",
-   "score": 154
-  },
-  {
-   "platform": "pixelfed",
-   "server": "pixelfed.social",
    "url": "https://pixelfed.social/p/Jess.Stetson/1041126831143954138",
    "date": "2026-12-22T23:06:19.000Z",
    "title": "",
@@ -1427,6 +1415,18 @@
    "author": "Jess.Stetson",
    "image": "https://pxscdn.com/public/m/_v2/787879165920376064/2c9ee8317-a36d16/FNfA9vAzQBFK/9g7A8k5eEIPkMVmmZvpDz4jSoxe0C5Kg2XFExN4x_thumb.jpg",
    "lang": "en",
+   "score": 155
+  },
+  {
+   "platform": "pixelfed",
+   "server": "pixelfed.social",
+   "url": "https://pixelfed.social/p/Laszlo/1040920457453451413",
+   "date": "2026-12-22T09:26:16.000Z",
+   "title": "",
+   "text": "Spinne\n\n#nature",
+   "author": "Laszlo",
+   "image": "https://pxscdn.com/public/m/_v2/305979241479147520/2c9ee8317-a36d16/gdbwHTxxip6H/OYc20GFzH82qh2breJFVWoy3j7D4rpoyCvvSTKZv_thumb.jpg",
+   "lang": "",
    "score": 154
   },
   {
@@ -1655,7 +1655,7 @@
    "author": "smhn",
    "image": "",
    "lang": "ja",
-   "score": 586
+   "score": 590
   },
   {
    "platform": "misskey",
@@ -1691,7 +1691,7 @@
    "author": "kinako_ame",
    "image": "https://media.misskeyusercontent.jp/io/thumbnail-9f8bbd61-a338-44c8-b527-a215c9d324d6.webp",
    "lang": "ja",
-   "score": 191
+   "score": 198
   },
   {
    "platform": "misskey",
@@ -2394,11 +2394,12 @@
   "fr": 28,
   "en": 60,
   "de": 60,
-  "ja": 44,
+  "ja": 43,
   "es": 13,
   "it": 11
  },
  "errors": [
-  "peertube fair.tube: The operation was aborted due to timeout"
+  "peertube fair.tube: The operation was aborted due to timeout",
+  "lemmy szmer.info: fetch failed"
  ]
 }
