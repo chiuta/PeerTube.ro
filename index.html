@@ -2,7 +2,7 @@
 <html lang="ro">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' 'sha256-lFBMrQIBTAbx2yJO15JqgIcSF1SgbyUZIKih0RyiAJo=' 'sha256-Cz4vLXJX1WGta4epiZWze0GC6nSeXrQUPV6CMYi/Zsc=' 'sha256-WhOSAgHlsmpvrz8wgH2Q7CAFlyc4JK1871nBCVl5s8g=' 'sha256-IfPiH2oKj2dGcGQ4BkA/mYmPWaMnX+MTqToquOW0rUU='; style-src 'self' 'sha256-zuki0sC87y5jddUaCPKXEGKyXiGuJy+XNOy2brcZumM='; img-src https: data: blob:; connect-src 'self' https:; manifest-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' 'sha256-lFBMrQIBTAbx2yJO15JqgIcSF1SgbyUZIKih0RyiAJo=' 'sha256-Cz4vLXJX1WGta4epiZWze0GC6nSeXrQUPV6CMYi/Zsc=' 'sha256-WhOSAgHlsmpvrz8wgH2Q7CAFlyc4JK1871nBCVl5s8g=' 'sha256-jp3903/KoHomifaO/AN5jLNt+IxO2vzWpyzcs24NoWQ='; style-src 'self' 'sha256-zuki0sC87y5jddUaCPKXEGKyXiGuJy+XNOy2brcZumM='; img-src https: data: blob:; connect-src 'self' https:; manifest-src 'self'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PeerTube.ro — video liber, federat, fără reclame</title>
@@ -472,9 +472,16 @@ details.lang ul{max-height:70vh;overflow-y:auto;column-count:1}
   function dur(s){s=N(s);var h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60,p=function(n){return String(n).padStart(2,"0")};return h?h+":"+p(m)+":"+p(x):m+":"+p(x)}
   function NORM(v){
     v=obj(v);if(!v)return null;var url=U(v.url);if(!url)return null;
-    return {url:url,title:S(v.title,200),thumb:U(v.thumb,true),duration:N(v.duration),channel:S(v.channel,80),host:HOST(v.host),views:N(v.views),
+    return {url:url,title:S(v.title,200),thumb:U(v.thumb,true),duration:N(v.duration),channel:S(v.channel,80),host:HOST(v.host),views:N(v.views),likes:N(v.likes),
       publishedAt:ISO(v.publishedAt),tags:tagsOf(v.tags),platform:"",text:"",author:{name:"",acct:""}};
   }
+  var WHY={ro:["Scor","după dată"],en:["Score","by date"],fr:["Score","par date"],it:["Punteggio","per data"],es:["Puntuación","por fecha"],pt:["Pontuação","por data"],de:["Punktzahl","nach Datum"],hu:["Pontszám","dátum szerint"],uk:["Бали","за датою"],tr:["Puan","tarihe göre"],crh:["Puan","tarihke köre"],ru:["Баллы","по дате"],sr:["Бодови","по датуму"],sk:["Skóre","podľa dátumu"],bg:["Точки","по дата"],hr:["Bodovi","po datumu"],el:["Βαθμολογία","κατά ημερομηνία"],yi:["פּונקטן","לויט דאַטע"],cs:["Skóre","podle data"],pl:["Punkty","według daty"],hy:["Միավոր","ըստ ամսաթվի"],rue:["Бали","подля датума"],sq:["Pikët","sipas datës"],mk:["Поени","по датум"],rmy:["Punktură","pala data"],eo:["Poentaro","laŭ dato"],la:["Puncta","secundum diem"]};
+  function why(v){
+    var w=WHY[I.lang()]||WHY.en;
+    if(v.by==="new")return "🕒 #"+v.pos+" · "+w[1]+" · ≤4/📺";
+    return "⭐ #"+v.pos+" · "+w[0]+" "+num(v.views+25*v.likes)+" = "+num(v.views)+" 👁 + 25 × "+num(v.likes)+" 👍 · ≤3/📺";
+  }
+  function RANK(a,by){a.forEach(function(x,i){x.pos=i+1;x.by=by});return a}
   function MK(v){
     var a=link(v.url,"vcard");a.setAttribute("aria-label",v.title||v.url);
     var th=el("div","vthumb");
@@ -485,6 +492,7 @@ details.lang ul{max-height:70vh;overflow-y:auto;column-count:1}
     b.appendChild(el("span","vmeta",[v.channel,v.host].filter(Boolean).join(" · ")));
     b.appendChild(el("span","vmeta",num(v.views)+" "+t("views")+(ago(v.publishedAt)?" · "+ago(v.publishedAt):"")));
     if(v.tags.length)b.appendChild(el("span","vmeta vtags",v.tags.slice(0,3).map(function(g){return "#"+g}).join(" ")));
+    if(v.by)b.appendChild(el("span","vmeta vwhy",why(v)));
     a.appendChild(b);return a;
   }
   function VID(){return el("span")}
@@ -547,7 +555,7 @@ details.lang ul{max-height:70vh;overflow-y:auto;column-count:1}
     d=obj(d);if(!d)return null;
     return {generatedAt:ISO(d.generatedAt),popularDays:N(d.popularDays),tags:d.tags,
       instances:arr(d.instances,300).map(obj).filter(Boolean),
-      newest:arr(d.newest,300).map(NORM).filter(Boolean),popular:arr(d.popular,300).map(NORM).filter(Boolean),videos:arr(d.videos,60).map(NORM).filter(Boolean)};
+      newest:RANK(arr(d.newest,300).map(NORM).filter(Boolean),"new"),popular:RANK(arr(d.popular,300).map(NORM).filter(Boolean),"pop"),videos:arr(d.videos,60).map(NORM).filter(Boolean)};
   }
   function render(){
     var d=st.data||{instances:[],newest:[],popular:[],videos:[],tags:[]};
