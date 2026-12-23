@@ -1,11 +1,13 @@
 // Run by the scheduled workflow: node scripts/update.mjs  → writes data.json at the repo root.
 import { writeFile, readFile, rename } from 'node:fs/promises';
-import { collect } from '../feed.mjs';
+import { collect, familyFriendly, goodQuality } from '../feed.mjs';
 
 const file = new URL('../data.json', import.meta.url);
 const tmp = new URL('../data.json.tmp', import.meta.url);
 let prev = null;
 try { prev = JSON.parse(await readFile(file, 'utf8')); } catch {}
+// items kept from an earlier run must pass today's filter too
+for (const k of ['newest', 'popular', 'videos']) if (Array.isArray(prev?.[k])) prev[k] = prev[k].filter((v) => familyFriendly(v) && goodQuality(v));
 
 let data;
 try {

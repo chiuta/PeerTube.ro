@@ -31,8 +31,6 @@ button{cursor:pointer}button:hover{border-color:var(--accent)}button[aria-presse
 .act{display:flex;justify-content:space-between;gap:.5rem;align-items:center;flex-wrap:wrap;font-size:.88rem;margin:.5rem 0}.save{font-size:.8rem;padding:.2rem .7rem}
 details{font-size:.85rem;color:var(--muted)}summary{cursor:pointer}.why{display:block;margin-top:.3rem}.empty{grid-column:1/-1;text-align:center}
 #more{display:block;margin:1.4rem auto}
-dialog{width:min(960px,96vw);border:0;border-radius:16px;background:var(--card);color:var(--text);padding:1rem}dialog::backdrop{background:#000c}
-dialog h2{margin:0 0 .6rem;font-size:1.05rem}#frame iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:10px;background:#000}dialog p{display:flex;justify-content:space-between;align-items:center;margin:.6rem 0 0;gap:1rem}
 footer{text-align:center;padding:2rem 0;border-top:1px solid var(--line);margin-top:2rem}
 @media(max-width:820px){.layout{grid-template-columns:minmax(0,1fr)}aside{order:2}#feed.list article{grid-template-columns:minmax(0,1fr)}.tools{position:static}#langnav{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start}}
 @media(prefers-reduced-motion:reduce){.thumb img{transition:none}}

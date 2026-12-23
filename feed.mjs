@@ -281,6 +281,26 @@ export function trustedHosts(items, getHost, getRo) {
 }
 
 
+// ---------- family-friendly and quality filter (shared by the portal and the Top) ----------
+const plain = (s) => String(s ?? '').normalize('NFKD').replace(/\p{M}+/gu, '').toLowerCase();
+const UNFIT = new RegExp('(?<![\\p{L}\\p{N}])(?:' + [
+  // adult
+  'nsfw', 'porn\\p{L}*', 'xxx', 'hentai', 'nud[ei]', 'nudes', 'nudity', 'nuditate', 'sex', 'sexe', 'sexo', 'sexy', 'sexual\\p{L}*', 'erotic\\p{L}*', 'onlyfans', 'lewd', 'fetish', 'escort\\p{L}*', 'порно\\p{L}*', 'секс\\p{L}*', 'hazbin', 'helluva',
+  // violence, profanity, drugs, gambling
+  'gore', 'behead\\p{L}*', 'decapit\\p{L}*', 'public execution', 'إعدام', 'اعدام', 'مقتل', 'massacre\\p{L}*', 'masacru\\p{L}*', 'tortur\\p{L}*', 'murder\\p{L}*', 'rape', 'viol', 'violat\\p{L}', 'suicid\\p{L}*', 'accident(?:e|s|ul|ului)?', 'blesses par', 'fuck\\p{L}*', 'shit', 'bitch', 'pula', 'muie', 'futu\\p{L}*',
+  'cocaine', 'heroin\\p{L}?', 'cannabis', 'marijuana', 'casino\\p{L}*', 'cazino\\p{L}*', 'betting', 'pariuri', 'jackpot',
+  // medical misinformation and conspiracy theories
+  'ivermectin\\p{L}*', 'antivax\\p{L}*', 'plandemi\\p{L}*', 'chemtrail\\p{L}*', 'flat ?earth', 'qanon', 'meryl nass', 'glidden', 'coldwell', '(?:adevar\\p{L}*|ascuns\\p{L}*)[^.]{0,40}(?:vaccin|chimioterap|cancer)\\p{L}*', 'vaccin\\p{L}*[^.]{0,40}(?:mercur|formaldehid|autism)\\p{L}*', 'chimioterapi\\p{L}*', 'cancerul nu\\b',
+  // unauthorised re-uploads
+  'dublat\\p{L}*', 'film (?:nou|complet|intreg)', 'full movie', 'pelicula completa', 'ქართულად', 'torrent', 'crack(?:ed)?', 'keygen',
+].join('|') + ')(?![\\p{L}\\p{N}])', 'u');
+const BAD_CHANNELS = /^(nicolae ?fericitu|shining light studios|portalul timpului.*)$/;
+const RAW_NAME = /^(?:vid|video|video-output|img|pxl|mov|dsc|wa)[-_ ]?[\w-]*\d{4,}|\.(?:ts|mp4|mov|mkv|avi|webm)$|\bpage ?\d+$/i;
+export const familyFriendly = ({ title = '', desc = '', tags = [], channel = '' }) =>
+  !UNFIT.test(plain(`${title}. ${desc}. ${tags.join(' ')}. ${channel}`).normalize('NFC')) && !BAD_CHANNELS.test(plain(channel).trim());
+// at least a minute long, a real title (not a camera file name)
+export const goodQuality = ({ title = '', duration = 0 }) => duration >= 60 && title.trim().length >= 8 && !RAW_NAME.test(title.trim());
+
 export const CONFIG = {
   lang: 'ro',
   sepia: 'https://sepiasearch.org',            // public search index across PeerTube instances
@@ -350,7 +370,7 @@ const okVideo = (v) => v && typeof v === 'object' && !v.isLive && !v.nsfw && !v.
   && (v.privacy?.id === undefined || v.privacy.id === 1) && (v.state?.id === undefined || v.state.id === 1);
 
 function mapVideos(j, queriedHost, declared) {
-  return arr(j?.data).filter(okVideo).map((v) => normVideo(v, queriedHost)).filter(Boolean).map((v) => (declared ? { ...v, declared: true } : v));
+  return arr(j?.data).filter(okVideo).map((v) => normVideo(v, queriedHost)).filter((v) => v && familyFriendly(v) && goodQuality(v)).map((v) => (declared ? { ...v, declared: true } : v));
 }
 
 async function sepia(params, start = 0) {
