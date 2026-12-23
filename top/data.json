@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:06:24.342Z",
+ "updated": "2026-12-23T09:14:53.133Z",
  "items": [
   {
    "platform": "peertube",
@@ -11,7 +11,11 @@
    "author": "INGV Catania",
    "image": "https://garr.tv/lazy-static/thumbnails/2a60509d-f68b-4d3d-97f3-a1563c332162.jpg",
    "lang": "zxx",
-   "score": 100015
+   "score": 100015,
+   "views": 103344,
+   "likes": 3,
+   "rank": 1,
+   "window": 14
   },
   {
    "platform": "peertube",
@@ -23,7 +27,11 @@
    "author": "INGV Catania",
    "image": "https://garr.tv/lazy-static/thumbnails/225b79ab-1b84-4cd5-a65c-4dc22b5d0fb7.jpg",
    "lang": "zxx",
-   "score": 100010
+   "score": 100010,
+   "views": 203371,
+   "likes": 2,
+   "rank": 2,
+   "window": 14
   },
   {
    "platform": "peertube",
@@ -35,7 +43,11 @@
    "author": "Jurnal FM",
    "image": "https://stream.jurnalfm.md/static/thumbnails/d3258a43-e2a0-4b69-b0bc-3fdec8a9ca59.jpg",
    "lang": "ro",
-   "score": 100005
+   "score": 100005,
+   "views": 166289,
+   "likes": 1,
+   "rank": 3,
+   "window": 14
   },
   {
    "platform": "peertube",
@@ -47,7 +59,11 @@
    "author": "live",
    "image": "https://v0.trm.md/lazy-static/thumbnails/140024fe-f23b-4c6e-b724-07983d476141.webp",
    "lang": "ro",
-   "score": 100005
+   "score": 100005,
+   "views": 373473,
+   "likes": 1,
+   "rank": 4,
+   "window": 14
   },
   {
    "platform": "peertube",
@@ -59,19 +75,27 @@
    "author": "live",
    "image": "https://v0.trm.md/lazy-static/thumbnails/a286cb29-4582-4b98-b26b-6b942abe1b19.webp",
    "lang": "ro",
-   "score": 76785
+   "score": 76785,
+   "views": 76785,
+   "likes": 0,
+   "rank": 5,
+   "window": 14
   },
   {
    "platform": "peertube",
    "server": "garr.tv",
    "url": "https://garr.tv/videos/watch/683360e8-c738-4527-a22b-d1e01c3d522b",
-   "date": "2026-12-23T09:01:36.972Z",
+   "date": "2026-12-23T09:12:44.102Z",
    "title": "Acqua Alta Oceanografic Tower - UnderWater CAM -6 mt.",
    "text": "",
    "author": "AAOT - CNR-ISMAR - Channel 1",
    "image": "https://garr.tv/lazy-static/thumbnails/aef22918-bb64-48eb-955b-54e3b73afa86.jpg",
    "lang": "zxx",
-   "score": 46099
+   "score": 46099,
+   "views": 46089,
+   "likes": 2,
+   "rank": 6,
+   "window": 14
   },
   {
    "platform": "peertube",
@@ -83,7 +107,11 @@
    "author": "AssortedTrance, Techno & Acid",
    "image": "https://v.basspistol.org/lazy-static/thumbnails/c4049fa5-cbd1-4aa3-9ebf-287275d108d0.jpg",
    "lang": "en",
-   "score": 14217
+   "score": 14217,
+   "views": 13867,
+   "likes": 70,
+   "rank": 7,
+   "window": 14
   },
   {
    "platform": "peertube",
@@ -95,7 +123,11 @@
    "author": "New Ellijay TV",
    "image": "https://vod.newellijay.tv/lazy-static/thumbnails/7e7de774-689c-4367-aced-9f9fcce5777e.jpg",
    "lang": "",
-   "score": 8142
+   "score": 8142,
+   "views": 8097,
+   "likes": 9,
+   "rank": 8,
+   "window": 14
   },
   {
    "platform": "peertube",
@@ -107,7 +139,11 @@
    "author": "funfacts.de",
    "image": "",
    "lang": "de",
-   "score": 5403
+   "score": 5403,
+   "views": 4628,
+   "likes": 155,
+   "rank": 9,
+   "window": 14
   },
   {
    "platform": "peertube",
@@ -119,7 +155,11 @@
    "author": "blast, le souffle de l’info",
    "image": "https://video.blast-info.fr/lazy-static/thumbnails/369c180a-d4fb-45b6-8f18-f6944e7db742.jpg",
    "lang": "fr",
-   "score": 4565
+   "score": 4579,
+   "views": 4484,
+   "likes": 19,
+   "rank": 10,
+   "window": 14
   },
   {
    "platform": "peertube",
@@ -131,7 +171,11 @@
    "author": "blast, le souffle de l’info",
    "image": "https://video.blast-info.fr/lazy-static/thumbnails/9550e7a0-5b12-40bb-aef8-24c7c32336f1.jpg",
    "lang": "fr",
-   "score": 4340
+   "score": 4344,
+   "views": 4254,
+   "likes": 18,
+   "rank": 11,
+   "window": 14
   },
   {
    "platform": "peertube",
@@ -143,7 +187,11 @@
    "author": "funfacts.de",
    "image": "",
    "lang": "de",
-   "score": 3748
+   "score": 3748,
+   "views": 3163,
+   "likes": 117,
+   "rank": 12,
+   "window": 14
   },
   {
    "platform": "peertube",
@@ -155,7 +203,11 @@
    "author": "The Linux Experiment",
    "image": "https://tilvids.com/lazy-static/thumbnails/91176178-bc42-4816-ac5a-e5a0c556aa08.jpg",
    "lang": "en",
-   "score": 1474
+   "score": 1474,
+   "views": 1004,
+   "likes": 94,
+   "rank": 13,
+   "window": 14
   },
   {
    "platform": "peertube",
@@ -167,19 +219,27 @@
    "author": "Main azbyka channel",
    "image": "https://tube.azbyka.ru/lazy-static/thumbnails/a71a119b-78ef-485e-8751-0bb5a5ad67e5.jpg",
    "lang": "ru",
-   "score": 1393
+   "score": 1458,
+   "views": 1458,
+   "likes": 0,
+   "rank": 14,
+   "window": 14
   },
   {
    "platform": "peertube",
-   "server": "bideoak.argia.eus",
-   "url": "https://bideoak.argia.eus/videos/watch/692a3489-0560-4ad7-9d23-ed8ea142bb3f",
-   "date": "2026-12-22T10:36:42.176Z",
-   "title": "Maialen Lujanbio:  “Hau ez da karrera pertsonala, baizik eta kontu soziolinguistiko eta kulturala”.",
-   "text": "Nafarroako Arenako (Iruñea) atetik laugarren txapela buruan atera zenetik 24 ordu ere pasatu ez direnean, “zurrunbiloa” darabil ahotan Maialen Lujanbio Zugastik (Hernani, Gipuzkoa, 1976). Finala oraindik aztertu gabe, irabazi izanaren poza, txapel...",
-   "author": "ARGIA.eus",
-   "image": "https://bideoak.argia.eus/lazy-static/thumbnails/8074ffb2-d7b9-4020-907f-f9c13ffee6f6.jpg",
-   "lang": "eu",
-   "score": 1255
+   "server": "meyon.com.ye",
+   "url": "https://meyon.com.ye/videos/watch/fd313c74-dd19-4993-8a1e-b2dd3fde5ced",
+   "date": "2026-12-15T20:26:59.397Z",
+   "title": "الحلقة الثالثة عشر من المسلسل الايراني الاخطبوط",
+   "text": "",
+   "author": "قناة الأسرة كل الأسرة",
+   "image": "https://meyon.com.ye/lazy-static/thumbnails/f6c28689-0f08-4402-848f-81fac9ffca4b.jpg",
+   "lang": "ar",
+   "score": 976,
+   "views": 971,
+   "likes": 1,
+   "rank": 15,
+   "window": 14
   },
   {
    "platform": "peertube",
@@ -191,7 +251,11 @@
    "author": "Marc-Uwe Kling",
    "image": "",
    "lang": "de",
-   "score": 968
+   "score": 968,
+   "views": 898,
+   "likes": 14,
+   "rank": 16,
+   "window": 14
   },
   {
    "platform": "peertube",
@@ -203,7 +267,11 @@
    "author": "The Linux Experiment",
    "image": "https://tilvids.com/lazy-static/thumbnails/9a5894a9-fe9b-492a-9884-ba98c04393af.jpg",
    "lang": "en",
-   "score": 805
+   "score": 805,
+   "views": 530,
+   "likes": 55,
+   "rank": 17,
+   "window": 14
   },
   {
    "platform": "peertube",
@@ -215,7 +283,11 @@
    "author": "Jolla",
    "image": "https://friprogramvarusyndikatet.tv/lazy-static/thumbnails/51209e54-7d41-46da-8683-038950a20d51.png",
    "lang": "en",
-   "score": 725
+   "score": 725,
+   "views": 650,
+   "likes": 15,
+   "rank": 18,
+   "window": 14
   },
   {
    "platform": "peertube",
@@ -227,19 +299,11 @@
    "author": "Se Mexa",
    "image": "",
    "lang": "pt",
-   "score": 693
-  },
-  {
-   "platform": "peertube",
-   "server": "bideoak.argia.eus",
-   "url": "https://bideoak.argia.eus/videos/watch/f87f65d6-5ca5-432e-adb9-2b353e119d33",
-   "date": "2026-12-09T11:53:29.827Z",
-   "title": "Andoni Egaña: “Egoerak beste aldean jartzeak ematen dit sakontasun historikoa”",
-   "text": "Turista saldoa egon ohi den lekuan, herriko jendea baino ez dago Argiñano jatetxean, Zarauzko malekoian, udazken berantiarreko astearte goiz batez. Hantxe zitatu gaitu Andoni Egañak (Zarautz, Gipuzkoa, 1961). Egunak argitu aurretik jaiki da astebu...",
-   "author": "ARGIA.eus",
-   "image": "https://bideoak.argia.eus/lazy-static/thumbnails/ecd94205-8bfa-4df7-b699-f7d5939292e8.jpg",
-   "lang": "eu",
-   "score": 605
+   "score": 693,
+   "views": 423,
+   "likes": 54,
+   "rank": 19,
+   "window": 14
   },
   {
    "platform": "peertube",
@@ -251,7 +315,11 @@
    "author": "heise_ct_videos",
    "image": "",
    "lang": "de",
-   "score": 480
+   "score": 480,
+   "views": 330,
+   "likes": 30,
+   "rank": 20,
+   "window": 14
   },
   {
    "platform": "peertube",
@@ -263,7 +331,11 @@
    "author": "Το Νήμα",
    "image": "https://video.omniatv.com/lazy-static/thumbnails/2b5ee7a8-ec6a-406b-abfc-634b04aa4c11.png",
    "lang": "el",
-   "score": 429
+   "score": 429,
+   "views": 424,
+   "likes": 1,
+   "rank": 21,
+   "window": 14
   },
   {
    "platform": "peertube",
@@ -275,7 +347,11 @@
    "author": "Universitätsrechenzentrum",
    "image": "https://grypstube.uni-greifswald.de/lazy-static/thumbnails/acf50c98-2505-469c-a6a2-196d93041082.jpg",
    "lang": "",
-   "score": 415
+   "score": 415,
+   "views": 410,
+   "likes": 1,
+   "rank": 22,
+   "window": 14
   },
   {
    "platform": "peertube",
@@ -287,7 +363,11 @@
    "author": "c’t 3003",
    "image": "",
    "lang": "de",
-   "score": 412
+   "score": 412,
+   "views": 292,
+   "likes": 24,
+   "rank": 23,
+   "window": 14
   },
   {
    "platform": "peertube",
@@ -299,7 +379,11 @@
    "author": "templatemaker instructions",
    "image": "",
    "lang": "en",
-   "score": 409
+   "score": 409,
+   "views": 409,
+   "likes": 0,
+   "rank": 24,
+   "window": 14
   },
   {
    "platform": "peertube",
@@ -311,7 +395,11 @@
    "author": "c’t 3003",
    "image": "",
    "lang": "de",
-   "score": 388
+   "score": 388,
+   "views": 308,
+   "likes": 16,
+   "rank": 25,
+   "window": 14
   },
   {
    "platform": "peertube",
@@ -323,7 +411,11 @@
    "author": "Jolla",
    "image": "https://friprogramvarusyndikatet.tv/lazy-static/thumbnails/8487ba43-c2f1-489f-b427-07185c94f123.jpg",
    "lang": "en",
-   "score": 386
+   "score": 387,
+   "views": 357,
+   "likes": 6,
+   "rank": 26,
+   "window": 14
   },
   {
    "platform": "peertube",
@@ -335,7 +427,11 @@
    "author": "برنامج الحاصل - Alhasil",
    "image": "https://meyon.com.ye/lazy-static/thumbnails/8ac2464c-994c-417d-a854-60d44b61adc8.jpg",
    "lang": "ar",
-   "score": 385
+   "score": 385,
+   "views": 375,
+   "likes": 2,
+   "rank": 27,
+   "window": 14
   },
   {
    "platform": "peertube",
@@ -347,7 +443,11 @@
    "author": "ethique_et_tac",
    "image": "https://indymotion.fr/lazy-static/thumbnails/de147417-eb88-44b0-b4de-bbe623afc1b9.jpg",
    "lang": "fr",
-   "score": 354
+   "score": 354,
+   "views": 324,
+   "likes": 6,
+   "rank": 28,
+   "window": 14
   },
   {
    "platform": "peertube",
@@ -359,7 +459,11 @@
    "author": "Lety Does Stuff 🔕",
    "image": "https://peertube.doesstuff.social/lazy-static/thumbnails/c10bd031-b280-4950-9534-58dbfd5286a8.jpg",
    "lang": "en",
-   "score": 335
+   "score": 335,
+   "views": 270,
+   "likes": 13,
+   "rank": 29,
+   "window": 14
   },
   {
    "platform": "peertube",
@@ -371,7 +475,11 @@
    "author": "Krobot Instagram",
    "image": "https://koreus.tv/lazy-static/thumbnails/7838c34e-37e7-425b-a14f-ccbe277d559f.jpg",
    "lang": "fr",
-   "score": 325
+   "score": 325,
+   "views": 325,
+   "likes": 0,
+   "rank": 30,
+   "window": 14
   },
   {
    "platform": "peertube",
@@ -383,7 +491,11 @@
    "author": "Radio Corax",
    "image": "https://lokalmedial.de/lazy-static/thumbnails/7afa6a4f-46c8-497a-a506-753c6a70541e.png",
    "lang": "de",
-   "score": 322
+   "score": 322,
+   "views": 312,
+   "likes": 2,
+   "rank": 31,
+   "window": 14
   },
   {
    "platform": "peertube",
@@ -395,7 +507,11 @@
    "author": "Free Software Foundation channel",
    "image": "https://framatube.org/lazy-static/thumbnails/4826c956-d63d-4e71-b238-5146505f21f8.jpg",
    "lang": "en",
-   "score": 314
+   "score": 314,
+   "views": 259,
+   "likes": 11,
+   "rank": 32,
+   "window": 14
   },
   {
    "platform": "peertube",
@@ -407,7 +523,11 @@
    "author": "Main azbyka channel",
    "image": "https://tube.azbyka.ru/lazy-static/thumbnails/0087c1cd-e9bc-4323-befe-1a353e2f363e.jpg",
    "lang": "ru",
-   "score": 296
+   "score": 297,
+   "views": 297,
+   "likes": 0,
+   "rank": 33,
+   "window": 14
   },
   {
    "platform": "peertube",
@@ -419,7 +539,11 @@
    "author": "Lety Does Stuff 🔕",
    "image": "https://peertube.doesstuff.social/lazy-static/thumbnails/717cb1f9-a027-4e8d-9568-bba8dc258657.jpg",
    "lang": "en",
-   "score": 274
+   "score": 274,
+   "views": 194,
+   "likes": 16,
+   "rank": 34,
+   "window": 14
   },
   {
    "platform": "peertube",
@@ -431,7 +555,11 @@
    "author": "مؤسسة الإمام الهادي الثقافية",
    "image": "https://meyon.com.ye/lazy-static/thumbnails/c7747cd4-47a1-470c-96c9-23a8b1580d0e.jpg",
    "lang": "ar",
-   "score": 273
+   "score": 273,
+   "views": 268,
+   "likes": 1,
+   "rank": 35,
+   "window": 14
   },
   {
    "platform": "peertube",
@@ -443,7 +571,11 @@
    "author": "Alemdoretratobrasil-2",
    "image": "",
    "lang": "pl",
-   "score": 265
+   "score": 265,
+   "views": 180,
+   "likes": 17,
+   "rank": 36,
+   "window": 14
   },
   {
    "platform": "peertube",
@@ -455,7 +587,11 @@
    "author": "REDGATE TV",
    "image": "https://peertube.redgate.tv/lazy-static/thumbnails/0b3561dc-a00c-4b8f-91b3-d86bf91a6d09.jpg",
    "lang": "",
-   "score": 257
+   "score": 257,
+   "views": 257,
+   "likes": 0,
+   "rank": 37,
+   "window": 14
   },
   {
    "platform": "peertube",
@@ -467,7 +603,11 @@
    "author": "Techlore",
    "image": "",
    "lang": "en",
-   "score": 253
+   "score": 253,
+   "views": 188,
+   "likes": 13,
+   "rank": 38,
+   "window": 14
   },
   {
    "platform": "peertube",
@@ -479,7 +619,11 @@
    "author": "Krobot Reddit",
    "image": "https://koreus.tv/lazy-static/thumbnails/0ef72386-525b-4e74-b21c-502188ca9de0.jpg",
    "lang": "",
-   "score": 253
+   "score": 253,
+   "views": 253,
+   "likes": 0,
+   "rank": 39,
+   "window": 14
   },
   {
    "platform": "peertube",
@@ -491,7 +635,11 @@
    "author": "The Morpheus",
    "image": "https://tube.the-morpheus.de/lazy-static/thumbnails/2467b854-4f9f-4bd4-9844-6645cabed970.jpg",
    "lang": "de",
-   "score": 253
+   "score": 253,
+   "views": 163,
+   "likes": 18,
+   "rank": 40,
+   "window": 14
   },
   {
    "platform": "peertube",
@@ -503,7 +651,11 @@
    "author": "Krobot Instagram",
    "image": "https://koreus.tv/lazy-static/thumbnails/9b59ace4-33f3-4c61-a550-6cb6a9690142.jpg",
    "lang": "fr",
-   "score": 251
+   "score": 251,
+   "views": 251,
+   "likes": 0,
+   "rank": 41,
+   "window": 14
   },
   {
    "platform": "peertube",
@@ -515,7 +667,11 @@
    "author": "Tonnybernardo65",
    "image": "",
    "lang": "pt",
-   "score": 251
+   "score": 251,
+   "views": 176,
+   "likes": 15,
+   "rank": 42,
+   "window": 14
   },
   {
    "platform": "peertube",
@@ -527,7 +683,11 @@
    "author": "Main moulin_gwendal channel",
    "image": "https://tube-action-educative.apps.education.fr/lazy-static/thumbnails/2a121b6a-0392-4318-849c-9cae19f8b938.jpg",
    "lang": "",
-   "score": 246
+   "score": 246,
+   "views": 246,
+   "likes": 0,
+   "rank": 43,
+   "window": 14
   },
   {
    "platform": "peertube",
@@ -539,7 +699,11 @@
    "author": "elucid_media",
    "image": "https://indymotion.fr/lazy-static/thumbnails/ef5f8d62-2839-45b3-87d7-b422bf2348fc.webp",
    "lang": "fr",
-   "score": 240
+   "score": 240,
+   "views": 210,
+   "likes": 6,
+   "rank": 44,
+   "window": 14
   },
   {
    "platform": "peertube",
@@ -551,7 +715,11 @@
    "author": "The Morpheus",
    "image": "https://tube.the-morpheus.de/lazy-static/thumbnails/8969c871-a6f5-436f-a50b-d09112d2c4c4.jpg",
    "lang": "de",
-   "score": 240
+   "score": 240,
+   "views": 150,
+   "likes": 18,
+   "rank": 45,
+   "window": 14
   },
   {
    "platform": "peertube",
@@ -563,7 +731,11 @@
    "author": "Digital Indipendence Day",
    "image": "https://peertube.uno/lazy-static/thumbnails/5079d426-f086-460a-9bbf-5b334d235cf4.jpg",
    "lang": "it",
-   "score": 236
+   "score": 238,
+   "views": 183,
+   "likes": 11,
+   "rank": 46,
+   "window": 14
   },
   {
    "platform": "peertube",
@@ -575,25 +747,45 @@
    "author": "Crime Time Leipzig",
    "image": "",
    "lang": "de",
-   "score": 234
+   "score": 234,
+   "views": 229,
+   "likes": 1,
+   "rank": 47,
+   "window": 14
+  },
+  {
+   "platform": "peertube",
+   "server": "video.qlub.social",
+   "url": "https://video.qlub.social/videos/watch/6094c794-b6f5-4abd-bce6-00ea38d79a20",
+   "date": "2026-12-22T18:18:33.765Z",
+   "title": "Bon Pasteur chante Noël 2026",
+   "text": "Les enfants de l’école Bon-Pasteur de Grande-Rivière nous plongent dans l’ambiance des Fêtes avec des chansons de Noël et une danse en ligne réunissant tous les élèves!",
+   "author": "TVRP",
+   "image": "https://video.qlub.social/lazy-static/thumbnails/3e5e31ed-1cfe-4332-b37c-a1210741d1f6.jpg",
+   "lang": "fr",
+   "score": 232,
+   "views": 232,
+   "likes": 0,
+   "rank": 48,
+   "window": 14
   }
  ],
  "languages": {
-  "ro": 14,
+  "ro": 16,
   "en": 60,
   "fi": 1,
   "de": 60,
   "fr": 60,
-  "ru": 38,
+  "ru": 47,
   "nl": 60,
-  "eu": 26,
+  "ar": 31,
   "it": 60,
   "el": 6,
   "pt": 60,
-  "ar": 13,
   "nn": 10,
-  "pl": 26,
+  "pl": 28,
   "es": 60,
+  "eu": 24,
   "cs": 10,
   "ko": 5,
   "zh": 13,
@@ -602,15 +794,16 @@
   "eo": 1,
   "ja": 18,
   "hi": 1,
+  "uk": 2,
   "bg": 1,
   "sl": 1,
   "fa": 6,
+  "hr": 1,
   "af": 1,
   "sk": 1,
   "ka": 1,
+  "ca": 3,
   "tr": 5,
-  "uk": 1,
-  "ca": 1,
   "sw": 1,
   "ta": 1,
   "lt": 8,
@@ -630,34 +823,33 @@
   "fsl": 2,
   "gl": 1,
   "sn": 1,
-  "sq": 1,
   "su": 1,
   "he": 4,
   "br": 2,
-  "hr": 1,
-  "bn": 2
+  "bn": 2,
+  "th": 1
  },
- "instances": 1485,
+ "instances": 1585,
  "errors": [
-  "tube.tchncs.de: The operation was aborted due to timeout",
   "peertube.ichigo.everydayimshuflin.com: fetch failed",
-  "toobnix.org: The operation was aborted due to timeout",
   "peertube.tweb.tv: fetch failed",
   "videos.cloudron.io: 502 https://videos.cloudron.io/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
-  "video.triplea.fr: fetch failed",
+  "bideoak.argia.eus: 429 https://bideoak.argia.eus/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
+  "fair.tube: The operation was aborted due to timeout",
+  "tube.hoga.fr: The operation was aborted due to timeout",
   "peertube.s2s.video: The operation was aborted due to timeout",
-  "peertube.luckow.org: fetch failed",
-  "videos.shmalls.pw: 502 https://videos.shmalls.pw/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
-  "twctube.twc-zone.eu: fetch failed",
-  "tube.nogafa.org: The operation was aborted due to timeout",
-  "rankett.net: The operation was aborted due to timeout",
-  "veedeo.org: 502 https://veedeo.org/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
   "peertube.kyriog.eu: fetch failed",
+  "veedeo.org: 502 https://veedeo.org/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
+  "peertube.luckow.org: The operation was aborted due to timeout",
   "vid.kinuseka.us: 502 https://vid.kinuseka.us/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
-  "video.asgardius.company: The operation was aborted due to timeout",
-  "tube.fediverse.at: The operation was aborted due to timeout",
+  "tv.gravitons.org: 403 https://tv.gravitons.org/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
   "tv.arns.lt: 404 https://tv.arns.lt/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
-  "pastafriday.club: The operation was aborted due to timeout",
-  "tube.croustifed.net: fetch failed"
+  "twctube.twc-zone.eu: The operation was aborted due to timeout",
+  "tube.nogafa.org: The operation was aborted due to timeout",
+  "mytube.cooltux.net: 503 https://mytube.cooltux.net/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
+  "tube.croustifed.net: 503 https://tube.croustifed.net/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
+  "videos.ahp-numerique.fr: 502 https://videos.ahp-numerique.fr/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
+  "media.mwit.ac.th: 403 https://media.mwit.ac.th/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
+  "pastafriday.club: The operation was aborted due to timeout"
  ]
 }

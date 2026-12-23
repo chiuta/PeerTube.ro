@@ -20,6 +20,14 @@ let L = FIXED ? (T[FIXED] ? FIXED : 'en') : /^ro/i.test(navigator.language) ? 'r
 const el = (tag, txt, cls) => { const e = document.createElement(tag); if (txt) e.textContent = txt; if (cls) e.className = cls; return e; };
 const link = (url, node) => { const a = el('a'); a.href = url; a.rel = 'noopener noreferrer'; a.target = '_blank'; a.append(node); return a; };
 const when = (d) => new Date(d).toLocaleDateString(L, { day: 'numeric', month: 'short', year: 'numeric' });
+const C = {"ro": {"sort": "Sortare", "score": "Scor", "likes": "Aprecieri", "views": "Vizualizări", "new": "Cele mai noi", "old": "Cele mai vechi", "inst": "Instanță", "rank": "Locul", "win": "publicat în ultimele {d} zile", "why": "De ce e în top"}, "en": {"sort": "Sort", "score": "Score", "likes": "Likes", "views": "Views", "new": "Newest", "old": "Oldest", "inst": "Instance", "rank": "Rank", "win": "published in the last {d} days", "why": "Why it is here"}, "de": {"sort": "Sortieren", "score": "Punkte", "likes": "Likes", "views": "Aufrufe", "new": "Neueste", "old": "Älteste", "inst": "Instanz", "rank": "Platz", "win": "in den letzten {d} Tagen veröffentlicht", "why": "Warum hier"}, "fr": {"sort": "Trier", "score": "Score", "likes": "J’aime", "views": "Vues", "new": "Plus récentes", "old": "Plus anciennes", "inst": "Instance", "rank": "Rang", "win": "publié ces {d} derniers jours", "why": "Pourquoi ici"}, "es": {"sort": "Ordenar", "score": "Puntuación", "likes": "Me gusta", "views": "Visualizaciones", "new": "Más recientes", "old": "Más antiguos", "inst": "Instancia", "rank": "Puesto", "win": "publicado en los últimos {d} días", "why": "Por qué está aquí"}, "it": {"sort": "Ordina", "score": "Punteggio", "likes": "Mi piace", "views": "Visualizzazioni", "new": "Più recenti", "old": "Meno recenti", "inst": "Istanza", "rank": "Posizione", "win": "pubblicato negli ultimi {d} giorni", "why": "Perché è qui"}, "pt": {"sort": "Ordenar", "score": "Pontuação", "likes": "Gostos", "views": "Visualizações", "new": "Mais recentes", "old": "Mais antigos", "inst": "Instância", "rank": "Posição", "win": "publicado nos últimos {d} dias", "why": "Porque está aqui"}, "nl": {"sort": "Sorteren", "score": "Score", "likes": "Likes", "views": "Weergaven", "new": "Nieuwste", "old": "Oudste", "inst": "Instantie", "rank": "Plaats", "win": "gepubliceerd in de laatste {d} dagen", "why": "Waarom hier"}};
+const CH = { ro: 'canal', en: 'channel', de: 'Kanal', fr: 'chaîne', es: 'canal', it: 'canale', pt: 'canal', nl: 'kanaal' };
+const SORTS = { score: (a, b) => b.score - a.score, likes: (a, b) => b.likes - a.likes || b.score - a.score, views: (a, b) => b.views - a.views,
+  new: (a, b) => Date.parse(b.date) - Date.parse(a.date), old: (a, b) => Date.parse(a.date) - Date.parse(b.date), inst: (a, b) => a.server.localeCompare(b.server) || b.score - a.score };
+function why(i) {
+  const c = C[L] || C.en, n = (x) => (x || 0).toLocaleString(L);
+  return el('small', `${c.why}: ${c.rank} ${i.rank} · ${c.score} ${n(i.score)} = ${i.views > 1e5 ? `${n(1e5)} (max.; ${n(i.views)})` : n(i.views)} ${c.views.toLowerCase()} + 5 × ${n(i.likes)} ${c.likes.toLowerCase()} · ${c.win.replace('{d}', i.window)} · max. ${i.window === 14 && !FIXED ? `2/${CH[L] || CH.en}, 3/${c.inst.toLowerCase()}` : `3/${CH[L] || CH.en}`}`, 'why');
+}
 function card(i) {
   const c = el('article');
   if (i.image) { const im = el('img'); im.src = i.image; im.alt = ''; im.loading = 'lazy'; im.referrerPolicy = 'no-referrer'; im.onerror = () => im.remove(); const a = link(i.url, im); a.tabIndex = -1; c.append(a); }
@@ -28,20 +36,25 @@ function card(i) {
   const h = el('h2'); h.append(link(i.url, i.title || i.text.slice(0, 90))); b.append(h);
   if (i.text && i.text !== i.title) b.append(el('p', i.text.length > 220 ? i.text.slice(0, 220) + '…' : i.text));
   if (i.author) b.append(el('small', i.author));
-  c.append(b); return c;
+  b.append(why(i)); c.append(b); return c;
 }
 function render() {
   const t = T[L], q = $('q').value.trim().toLowerCase(), lang = FIXED ? '' : $('lang').value;
   document.documentElement.lang = FIXED || L; $('sub').textContent = t.sub; $('q').placeholder = t.q; $('home').textContent = t.home; $('note').textContent = t.note;
   $('upd').textContent = data.updated ? `${t.upd}: ${when(data.updated)}` : '';
   if (!FIXED) $('lang').options[0].textContent = t.langs;
+  const s = C[L] || C.en;
+  $('sort').setAttribute('aria-label', s.sort);
+  for (const o of $('sort').options) o.textContent = `${s.sort}: ${o.value === 'new' || o.value === 'old' ? s[o.value] : s[o.value].toLowerCase()}`;
   const list = data.items.filter((i) => (!lang || i.lang === lang) && (!q || `${i.title} ${i.text} ${i.author}`.toLowerCase().includes(q)));
+  list.sort(SORTS[$('sort').value] || SORTS.score);
   const out = list.slice(0, shown).map(card);
   $('feed').replaceChildren(...(out.length ? out : [el('p', t.none)]));
   $('more').hidden = list.length <= shown;
 }
 $('q').oninput = (() => { shown = 30; render(); });
 $('lang').onchange = () => { location.href = `${FIXED ? '../' : ''}${$('lang').value ? $('lang').value + '/' : ''}`; };
+$('sort').onchange = () => { shown = 30; render(); };
 $('more').onclick = () => { shown += 30; render(); };
 $('ui').hidden = !!FIXED;
 $('ui').onclick = () => { L = L === 'ro' ? 'en' : 'ro'; render(); };

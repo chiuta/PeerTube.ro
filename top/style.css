@@ -4,5 +4,5 @@ nav,.tools{display:flex;flex-wrap:wrap;gap:.4rem;margin:.8rem 0}
 button,input,select{font:inherit;padding:.35rem .7rem;border:1px solid #8886;border-radius:6px;background:transparent;color:inherit}
 select option{background:Canvas;color:CanvasText}button[aria-pressed=true]{background:#f1680d;color:#000;border-color:#f1680d}
 article{display:flex;gap:1rem;padding:1rem 0;border-top:1px solid #8884}article img{width:200px;height:125px;object-fit:cover;border-radius:8px}
-article div{min-width:0;overflow-wrap:anywhere}p{margin:.3rem 0}
+article div{min-width:0;overflow-wrap:anywhere}p{margin:.3rem 0}.why{display:block;margin-top:.3rem;font-size:.8rem}
 @media(max-width:560px){article{flex-direction:column}article img{width:100%;height:auto;max-height:240px}}

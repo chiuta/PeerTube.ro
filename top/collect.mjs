@@ -33,7 +33,7 @@ function item(platform, server, o) {
   const title = cleanText(o.title, 140), text = cleanText(o.text, 280);
   if (!url || !(title || text) || o.sensitive || BLOCK.test(`${title} ${text} ${o.author} ${o.tags || ''} ${o.group || ''}`)) return null;
   return { platform, server, url, date, title, text, author: cleanText(o.author, 80), image: safeUrl(o.image, true) || '',
-    lang: language(`${title} ${text}`, /^[a-z]{2,3}/i.exec(o.lang || '')?.[0].toLowerCase() || ''), score: num(o.score, 1e7) };
+    lang: language(`${title} ${text}`, /^[a-z]{2,3}/i.exec(o.lang || '')?.[0].toLowerCase() || ''), score: num(o.score, 1e7), views: num(o.views, 1e7), likes: num(o.likes, 1e6) };
 }
 
 // Trending, most liked and newest local videos of one instance, so that smaller languages are represented too.
@@ -43,7 +43,7 @@ async function videos(h) {
   const more = first.length < 100 ? [] : (await Promise.all(['-likes', '-publishedAt'].map((x) => get(x).catch(() => [])))).flat();
   return [...first, ...more].map((v) => item('peertube', h, {
     url: v.url, date: v.publishedAt, title: v.name, text: v.truncatedDescription, author: v.channel?.displayName, tags: (v.tags || []).join(' '),
-    image: v.thumbnailPath && `https://${h}${v.thumbnailPath}`, lang: v.language?.id, sensitive: v.nsfw, score: num(v.views) + 5 * num(v.likes) }));
+    image: v.thumbnailPath && `https://${h}${v.thumbnailPath}`, lang: v.language?.id, sensitive: v.nsfw, views: v.views, likes: v.likes, score: num(v.views) + 5 * num(v.likes) }));
 }
 
 async function instances() {
@@ -71,7 +71,7 @@ const items = ranked.filter((i) => {
   const who = `${i.server} ${i.author}`;
   if (!i.date || now - Date.parse(i.date) > 14 * DAY || seen.has(i.url) || (perServer[i.server] || 0) >= 3 || (authors[who] || 0) >= 2) return false;
   seen.add(i.url); perServer[i.server] = (perServer[i.server] || 0) + 1; authors[who] = (authors[who] || 0) + 1; return true;
-}).slice(0, MAIN);
+}).slice(0, MAIN).map((i, n) => ({ ...i, rank: n + 1, window: 14 }));
 if (!items.length) { console.error('Nothing collected', errors.slice(0, 20)); process.exit(1); }
 // Per-language pools: only posts with enough appreciation; older window than the main page.
 const langs = {}, seenL = new Set(), authorsL = {};
@@ -82,7 +82,7 @@ for (const days of [30, 400]) {
     if (!i.lang || ['zxx', 'und', 'eng'].includes(i.lang) || had.has(i.lang) || i.score < MIN_SCORE || !i.date || now - Date.parse(i.date) > days * DAY || seenL.has(i.url) || (authorsL[key] || 0) >= 3) continue;
     const list = (langs[i.lang] ||= []);
     if (list.length >= PER_LANG) continue;
-    list.push(i); seenL.add(i.url); authorsL[key] = (authorsL[key] || 0) + 1;
+    list.push({ ...i, rank: list.length + 1, window: days }); seenL.add(i.url); authorsL[key] = (authorsL[key] || 0) + 1;
   }
 }
 for (const k of Object.keys(langs)) if (langs[k].length < MIN_ITEMS || !/^[a-z]{2,3}$/.test(k)) delete langs[k];
