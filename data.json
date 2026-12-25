@@ -94,7 +94,7 @@
    1
   ]
  ],
- "generatedAt": "2026-12-25T06:00:11.723Z",
+ "generatedAt": "2026-12-25T13:47:43.316Z",
  "lang": "ro",
  "popularDays": 365,
  "instances": [
@@ -104,7 +104,7 @@
    "software": "PeerTube",
    "version": "9.0.1",
    "signup": "approval",
-   "roVideos": 25,
+   "roVideos": 26,
    "up": true,
    "url": "https://makertube.net/"
   },
