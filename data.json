@@ -94,7 +94,7 @@
    1
   ]
  ],
- "generatedAt": "2026-12-26T13:04:29.222Z",
+ "generatedAt": "2026-12-26T21:50:31.585Z",
  "lang": "ro",
  "popularDays": 365,
  "instances": [
@@ -117,16 +117,6 @@
    "roVideos": 17,
    "up": true,
    "url": "https://utube.ro/"
-  },
-  {
-   "host": "tubedu.org",
-   "name": "TubEdu",
-   "software": "PeerTube",
-   "version": "9.0.1",
-   "signup": "approval",
-   "roVideos": 9,
-   "up": true,
-   "url": "https://tubedu.org/"
   },
   {
    "host": "videos.trom.tf",
