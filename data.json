@@ -22,26 +22,6 @@
    3
   ],
   [
-   "bališ",
-   2
-  ],
-  [
-   "medley",
-   2
-  ],
-  [
-   "rožpodjunazila",
-   2
-  ],
-  [
-   "sambohbultajflve",
-   2
-  ],
-  [
-   "unplugged",
-   2
-  ],
-  [
    "colectiv",
    2
   ],
@@ -94,7 +74,7 @@
    1
   ]
  ],
- "generatedAt": "2026-12-25T22:56:06.175Z",
+ "generatedAt": "2026-12-26T05:53:50.964Z",
  "lang": "ro",
  "popularDays": 365,
  "instances": [
@@ -104,7 +84,7 @@
    "software": "PeerTube",
    "version": "9.0.1",
    "signup": "approval",
-   "roVideos": 26,
+   "roVideos": 19,
    "up": true,
    "url": "https://makertube.net/"
   },
@@ -119,16 +99,6 @@
    "url": "https://utube.ro/"
   },
   {
-   "host": "tubedu.org",
-   "name": "TubEdu",
-   "software": "PeerTube",
-   "version": "9.0.1",
-   "signup": "approval",
-   "roVideos": 9,
-   "up": true,
-   "url": "https://tubedu.org/"
-  },
-  {
    "host": "videos.trom.tf",
    "name": "videos.trom.tf",
    "software": "PeerTube",
@@ -137,6 +107,16 @@
    "roVideos": 6,
    "up": true,
    "url": "https://videos.trom.tf/"
+  },
+  {
+   "host": "bark.video",
+   "name": "Bark!",
+   "software": "PeerTube",
+   "version": "8.3.2",
+   "signup": "closed",
+   "roVideos": 4,
+   "up": true,
+   "url": "https://bark.video/"
   }
  ],
  "newest": [
@@ -209,26 +189,6 @@
    "tags": [],
    "channel": "Matacabras R.C.",
    "host": "utube.ro"
-  },
-  {
-   "id": "1d11a64c-97a9-4466-a6a7-9a41b1d8bad5",
-   "title": "Snops - Sam - Boh - Bul - Tajfl - Ve - Roz - Podjuna - Zila - Rock",
-   "url": "https://makertube.net/videos/watch/1d11a64c-97a9-4466-a6a7-9a41b1d8bad5",
-   "thumb": "https://sepiasearch.org/images-proxy/S73T7vBgF38Ule_5TAbbJg/bWFrZXJ0dWJlLm5ldA/aHR0cHM6Ly9tZWRpYS5tYWtlcnR1YmUubmV0L3RodW1ibmFpbHMvNzQ0MWZmN2MtMDZmOC00YTc2LWEyN2MtYmE2MmMwZTQyMWExLmpwZw",
-   "licence": "",
-   "duration": 396,
-   "views": 3,
-   "likes": 0,
-   "publishedAt": "2026-05-16T12:44:14.689Z",
-   "tags": [
-    "bališ",
-    "medley",
-    "rožpodjunazila",
-    "sambohbultajflve",
-    "unplugged"
-   ],
-   "channel": "VIŽE ZA LAJNE IN HARMONIJ (2000-2014) audio",
-   "host": "makertube.net"
   },
   {
    "id": "615ac92f-8ff0-42a7-b1c4-69a3f08490f2",
@@ -475,6 +435,20 @@
    "host": "videos.trom.tf"
   },
   {
+   "id": "c12089ff-3da7-481b-9bba-8d6a92668611",
+   "title": "Roxen & Radu Stefan - Ce-ți Cântă Dragostea ｜ ( Live @BuzzHouse )",
+   "url": "https://bark.video/videos/watch/c12089ff-3da7-481b-9bba-8d6a92668611",
+   "thumb": "https://sepiasearch.org/images-proxy/ryTo2XUUB83w33NGfbbv6A/YmFyay52aWRlbw/aHR0cHM6Ly9iYXJrLnZpZGVvL2xhenktc3RhdGljL3RodW1ibmFpbHMvMmU2NTRkMzAtYzQwMy00YTQ2LThjNjctN2NiMDY4ODQ0YTJiLmpwZw",
+   "licence": "",
+   "duration": 202,
+   "views": 0,
+   "likes": 0,
+   "publishedAt": "2024-11-23T19:15:32.638Z",
+   "tags": [],
+   "channel": "My Music",
+   "host": "bark.video"
+  },
+  {
    "id": "f921a8ee-20b3-4644-bf5b-4704a9d28c31",
    "title": "Roxen & Radu Stefan - Ce-ți Cântă Dragostea ｜ ( Live @BuzzHouse )",
    "url": "https://videos.trom.tf/videos/watch/f921a8ee-20b3-4644-bf5b-4704a9d28c31",
@@ -489,6 +463,20 @@
    "host": "videos.trom.tf"
   },
   {
+   "id": "d5afcbeb-ea3a-4d0d-bdce-d2ec20e4bc9a",
+   "title": "Irina Rimes - Nu Stii Tu Sa Fii Barbat (Live @ Radio ZU)",
+   "url": "https://bark.video/videos/watch/d5afcbeb-ea3a-4d0d-bdce-d2ec20e4bc9a",
+   "thumb": "https://sepiasearch.org/images-proxy/McZvqO94oNZ8QeGYDEm-bA/YmFyay52aWRlbw/aHR0cHM6Ly9iYXJrLnZpZGVvL2xhenktc3RhdGljL3RodW1ibmFpbHMvZjBkYjk4OWMtMzhlMy00Nzk4LWE5MTctZWJkZGUxMjUwNGVlLmpwZw",
+   "licence": "",
+   "duration": 235,
+   "views": 0,
+   "likes": 0,
+   "publishedAt": "2024-11-23T19:06:06.854Z",
+   "tags": [],
+   "channel": "My Music",
+   "host": "bark.video"
+  },
+  {
    "id": "fc371458-de5e-47ac-a636-20abf68311ee",
    "title": "DORA Gaitanovici - Nu stii tu sa fii barbat ｜ ( Live @ Vocea Romaniei )",
    "url": "https://videos.trom.tf/videos/watch/fc371458-de5e-47ac-a636-20abf68311ee",
@@ -498,20 +486,6 @@
    "views": 2,
    "likes": 0,
    "publishedAt": "2024-11-23T18:47:47.965Z",
-   "tags": [],
-   "channel": "Music",
-   "host": "videos.trom.tf"
-  },
-  {
-   "id": "e6ae2a08-6807-43c9-a0e4-edafdf1e9402",
-   "title": "Nicole Cherry - Florile tale (Live @ Foarte Buna Dimineața)",
-   "url": "https://videos.trom.tf/videos/watch/e6ae2a08-6807-43c9-a0e4-edafdf1e9402",
-   "thumb": "https://sepiasearch.org/images-proxy/CWWPBTFYwfIBK6ff5MvSLw/dmlkZW9zLnRyb20udGY/aHR0cHM6Ly92aWRlb3MudHJvbS50Zi9sYXp5LXN0YXRpYy90aHVtYm5haWxzL2FmNzIzNDhiLTgzMWUtNGExOS1iYjYzLTQ4ZDkxMjdkODBiNC5qcGc",
-   "licence": "",
-   "duration": 198,
-   "views": 2,
-   "likes": 0,
-   "publishedAt": "2024-11-23T11:25:46.188Z",
    "tags": [],
    "channel": "Music",
    "host": "videos.trom.tf"
@@ -551,26 +525,6 @@
    "tags": [],
    "channel": "ODISEEA",
    "host": "videos.trom.tf"
-  },
-  {
-   "id": "1d11a64c-97a9-4466-a6a7-9a41b1d8bad5",
-   "title": "Snops - Sam - Boh - Bul - Tajfl - Ve - Roz - Podjuna - Zila - Rock",
-   "url": "https://makertube.net/videos/watch/1d11a64c-97a9-4466-a6a7-9a41b1d8bad5",
-   "thumb": "https://sepiasearch.org/images-proxy/S73T7vBgF38Ule_5TAbbJg/bWFrZXJ0dWJlLm5ldA/aHR0cHM6Ly9tZWRpYS5tYWtlcnR1YmUubmV0L3RodW1ibmFpbHMvNzQ0MWZmN2MtMDZmOC00YTc2LWEyN2MtYmE2MmMwZTQyMWExLmpwZw",
-   "licence": "",
-   "duration": 396,
-   "views": 3,
-   "likes": 0,
-   "publishedAt": "2026-05-16T12:44:14.689Z",
-   "tags": [
-    "bališ",
-    "medley",
-    "rožpodjunazila",
-    "sambohbultajflve",
-    "unplugged"
-   ],
-   "channel": "VIŽE ZA LAJNE IN HARMONIJ (2000-2014) audio",
-   "host": "makertube.net"
   },
   {
    "id": "f1db472c-7abf-4a40-ae5c-fff3e4a13505",
