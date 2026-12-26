@@ -72,9 +72,29 @@
   [
    "radioul",
    1
+  ],
+  [
+   "ai",
+   1
+  ],
+  [
+   "clasat",
+   1
+  ],
+  [
+   "film",
+   1
+  ],
+  [
+   "filmul_clasat",
+   1
+  ],
+  [
+   "incendiu",
+   1
   ]
  ],
- "generatedAt": "2026-12-26T05:53:50.964Z",
+ "generatedAt": "2026-12-26T13:04:29.222Z",
  "lang": "ro",
  "popularDays": 365,
  "instances": [
@@ -97,6 +117,16 @@
    "roVideos": 17,
    "up": true,
    "url": "https://utube.ro/"
+  },
+  {
+   "host": "tubedu.org",
+   "name": "TubEdu",
+   "software": "PeerTube",
+   "version": "9.0.1",
+   "signup": "approval",
+   "roVideos": 9,
+   "up": true,
+   "url": "https://tubedu.org/"
   },
   {
    "host": "videos.trom.tf",
@@ -421,6 +451,26 @@
    "host": "makertube.net"
   },
   {
+   "id": "75a57b0b-7b9b-4eae-b191-3cf99f576f5a",
+   "title": "Clasat (2024)",
+   "url": "https://clip.place/videos/watch/75a57b0b-7b9b-4eae-b191-3cf99f576f5a",
+   "thumb": "https://sepiasearch.org/images-proxy/EEhy7kYLjrG0bYOg9b9Vgw/Y2xpcC5wbGFjZQ/aHR0cHM6Ly9jbGlwLnBsYWNlL2xhenktc3RhdGljL3RodW1ibmFpbHMvNWM1Mjg3NjAtYWVjZi00MjYwLTk1NWQtZmZiYTMyZTA1Y2E3LmpwZw",
+   "licence": "Public Domain Dedication",
+   "duration": 5508,
+   "views": 3,
+   "likes": 0,
+   "publishedAt": "2025-04-27T20:41:08.454Z",
+   "tags": [
+    "ai",
+    "clasat",
+    "film",
+    "filmul_clasat",
+    "incendiu"
+   ],
+   "channel": "clasat",
+   "host": "clip.place"
+  },
+  {
    "id": "9f3030c4-66ef-4c84-aff6-c7b31d2ad152",
    "title": "Irina Rimes - Nu Stii Tu Sa Fii Barbat (Live @ Radio ZU)",
    "url": "https://videos.trom.tf/videos/watch/9f3030c4-66ef-4c84-aff6-c7b31d2ad152",
@@ -475,20 +525,6 @@
    "tags": [],
    "channel": "My Music",
    "host": "bark.video"
-  },
-  {
-   "id": "fc371458-de5e-47ac-a636-20abf68311ee",
-   "title": "DORA Gaitanovici - Nu stii tu sa fii barbat ｜ ( Live @ Vocea Romaniei )",
-   "url": "https://videos.trom.tf/videos/watch/fc371458-de5e-47ac-a636-20abf68311ee",
-   "thumb": "https://sepiasearch.org/images-proxy/-_AK5MQM4x5R3ZRokBB46w/dmlkZW9zLnRyb20udGY/aHR0cHM6Ly92aWRlb3MudHJvbS50Zi9sYXp5LXN0YXRpYy90aHVtYm5haWxzLzViMmYyZGNkLWY4NDYtNDM3ZC05Nzc3LTRmMzZhNWUyNmEwNi5qcGc",
-   "licence": "",
-   "duration": 230,
-   "views": 2,
-   "likes": 0,
-   "publishedAt": "2024-11-23T18:47:47.965Z",
-   "tags": [],
-   "channel": "Music",
-   "host": "videos.trom.tf"
   }
  ],
  "popular": [
