@@ -1,28 +1,52 @@
 {
- "updated": "2026-12-27T10:45:55.115Z",
+ "updated": "2026-12-28T12:27:53.931Z",
  "items": [
   {
    "platform": "peertube",
+   "server": "u2be.ovh",
+   "url": "https://u2be.ovh/videos/watch/ef27f861-8842-4609-a91f-4ad66ae0789f",
+   "date": "2026-12-21T18:39:42.197Z",
+   "title": "Shakira - La La La (Brazil 2014)  ft. Carlinhos Brown (4K)",
+   "text": "🇪🇸 “La La La (Brazil 2014)” une a Shakira con el músico brasileño Carlinhos Brown en una versión festiva de “Dare (La La La)”, creada para el álbum oficial de la Copa Mundial de la FIFA 2014. Su ritmo de dance-pop y electro house, junto con perc...",
+   "author": "Shakira's Music",
+   "tags": [
+    "music"
+   ],
+   "licence": "Royalty-Free License",
+   "duration": 211,
+   "image": "",
+   "cat": 1,
+   "cid": 116,
+   "uuid": "ef27f861-8842-4609-a91f-4ad66ae0789f",
+   "lang": "fr",
+   "score": 4860,
+   "views": 4820,
+   "likes": 8,
+   "rank": 1,
+   "window": 14
+  },
+  {
+   "platform": "peertube",
    "server": "tube.funfacts.de",
-   "url": "https://tube.funfacts.de/videos/watch/716cfc38-5199-4af2-98f4-c7efdef99d55",
-   "date": "2026-12-13T17:00:50.168Z",
-   "title": "Warum die ARD sich weigert diesen Werbespot zu zeigen | mit Käptn Peng",
-   "text": "Unterstütze uns und werde jetzt Teil der Bande: https://bande.funfacts.de/join \r\n\r\nErlebe die Show live – Tickets gibt’s hier: https://www.funfacts.de/tickets-kaufen\r\n\r\nHole dir jetzt den Fun Facts-Merch: https://shop.funfacts.de/\r\n\r\nWas hat Nietz...",
+   "url": "https://tube.funfacts.de/videos/watch/5c54a22f-e998-4a9f-ada7-4af8e5347661",
+   "date": "2026-12-20T21:53:33.462Z",
+   "title": "Midterms,Merz Arbeitszeugnis & Jugendproteste: Das war 2026! | mit Marc-Uwe Kling, Sarah Bosetti & Sebastian 23",
+   "text": "Unterstütze uns und werde jetzt Teil der Bande: https://bande.funfacts.de/join \r\n\r\nErlebe die Show live – Tickets gibt’s hier: https://www.funfacts.de/tickets-kaufen\r\n\r\nHole dir jetzt den Fun Facts-Merch: https://shop.funfacts.de/\r\n\r\nWir blicken a...",
    "author": "funfacts.de",
    "tags": [
     "news & politics"
    ],
    "licence": "Attribution - Non Commercial",
-   "duration": 1229,
+   "duration": 2400,
    "image": "",
    "cat": 11,
    "cid": 3,
-   "uuid": "716cfc38-5199-4af2-98f4-c7efdef99d55",
+   "uuid": "5c54a22f-e998-4a9f-ada7-4af8e5347661",
    "lang": "de",
-   "score": 5581,
-   "views": 4796,
-   "likes": 157,
-   "rank": 1,
+   "score": 4566,
+   "views": 3956,
+   "likes": 122,
+   "rank": 2,
    "window": 14,
    "cc": [
     "de"
@@ -44,61 +68,10 @@
    "cid": 2,
    "uuid": "ce9a3650-f29f-4480-b3b2-579cadfc5ca5",
    "lang": "fr",
-   "score": 4488,
-   "views": 4393,
+   "score": 4522,
+   "views": 4427,
    "likes": 19,
-   "rank": 2,
-   "window": 14
-  },
-  {
-   "platform": "peertube",
-   "server": "tube.funfacts.de",
-   "url": "https://tube.funfacts.de/videos/watch/5c54a22f-e998-4a9f-ada7-4af8e5347661",
-   "date": "2026-12-20T21:53:33.462Z",
-   "title": "Midterms,Merz Arbeitszeugnis & Jugendproteste: Das war 2026! | mit Marc-Uwe Kling, Sarah Bosetti & Sebastian 23",
-   "text": "Unterstütze uns und werde jetzt Teil der Bande: https://bande.funfacts.de/join \r\n\r\nErlebe die Show live – Tickets gibt’s hier: https://www.funfacts.de/tickets-kaufen\r\n\r\nHole dir jetzt den Fun Facts-Merch: https://shop.funfacts.de/\r\n\r\nWir blicken a...",
-   "author": "funfacts.de",
-   "tags": [
-    "news & politics"
-   ],
-   "licence": "Attribution - Non Commercial",
-   "duration": 2400,
-   "image": "",
-   "cat": 11,
-   "cid": 3,
-   "uuid": "5c54a22f-e998-4a9f-ada7-4af8e5347661",
-   "lang": "de",
-   "score": 4366,
-   "views": 3761,
-   "likes": 121,
    "rank": 3,
-   "window": 14,
-   "cc": [
-    "de"
-   ]
-  },
-  {
-   "platform": "peertube",
-   "server": "u2be.ovh",
-   "url": "https://u2be.ovh/videos/watch/ef27f861-8842-4609-a91f-4ad66ae0789f",
-   "date": "2026-12-21T18:39:42.197Z",
-   "title": "Shakira - La La La (Brazil 2014)  ft. Carlinhos Brown (4K)",
-   "text": "🇪🇸 “La La La (Brazil 2014)” une a Shakira con el músico brasileño Carlinhos Brown en una versión festiva de “Dare (La La La)”, creada para el álbum oficial de la Copa Mundial de la FIFA 2014. Su ritmo de dance-pop y electro house, junto con perc...",
-   "author": "Shakira's Music",
-   "tags": [
-    "music"
-   ],
-   "licence": "Royalty-Free License",
-   "duration": 211,
-   "image": "",
-   "cat": 1,
-   "cid": 116,
-   "uuid": "ef27f861-8842-4609-a91f-4ad66ae0789f",
-   "lang": "fr",
-   "score": 3783,
-   "views": 3748,
-   "likes": 7,
-   "rank": 4,
    "window": 14
   },
   {
@@ -119,11 +92,38 @@
    "cid": 387,
    "uuid": "94207f2e-5cde-4e41-86af-0822997b8474",
    "lang": "en",
-   "score": 3572,
-   "views": 3547,
+   "score": 4319,
+   "views": 4294,
    "likes": 5,
-   "rank": 5,
+   "rank": 4,
    "window": 14
+  },
+  {
+   "platform": "peertube",
+   "server": "tube.funfacts.de",
+   "url": "https://tube.funfacts.de/videos/watch/d115487d-b015-4e92-931b-454c1670a856",
+   "date": "2026-12-17T18:42:13.888Z",
+   "title": "Das Märchen von der Technologie-Offenheit | mit Siegfried & Joy",
+   "text": "Unterstütze uns und werde jetzt Teil der Bande: https://bande.funfacts.de/join \r\n\r\nErlebe die Show live – Tickets gibt’s hier: https://www.funfacts.de/tickets-kaufen\r\n\r\nHole dir jetzt den Fun Facts-Merch: https://shop.funfacts.de/\r\n\r\n2023 beschlos...",
+   "author": "funfacts.de",
+   "tags": [
+    "news & politics"
+   ],
+   "licence": "Attribution - Non Commercial",
+   "duration": 1008,
+   "image": "",
+   "cat": 11,
+   "cid": 3,
+   "uuid": "d115487d-b015-4e92-931b-454c1670a856",
+   "lang": "de",
+   "score": 4096,
+   "views": 3431,
+   "likes": 133,
+   "rank": 5,
+   "window": 14,
+   "cc": [
+    "de"
+   ]
   },
   {
    "platform": "peertube",
@@ -141,8 +141,8 @@
    "cid": 2,
    "uuid": "f825039b-de4a-463c-b72b-cc28f7c0f5d3",
    "lang": "fr",
-   "score": 3391,
-   "views": 3311,
+   "score": 3476,
+   "views": 3396,
    "likes": 16,
    "rank": 6,
    "window": 14
@@ -165,8 +165,8 @@
    "cid": 47,
    "uuid": "e4b07da2-dfc3-423a-ad5b-441f05c7bd85",
    "lang": "en",
-   "score": 921,
-   "views": 626,
+   "score": 945,
+   "views": 650,
    "likes": 59,
    "rank": 7,
    "window": 14
@@ -187,8 +187,8 @@
    "cid": 2,
    "uuid": "d504c4e9-da99-499e-93c6-bf2f6980510e",
    "lang": "",
-   "score": 880,
-   "views": 875,
+   "score": 940,
+   "views": 935,
    "likes": 1,
    "rank": 8,
    "window": 14
@@ -211,8 +211,8 @@
    "cid": 4,
    "uuid": "d17ddc14-efe6-49db-bbb4-14d914a2f74b",
    "lang": "",
-   "score": 794,
-   "views": 714,
+   "score": 818,
+   "views": 738,
    "likes": 16,
    "rank": 9,
    "window": 14,
@@ -238,8 +238,8 @@
    "cid": 47,
    "uuid": "c6b5356b-1dd8-4075-a6b3-bee0d8be088f",
    "lang": "en",
-   "score": 776,
-   "views": 566,
+   "score": 778,
+   "views": 568,
    "likes": 42,
    "rank": 10,
    "window": 14
@@ -262,8 +262,8 @@
    "cid": 2445,
    "uuid": "444fbc32-6321-405e-b0b2-b86d02228689",
    "lang": "en",
-   "score": 763,
-   "views": 683,
+   "score": 771,
+   "views": 691,
    "likes": 16,
    "rank": 11,
    "window": 14,
@@ -289,8 +289,8 @@
    "cid": 387,
    "uuid": "69fcfd44-b6fc-4e7e-95c6-8a39275b98ef",
    "lang": "en",
-   "score": 723,
-   "views": 703,
+   "score": 767,
+   "views": 747,
    "likes": 4,
    "rank": 12,
    "window": 14
@@ -313,40 +313,14 @@
    "cid": 30760,
    "uuid": "921a3d54-b602-4974-9fa9-f1c14b98fa3a",
    "lang": "en",
-   "score": 580,
-   "views": 490,
-   "likes": 18,
+   "score": 652,
+   "views": 542,
+   "likes": 22,
    "rank": 13,
    "window": 14,
    "cc": [
     "en"
    ]
-  },
-  {
-   "platform": "peertube",
-   "server": "meyon.com.ye",
-   "url": "https://meyon.com.ye/videos/watch/5edf1292-f9e2-4c68-8e44-4759b98fce87",
-   "date": "2026-12-17T14:17:00.492Z",
-   "title": "تعز العز🫡برنامج الحاصل 🔹 الموسم الثامن 8️⃣ الحلقة الثالثة عشرة 1️⃣3️⃣",
-   "text": "تعز العز 😬 برنامج الحاصل 🔹 الموسم الثامن 8️⃣ الحلقة الثالثة عشرة 1️⃣3️⃣\r\n\r\n#الحاصل\r\n#الحاصل8",
-   "author": "برنامج الحاصل - Alhasil",
-   "tags": [
-    "programs",
-    "الحاصل",
-    "الحاصل8"
-   ],
-   "licence": "Attribution",
-   "duration": 2511,
-   "image": "https://meyon.com.ye/lazy-static/thumbnails/8ac2464c-994c-417d-a854-60d44b61adc8.jpg",
-   "cat": 27,
-   "cid": 4681,
-   "uuid": "5edf1292-f9e2-4c68-8e44-4759b98fce87",
-   "lang": "ar",
-   "score": 533,
-   "views": 518,
-   "likes": 3,
-   "rank": 14,
-   "window": 14
   },
   {
    "platform": "peertube",
@@ -366,32 +340,10 @@
    "cid": 4,
    "uuid": "e926401e-4eb7-4359-891d-8b7966ce66c7",
    "lang": "de",
-   "score": 493,
-   "views": 373,
-   "likes": 24,
-   "rank": 15,
-   "window": 14
-  },
-  {
-   "platform": "peertube",
-   "server": "grypstube.uni-greifswald.de",
-   "url": "https://grypstube.uni-greifswald.de/videos/watch/83ae1422-f79e-45ad-8727-fbbadf2fa817",
-   "date": "2026-12-16T13:22:09.094Z",
-   "title": "Weihnachten im Rechenzentrum",
-   "text": "",
-   "author": "Universitätsrechenzentrum",
-   "tags": [],
-   "licence": "",
-   "duration": 87,
-   "image": "https://grypstube.uni-greifswald.de/lazy-static/thumbnails/acf50c98-2505-469c-a6a2-196d93041082.jpg",
-   "cat": 0,
-   "cid": 4,
-   "uuid": "83ae1422-f79e-45ad-8727-fbbadf2fa817",
-   "lang": "",
-   "score": 428,
-   "views": 423,
-   "likes": 1,
-   "rank": 16,
+   "score": 514,
+   "views": 389,
+   "likes": 25,
+   "rank": 14,
    "window": 14
   },
   {
@@ -412,10 +364,32 @@
    "cid": 1132,
    "uuid": "e689e199-c1a7-4586-9446-ddc5320632a5",
    "lang": "de",
-   "score": 411,
-   "views": 296,
+   "score": 434,
+   "views": 319,
    "likes": 23,
-   "rank": 17,
+   "rank": 15,
+   "window": 14
+  },
+  {
+   "platform": "peertube",
+   "server": "grypstube.uni-greifswald.de",
+   "url": "https://grypstube.uni-greifswald.de/videos/watch/83ae1422-f79e-45ad-8727-fbbadf2fa817",
+   "date": "2026-12-16T13:22:09.094Z",
+   "title": "Weihnachten im Rechenzentrum",
+   "text": "",
+   "author": "Universitätsrechenzentrum",
+   "tags": [],
+   "licence": "",
+   "duration": 87,
+   "image": "https://grypstube.uni-greifswald.de/lazy-static/thumbnails/acf50c98-2505-469c-a6a2-196d93041082.jpg",
+   "cat": 0,
+   "cid": 4,
+   "uuid": "83ae1422-f79e-45ad-8727-fbbadf2fa817",
+   "lang": "",
+   "score": 430,
+   "views": 425,
+   "likes": 1,
+   "rank": 16,
    "window": 14
   },
   {
@@ -436,10 +410,10 @@
    "cid": 1132,
    "uuid": "fb8879a8-6912-4849-814d-39c69a63c7eb",
    "lang": "de",
-   "score": 392,
-   "views": 272,
-   "likes": 24,
-   "rank": 18,
+   "score": 399,
+   "views": 274,
+   "likes": 25,
+   "rank": 17,
    "window": 14
   },
   {
@@ -455,15 +429,15 @@
    ],
    "licence": "Attribution - Non Commercial - No Derivatives",
    "duration": 403,
-   "image": "https://peertube.doesstuff.social/lazy-static/thumbnails/c10bd031-b280-4950-9534-58dbfd5286a8.jpg",
+   "image": "",
    "cat": 7,
    "cid": 2,
    "uuid": "e1d5178f-9c2e-4bca-99d9-e7ee4d19cd49",
    "lang": "en",
-   "score": 387,
-   "views": 312,
+   "score": 389,
+   "views": 314,
    "likes": 15,
-   "rank": 19,
+   "rank": 18,
    "window": 14
   },
   {
@@ -484,10 +458,10 @@
    "cid": 3,
    "uuid": "083ebd75-9366-4dbc-ab54-3be9cf4058f1",
    "lang": "en",
-   "score": 336,
-   "views": 146,
-   "likes": 38,
-   "rank": 20,
+   "score": 377,
+   "views": 167,
+   "likes": 42,
+   "rank": 19,
    "window": 14,
    "cc": [
     "da",
@@ -512,60 +486,14 @@
    "cid": 26423,
    "uuid": "8ed2fa95-030a-4e68-9dd8-e54959f35a40",
    "lang": "it",
-   "score": 299,
-   "views": 234,
+   "score": 303,
+   "views": 238,
    "likes": 13,
-   "rank": 21,
+   "rank": 20,
    "window": 14,
    "cc": [
     "en"
    ]
-  },
-  {
-   "platform": "peertube",
-   "server": "meyon.com.ye",
-   "url": "https://meyon.com.ye/videos/watch/9fdf35af-dd0f-4351-91aa-8f5f01c2ba62",
-   "date": "2026-12-24T14:32:35.571Z",
-   "title": "الفيلم الوثائقي «أولياء الله» 🤍 الجزء الأول  1⃣",
-   "text": "الفيلم الوثائقي «أولياء الله» 🤍 الجزء الأول  1⃣\r\n\r\nفي رحاب قادة الأمة الإسلامية، وبين كلماتهم ومواقفهم، نأخذكم في رحلة ثقافية نتأمّل فيها معاني الإيمان وأثره العظيم في روحيّة الإنسان وواقع الحياة.\r\n\r\nرحلةٌ نستلهم منها ما يزيدنا وعيًا وبصيرةً، ويُ...",
-   "author": "مؤسسة الإمام الهادي الثقافية",
-   "tags": [],
-   "licence": "",
-   "duration": 1190,
-   "image": "https://meyon.com.ye/lazy-static/thumbnails/a865efdb-a18d-4dbf-8b14-c65545ad76f8.jpg",
-   "cat": 0,
-   "cid": 153,
-   "uuid": "9fdf35af-dd0f-4351-91aa-8f5f01c2ba62",
-   "lang": "ar",
-   "score": 293,
-   "views": 283,
-   "likes": 2,
-   "rank": 22,
-   "window": 14
-  },
-  {
-   "platform": "peertube",
-   "server": "peertube.doesstuff.social",
-   "url": "https://peertube.doesstuff.social/videos/watch/db28d299-8508-4f1b-9a75-c48809c8174a",
-   "date": "2026-12-15T08:00:48.777Z",
-   "title": "Lety Does Playing the Clue Advent Calendar: Secrets Under Snowfall, Day 13",
-   "text": "In part 13 of my little daily Clue/Cluedo puzzles, we're doing color math! Cause Boddy's painter needs him to figure out which colors he wants blended for his new hotel. This implies Pantone doesn't exist in the world of Clue/Cluedo, or maybe they...",
-   "author": "Lety Does Stuff 🔕",
-   "tags": [
-    "gaming"
-   ],
-   "licence": "Attribution - Non Commercial - No Derivatives",
-   "duration": 446,
-   "image": "https://peertube.doesstuff.social/lazy-static/thumbnails/0dc8f10d-d6a0-4136-aba2-e873d869e488.jpg",
-   "cat": 7,
-   "cid": 2,
-   "uuid": "db28d299-8508-4f1b-9a75-c48809c8174a",
-   "lang": "en",
-   "score": 289,
-   "views": 224,
-   "likes": 13,
-   "rank": 23,
-   "window": 14
   },
   {
    "platform": "peertube",
@@ -585,10 +513,34 @@
    "cid": 1067,
    "uuid": "c3176327-7eae-40bc-a62d-82f6d9986be5",
    "lang": "en",
-   "score": 279,
-   "views": 234,
+   "score": 296,
+   "views": 251,
    "likes": 9,
-   "rank": 24,
+   "rank": 21,
+   "window": 14
+  },
+  {
+   "platform": "peertube",
+   "server": "peertube.doesstuff.social",
+   "url": "https://peertube.doesstuff.social/videos/watch/db28d299-8508-4f1b-9a75-c48809c8174a",
+   "date": "2026-12-15T08:00:48.777Z",
+   "title": "Lety Does Playing the Clue Advent Calendar: Secrets Under Snowfall, Day 13",
+   "text": "In part 13 of my little daily Clue/Cluedo puzzles, we're doing color math! Cause Boddy's painter needs him to figure out which colors he wants blended for his new hotel. This implies Pantone doesn't exist in the world of Clue/Cluedo, or maybe they...",
+   "author": "Lety Does Stuff 🔕",
+   "tags": [
+    "gaming"
+   ],
+   "licence": "Attribution - Non Commercial - No Derivatives",
+   "duration": 446,
+   "image": "",
+   "cat": 7,
+   "cid": 2,
+   "uuid": "db28d299-8508-4f1b-9a75-c48809c8174a",
+   "lang": "en",
+   "score": 291,
+   "views": 226,
+   "likes": 13,
+   "rank": 22,
    "window": 14
   },
   {
@@ -612,7 +564,7 @@
    "score": 278,
    "views": 188,
    "likes": 18,
-   "rank": 25,
+   "rank": 23,
    "window": 14,
    "cc": [
     "pt"
@@ -634,11 +586,39 @@
    "cid": 1296,
    "uuid": "cedbe642-77ce-46f6-a5dc-4cb64cda1b2e",
    "lang": "fr",
-   "score": 261,
-   "views": 241,
+   "score": 263,
+   "views": 243,
    "likes": 4,
-   "rank": 26,
+   "rank": 24,
    "window": 14
+  },
+  {
+   "platform": "peertube",
+   "server": "tube.the-morpheus.de",
+   "url": "https://tube.the-morpheus.de/videos/watch/6f2852f6-5515-4981-b8db-5a60e350112c",
+   "date": "2026-12-23T15:40:24.697Z",
+   "title": "Langsamer wirds nicht mehr",
+   "text": "Selbst nach einem ganzen Jahr voller Tech-Videos hatte ich 2026 zum ersten Mal das Gefühl, kaum noch hinterherzukommen. Warum fühlt es sich gerade so an, als hätte uns 2026 alle abgehängt – und was hat sich dieses Jahr so grundlegend verschoben, d...",
+   "author": "The Morpheus",
+   "tags": [
+    "science & technology"
+   ],
+   "licence": "All Rights Reserved",
+   "duration": 1462,
+   "image": "https://tube.the-morpheus.de/lazy-static/thumbnails/29d6b703-4d72-4a52-bb03-4306cce36fa6.jpg",
+   "cat": 15,
+   "cid": 3,
+   "uuid": "6f2852f6-5515-4981-b8db-5a60e350112c",
+   "lang": "de",
+   "score": 251,
+   "views": 156,
+   "likes": 19,
+   "rank": 25,
+   "window": 14,
+   "cc": [
+    "de",
+    "en"
+   ]
   },
   {
    "platform": "peertube",
@@ -661,90 +641,11 @@
    "score": 251,
    "views": 176,
    "likes": 15,
-   "rank": 27,
+   "rank": 26,
    "window": 14,
    "cc": [
     "pt"
    ]
-  },
-  {
-   "platform": "peertube",
-   "server": "makertube.net",
-   "url": "https://makertube.net/videos/watch/9f64eb43-8b12-4aa8-8964-56edd43e34db",
-   "date": "2026-12-13T12:28:45.905Z",
-   "title": "Lo-Fi Orchestra - In Dulci Jubilo",
-   "text": "The Lo-Fi Orchestra presents a version of Mike Oldfield's arrangement of In Dulci Jubilo.\r\n\r\nFull details of this recording can be found here: https://diyelectromusic.com/2026/12/13/lo-fi-orchestra-in-dulci-jubilo/\r\n\r\nYou can find an introduction ...",
-   "author": "Lo-Fi Orchestra",
-   "tags": [
-    "science & technology"
-   ],
-   "licence": "Attribution - Share Alike",
-   "duration": 129,
-   "image": "",
-   "cat": 15,
-   "cid": 4502,
-   "uuid": "9f64eb43-8b12-4aa8-8964-56edd43e34db",
-   "lang": "en",
-   "score": 250,
-   "views": 195,
-   "likes": 11,
-   "rank": 28,
-   "window": 14,
-   "cc": [
-    "en"
-   ]
-  },
-  {
-   "platform": "peertube",
-   "server": "tube.the-morpheus.de",
-   "url": "https://tube.the-morpheus.de/videos/watch/6f2852f6-5515-4981-b8db-5a60e350112c",
-   "date": "2026-12-23T15:40:24.697Z",
-   "title": "Langsamer wirds nicht mehr",
-   "text": "Selbst nach einem ganzen Jahr voller Tech-Videos hatte ich 2026 zum ersten Mal das Gefühl, kaum noch hinterherzukommen. Warum fühlt es sich gerade so an, als hätte uns 2026 alle abgehängt – und was hat sich dieses Jahr so grundlegend verschoben, d...",
-   "author": "The Morpheus",
-   "tags": [
-    "science & technology"
-   ],
-   "licence": "All Rights Reserved",
-   "duration": 1462,
-   "image": "https://tube.the-morpheus.de/lazy-static/thumbnails/29d6b703-4d72-4a52-bb03-4306cce36fa6.jpg",
-   "cat": 15,
-   "cid": 3,
-   "uuid": "6f2852f6-5515-4981-b8db-5a60e350112c",
-   "lang": "de",
-   "score": 231,
-   "views": 146,
-   "likes": 17,
-   "rank": 29,
-   "window": 14,
-   "cc": [
-    "de",
-    "en"
-   ]
-  },
-  {
-   "platform": "peertube",
-   "server": "aitv.hulo.site",
-   "url": "https://aitv.hulo.site/videos/watch/92f32e59-2c5e-47be-b191-a59d7316e613",
-   "date": "2026-12-18T12:16:07.154Z",
-   "title": "Paulo e Pedro: Fé e Coragem | Filme Bíblico Completo Dublado em Português",
-   "text": "Assista a Paulo e Pedro: Fé e Coragem, um filme bíblico completo dublado em português sobre dois dos maiores apóstolos do cristianismo e sua luta pela fé.\n\nAcompanhe a trajetória emocionante do apóstolo Pedro e do apóstolo Paulo em meio a persegui...",
-   "author": "Universo do Cinema",
-   "tags": [
-    "films"
-   ],
-   "licence": "",
-   "duration": 11825,
-   "image": "",
-   "cat": 2,
-   "cid": 3795,
-   "uuid": "92f32e59-2c5e-47be-b191-a59d7316e613",
-   "lang": "pt",
-   "score": 222,
-   "views": 157,
-   "likes": 13,
-   "rank": 30,
-   "window": 14
   },
   {
    "platform": "peertube",
@@ -764,10 +665,34 @@
    "cid": 1067,
    "uuid": "57d471dd-ad50-43ae-b4fb-dbb4bd9d6075",
    "lang": "en",
-   "score": 220,
-   "views": 195,
+   "score": 230,
+   "views": 205,
    "likes": 5,
-   "rank": 31,
+   "rank": 27,
+   "window": 14
+  },
+  {
+   "platform": "peertube",
+   "server": "aitv.hulo.site",
+   "url": "https://aitv.hulo.site/videos/watch/92f32e59-2c5e-47be-b191-a59d7316e613",
+   "date": "2026-12-18T12:16:07.154Z",
+   "title": "Paulo e Pedro: Fé e Coragem | Filme Bíblico Completo Dublado em Português",
+   "text": "Assista a Paulo e Pedro: Fé e Coragem, um filme bíblico completo dublado em português sobre dois dos maiores apóstolos do cristianismo e sua luta pela fé.\n\nAcompanhe a trajetória emocionante do apóstolo Pedro e do apóstolo Paulo em meio a persegui...",
+   "author": "Universo do Cinema",
+   "tags": [
+    "films"
+   ],
+   "licence": "",
+   "duration": 11825,
+   "image": "",
+   "cat": 2,
+   "cid": 3795,
+   "uuid": "92f32e59-2c5e-47be-b191-a59d7316e613",
+   "lang": "pt",
+   "score": 223,
+   "views": 158,
+   "likes": 13,
+   "rank": 28,
    "window": 14
   },
   {
@@ -788,10 +713,10 @@
    "cid": 19807,
    "uuid": "5b0c04af-5eae-410b-a0e1-6951ac8fcf1e",
    "lang": "en",
-   "score": 193,
-   "views": 183,
+   "score": 194,
+   "views": 184,
    "likes": 2,
-   "rank": 32,
+   "rank": 29,
    "window": 14,
    "cc": [
     "en"
@@ -815,13 +740,40 @@
    "cid": 11977,
    "uuid": "a90e07dc-9c20-4a5b-9c29-5acb5b12e114",
    "lang": "fr",
-   "score": 177,
-   "views": 117,
+   "score": 192,
+   "views": 132,
    "likes": 12,
-   "rank": 33,
+   "rank": 30,
    "window": 14,
    "cc": [
     "fr"
+   ]
+  },
+  {
+   "platform": "peertube",
+   "server": "peertube.netzbegruenung.de",
+   "url": "https://peertube.netzbegruenung.de/videos/watch/ce6adbb8-ae40-40ae-bbea-c775146f3a0d",
+   "date": "2026-12-18T17:19:39.376Z",
+   "title": "Coevorden 🇳🇱 - Neuenhaus 🇩🇪 - open again for passengers after 87 years",
+   "text": "In December 2026 passenger trains finally started running once more between Coevorden and Neuenhaus, and I was there on the launch weekend. This is going to be an excellent cross border branch line, and it is about the best you can do with the inf...",
+   "author": "#CrossBorderRail with Jon Worth",
+   "tags": [],
+   "licence": "Attribution - Share Alike",
+   "duration": 539,
+   "image": "https://peertube.netzbegruenung.de/lazy-static/thumbnails/fe59f996-0364-4311-bacc-ec68a5a818f5.png",
+   "cat": 0,
+   "cid": 2056,
+   "uuid": "ce6adbb8-ae40-40ae-bbea-c775146f3a0d",
+   "lang": "en",
+   "score": 177,
+   "views": 142,
+   "likes": 7,
+   "rank": 31,
+   "window": 14,
+   "cc": [
+    "de",
+    "en",
+    "nl"
    ]
   },
   {
@@ -845,7 +797,7 @@
    "score": 177,
    "views": 102,
    "likes": 15,
-   "rank": 34,
+   "rank": 32,
    "window": 14,
    "cc": [
     "de",
@@ -854,29 +806,27 @@
   },
   {
    "platform": "peertube",
-   "server": "peertube.netzbegruenung.de",
-   "url": "https://peertube.netzbegruenung.de/videos/watch/ce6adbb8-ae40-40ae-bbea-c775146f3a0d",
-   "date": "2026-12-18T17:19:39.376Z",
-   "title": "Coevorden 🇳🇱 - Neuenhaus 🇩🇪 - open again for passengers after 87 years",
-   "text": "In December 2026 passenger trains finally started running once more between Coevorden and Neuenhaus, and I was there on the launch weekend. This is going to be an excellent cross border branch line, and it is about the best you can do with the inf...",
-   "author": "#CrossBorderRail with Jon Worth",
+   "server": "peertube.org",
+   "url": "https://peertube.org/videos/watch/5b973290-9754-4bcc-9086-3c98449b88cb",
+   "date": "2026-12-27T15:00:48.539Z",
+   "title": "odlegle miasto 78 odc full",
+   "text": "mardinde bir dram ask",
+   "author": "ruya ulkesi",
    "tags": [],
-   "licence": "Attribution - Share Alike",
-   "duration": 539,
-   "image": "https://peertube.netzbegruenung.de/lazy-static/thumbnails/fe59f996-0364-4311-bacc-ec68a5a818f5.png",
+   "licence": "",
+   "duration": 8199,
+   "image": "",
    "cat": 0,
-   "cid": 2056,
-   "uuid": "ce6adbb8-ae40-40ae-bbea-c775146f3a0d",
-   "lang": "en",
+   "cid": 13730,
+   "uuid": "5b973290-9754-4bcc-9086-3c98449b88cb",
+   "lang": "tr",
    "score": 174,
-   "views": 139,
-   "likes": 7,
-   "rank": 35,
+   "views": 169,
+   "likes": 1,
+   "rank": 33,
    "window": 14,
    "cc": [
-    "de",
-    "en",
-    "nl"
+    "tr"
    ]
   },
   {
@@ -897,10 +847,10 @@
    "cid": 44,
    "uuid": "fab00983-98b2-460d-8bca-218e4a527b6b",
    "lang": "en",
-   "score": 171,
-   "views": 31,
+   "score": 172,
+   "views": 32,
    "likes": 28,
-   "rank": 36,
+   "rank": 34,
    "window": 14,
    "cc": [
     "ar",
@@ -942,6 +892,34 @@
   },
   {
    "platform": "peertube",
+   "server": "tube.the-morpheus.de",
+   "url": "https://tube.the-morpheus.de/videos/watch/c2ad9e2a-d2e1-464b-8331-0b0f0f0074e6",
+   "date": "2026-12-23T15:46:09.391Z",
+   "title": "ALLE 2026 KI-Modelle bauen dieselbe Weihnachtsdemo!",
+   "text": "Frohe Weihnachten euch allen! Da ich über die Feiertage weg bin, läuft dieses Video nach dem Intro komplett ohne mich, einfach zum Anschauen oder als nette Berieselung nebenbei. Wir haben 143 KI-Modelle aus 2026 quer über 31 Hersteller chronologis...",
+   "author": "The Morpheus Tutorials",
+   "tags": [
+    "science & technology"
+   ],
+   "licence": "All Rights Reserved",
+   "duration": 8721,
+   "image": "https://tube.the-morpheus.de/lazy-static/thumbnails/b659cde5-cd4e-4a3f-92a4-23840a8e10c0.jpg",
+   "cat": 15,
+   "cid": 4,
+   "uuid": "c2ad9e2a-d2e1-464b-8331-0b0f0f0074e6",
+   "lang": "de",
+   "score": 170,
+   "views": 115,
+   "likes": 11,
+   "rank": 35,
+   "window": 14,
+   "cc": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "platform": "peertube",
    "server": "peertube.eus",
    "url": "https://peertube.eus/videos/watch/057c86eb-1835-4150-a726-5e851c6ad99b",
    "date": "2026-12-23T08:11:30.478Z",
@@ -956,10 +934,10 @@
    "cid": 1024,
    "uuid": "057c86eb-1835-4150-a726-5e851c6ad99b",
    "lang": "eu",
-   "score": 167,
-   "views": 162,
+   "score": 169,
+   "views": 164,
    "likes": 1,
-   "rank": 37,
+   "rank": 36,
    "window": 14
   },
   {
@@ -978,41 +956,13 @@
    "cid": 3,
    "uuid": "bfe0419f-6c19-445b-947a-99dd8b69462c",
    "lang": "fr",
-   "score": 164,
-   "views": 104,
+   "score": 166,
+   "views": 106,
    "likes": 12,
-   "rank": 38,
+   "rank": 37,
    "window": 14,
    "cc": [
     "fr"
-   ]
-  },
-  {
-   "platform": "peertube",
-   "server": "tube.the-morpheus.de",
-   "url": "https://tube.the-morpheus.de/videos/watch/c2ad9e2a-d2e1-464b-8331-0b0f0f0074e6",
-   "date": "2026-12-23T15:46:09.391Z",
-   "title": "ALLE 2026 KI-Modelle bauen dieselbe Weihnachtsdemo!",
-   "text": "Frohe Weihnachten euch allen! Da ich über die Feiertage weg bin, läuft dieses Video nach dem Intro komplett ohne mich, einfach zum Anschauen oder als nette Berieselung nebenbei. Wir haben 143 KI-Modelle aus 2026 quer über 31 Hersteller chronologis...",
-   "author": "The Morpheus Tutorials",
-   "tags": [
-    "science & technology"
-   ],
-   "licence": "All Rights Reserved",
-   "duration": 8721,
-   "image": "https://tube.the-morpheus.de/lazy-static/thumbnails/b659cde5-cd4e-4a3f-92a4-23840a8e10c0.jpg",
-   "cat": 15,
-   "cid": 4,
-   "uuid": "c2ad9e2a-d2e1-464b-8331-0b0f0f0074e6",
-   "lang": "de",
-   "score": 164,
-   "views": 109,
-   "likes": 11,
-   "rank": 39,
-   "window": 14,
-   "cc": [
-    "de",
-    "en"
    ]
   },
   {
@@ -1031,38 +981,11 @@
    "cid": 1120,
    "uuid": "6d92b353-02bd-4cc6-a0e1-2445816d0264",
    "lang": "",
-   "score": 162,
-   "views": 142,
+   "score": 164,
+   "views": 144,
    "likes": 4,
-   "rank": 40,
+   "rank": 38,
    "window": 14
-  },
-  {
-   "platform": "peertube",
-   "server": "tilvids.com",
-   "url": "https://tilvids.com/videos/watch/49127043-c243-4972-a3ab-61d45226a5db",
-   "date": "2026-12-14T07:22:18.435Z",
-   "title": "Firefox Is Finally Innovating Again... And Vivaldi Is Fighting Back Against Ads",
-   "text": "A good ol browser watch! Vivaldi rebuilt their ad blocker from the ground up and re-added it back to the kitchen sink approach they've been going with and Firefox is actually innovating again (not that they weren't, but you know, naysayers and all...",
-   "author": "Linux User Space",
-   "tags": [
-    "entertainment"
-   ],
-   "licence": "Attribution - Share Alike",
-   "duration": 1139,
-   "image": "https://tilvids.com/lazy-static/thumbnails/a6f62790-429c-48a8-b1ff-eded4c365e2b.png",
-   "cat": 10,
-   "cid": 4776,
-   "uuid": "49127043-c243-4972-a3ab-61d45226a5db",
-   "lang": "en",
-   "score": 158,
-   "views": 118,
-   "likes": 8,
-   "rank": 41,
-   "window": 14,
-   "cc": [
-    "en"
-   ]
   },
   {
    "platform": "peertube",
@@ -1080,10 +1003,10 @@
    "cid": 2238,
    "uuid": "63750aa9-a23c-4f33-b34b-b6716257bcd6",
    "lang": "fr",
-   "score": 155,
+   "score": 160,
    "views": 135,
-   "likes": 4,
-   "rank": 42,
+   "likes": 5,
+   "rank": 39,
    "window": 14,
    "cc": [
     "fr"
@@ -1108,7 +1031,7 @@
    "score": 154,
    "views": 139,
    "likes": 3,
-   "rank": 43,
+   "rank": 40,
    "window": 14,
    "cc": [
     "en"
@@ -1117,23 +1040,23 @@
   {
    "platform": "peertube",
    "server": "video.lemediatv.fr",
-   "url": "https://video.lemediatv.fr/videos/watch/cd4ad293-803f-4ea3-99e8-32ac064367b0",
-   "date": "2026-12-18T10:02:50.124Z",
-   "title": "L’HOMMAGE À GINETTE KOLINKA A TOURNÉ AU FIASCO POUR LE RN",
-   "text": "🚨 SANS VOUS, LE MÉDIA VA DISPARAÎTRE  👉 https://lemediatv.fr/urgence2027\n\nSIGNEZ LA PÉTITION ! 👉  https://amnistie-lyceens.fr/\n\nLe RN voulait absolument être de la cérémonie d'hommage à Ginette Kolinka. Enfin, il ne pouvait surtout pas se perme...",
+   "url": "https://video.lemediatv.fr/videos/watch/cbf0ab0f-8b20-4269-b5f8-34e34287c0ef",
+   "date": "2026-12-26T08:56:12.805Z",
+   "title": "LA VRAIE HISTOIRE DE NOËL VA GÂCHER LE RÉVEILLON DES RÉACS",
+   "text": "🚨 Merci ! Vous avez sauvé Le Média, aidez nous à continuer en 2027 👉 https://lemediatv.fr/urgence2027\n\n\nLe caractère politique de la fête de Noël, il est directement issu de son importance sociale considérable dans nos sociétés mondialisées. Noë...",
    "author": "Le Média",
    "tags": [],
    "licence": "Attribution - Non Commercial - No Derivatives",
-   "duration": 1107,
-   "image": "https://video.lemediatv.fr/lazy-static/thumbnails/cf70abe7-5e34-4d9c-ac3d-e07f211b3ab0.webp",
+   "duration": 999,
+   "image": "https://video.lemediatv.fr/lazy-static/thumbnails/fe5ffb38-980c-4cbb-8d7a-6101461d40fe.webp",
    "cat": 0,
    "cid": 3,
-   "uuid": "cd4ad293-803f-4ea3-99e8-32ac064367b0",
+   "uuid": "cbf0ab0f-8b20-4269-b5f8-34e34287c0ef",
    "lang": "fr",
-   "score": 137,
-   "views": 77,
-   "likes": 12,
-   "rank": 44,
+   "score": 148,
+   "views": 103,
+   "likes": 9,
+   "rank": 41,
    "window": 14,
    "cc": [
     "fr"
@@ -1157,10 +1080,10 @@
    "cid": 5254,
    "uuid": "56c02a55-6c53-4caa-a5e1-b54f4ea35e40",
    "lang": "en",
-   "score": 137,
-   "views": 132,
+   "score": 145,
+   "views": 140,
    "likes": 1,
-   "rank": 45,
+   "rank": 42,
    "window": 14,
    "cc": [
     "en"
@@ -1182,10 +1105,10 @@
    "cid": 1120,
    "uuid": "99109b3d-1417-4ae8-99f4-08aff1be9dd9",
    "lang": "",
-   "score": 130,
-   "views": 120,
+   "score": 132,
+   "views": 122,
    "likes": 2,
-   "rank": 46,
+   "rank": 43,
    "window": 14
   },
   {
@@ -1206,13 +1129,41 @@
    "cid": 19755,
    "uuid": "b7c137cc-a420-4d7e-9209-d4e23597bc96",
    "lang": "fr",
-   "score": 129,
-   "views": 119,
+   "score": 131,
+   "views": 121,
    "likes": 2,
-   "rank": 47,
+   "rank": 44,
    "window": 14,
    "cc": [
     "fr"
+   ]
+  },
+  {
+   "platform": "peertube",
+   "server": "makertube.net",
+   "url": "https://makertube.net/videos/watch/652caaa6-f3ce-4d29-9e72-b923e402605d",
+   "date": "2026-12-22T15:26:37.196Z",
+   "title": "Digitale Unabhängigkeit als Weihnachtsgeschenk",
+   "text": "Vielleicht sucht die oder der ein oder andere von euch noch nach einem passenden kleinen Mitbringsel für Weihnachten. Warum also nicht einfach ein Stück Digitale Unabhängigkeit verschenken? Ich habe eine kleine Karte als mögliche Vorlage erstellt....",
+   "author": "XMPP Tutorials DE",
+   "tags": [
+    "how to"
+   ],
+   "licence": "Attribution - Non Commercial - No Derivatives",
+   "duration": 187,
+   "image": "",
+   "cat": 12,
+   "cid": 11068,
+   "uuid": "652caaa6-f3ce-4d29-9e72-b923e402605d",
+   "lang": "de",
+   "score": 129,
+   "views": 104,
+   "likes": 5,
+   "rank": 45,
+   "window": 14,
+   "cc": [
+    "de",
+    "en"
    ]
   },
   {
@@ -1233,94 +1184,66 @@
    "cid": 19755,
    "uuid": "719a2a34-eb4c-431b-8176-83d91beffa08",
    "lang": "fr",
-   "score": 127,
-   "views": 122,
+   "score": 128,
+   "views": 123,
    "likes": 1,
-   "rank": 48,
+   "rank": 46,
    "window": 14,
    "cc": [
     "fr"
    ]
+  },
+  {
+   "platform": "peertube",
+   "server": "video.blender.org",
+   "url": "https://video.blender.org/videos/watch/66abcb9e-1471-4943-8c6e-b2b4d64121ce",
+   "date": "2026-12-25T11:23:19.140Z",
+   "title": "Ho ho ho! Blender ON THE GO - Blender Tomorrow",
+   "text": "Design presentation of Tablet. For more information:\r\n\r\n    Beyond Mouse & Keyboard: https://code.blender.org/2025/07/beyond-mouse-keyboard/\r\n    Blender on Tablet: Path to Release: https://code.blender.org/2026/11/tablet-path-to-release/\r\n    Tab...",
+   "author": "Blender Developers",
+   "tags": [],
+   "licence": "",
+   "duration": 1081,
+   "image": "https://video.blender.org/lazy-static/thumbnails/2dcdd4fc-2619-44b4-9643-dad12efc8c64.png",
+   "cat": 0,
+   "cid": 2737,
+   "uuid": "66abcb9e-1471-4943-8c6e-b2b4d64121ce",
+   "lang": "en",
+   "score": 125,
+   "views": 80,
+   "likes": 9,
+   "rank": 47,
+   "window": 14
+  },
+  {
+   "platform": "peertube",
+   "server": "video.canadiancivil.com",
+   "url": "https://video.canadiancivil.com/videos/watch/d146cde8-28b1-4f4b-b365-11205ff45533",
+   "date": "2026-12-25T16:42:34.470Z",
+   "title": "Spain Built This in My Lifetime. Why Can’t We?",
+   "text": "Keep Urbanity rolling:\n\nJoin our Patreon for early releases, credit at the end of each video, and bonus content: https://www.patreon.com/ohtheurbanity \nContact form: https://docs.google.com/forms/d/1NeALCmO6ELwJAGPyV46BVbl5JXzjlWl6emH3ZRNiCiw/edit...",
+   "author": "Oh The Urbanity!",
+   "tags": [
+    "education"
+   ],
+   "licence": "",
+   "duration": 1093,
+   "image": "https://video.canadiancivil.com/lazy-static/thumbnails/5b5ca793-bfaa-4335-93e8-e35e9b3490ed.webp",
+   "cat": 13,
+   "cid": 1418,
+   "uuid": "d146cde8-28b1-4f4b-b365-11205ff45533",
+   "lang": "en",
+   "score": 122,
+   "views": 52,
+   "likes": 14,
+   "rank": 48,
+   "window": 14,
+   "cc": [
+    "en"
+   ]
   }
  ],
  "fresh": [
-  {
-   "url": "https://video.lemediatv.fr/videos/watch/cbf0ab0f-8b20-4269-b5f8-34e34287c0ef",
-   "date": "2026-12-26T08:56:12.805Z",
-   "title": "LA VRAIE HISTOIRE DE NOËL VA GÂCHER LE RÉVEILLON DES RÉACS",
-   "server": "video.lemediatv.fr",
-   "duration": 999,
-   "image": "https://video.lemediatv.fr/lazy-static/thumbnails/fe5ffb38-980c-4cbb-8d7a-6101461d40fe.webp",
-   "lang": "fr",
-   "cat": 0,
-   "author": "Le Média",
-   "cid": 3,
-   "uuid": "cbf0ab0f-8b20-4269-b5f8-34e34287c0ef",
-   "cc": [
-    "fr"
-   ]
-  },
-  {
-   "url": "https://friprogramvarusyndikatet.tv/videos/watch/5d492508-0981-4a65-aae1-52ae5f38f524",
-   "date": "2026-12-24T23:00:00.000Z",
-   "title": "Eine ganz besondere Weihnachtsgeschichte: Die Rettung von Rehbekka und ihrem Sohn Robin Wood ❤️",
-   "server": "friprogramvarusyndikatet.tv",
-   "duration": 63,
-   "image": "https://friprogramvarusyndikatet.tv/lazy-static/thumbnails/ee32c2b1-ee33-49e5-9c94-71b23f8c24d7.jpg",
-   "lang": "de",
-   "cat": 16,
-   "author": "Land der Tiere",
-   "cid": 2807,
-   "uuid": "5d492508-0981-4a65-aae1-52ae5f38f524"
-  },
-  {
-   "url": "https://video.expiredpopsicle.com/videos/watch/43b9add3-6f90-49d6-ac0f-c116330c9328",
-   "date": "2026-12-24T02:27:19.601Z",
-   "title": "Playing Champions Online With Viewers!",
-   "server": "video.expiredpopsicle.com",
-   "duration": 13715,
-   "image": "https://video.expiredpopsicle.com/lazy-static/thumbnails/572fbc0a-566a-403d-882a-9f14de7876cc.jpg",
-   "lang": "en",
-   "cat": 0,
-   "author": "Kiri's VoDs",
-   "cid": 3,
-   "uuid": "43b9add3-6f90-49d6-ac0f-c116330c9328",
-   "cc": [
-    "en"
-   ]
-  },
-  {
-   "url": "https://kino.kompot.si/videos/watch/0918e49a-621f-415a-a22f-28710a39b388",
-   "date": "2026-12-21T09:42:30.987Z",
-   "title": "The Invisible Prison",
-   "server": "kino.kompot.si",
-   "duration": 500,
-   "image": "https://kino.kompot.si/lazy-static/thumbnails/4c772812-31d6-4f39-b68d-272f9d4dd7f5.jpg",
-   "lang": "en",
-   "cat": 0,
-   "author": "Tehno klistir",
-   "cid": 2,
-   "uuid": "0918e49a-621f-415a-a22f-28710a39b388",
-   "cc": [
-    "en"
-   ]
-  },
-  {
-   "url": "https://peertube.uno/videos/watch/8ed2fa95-030a-4e68-9dd8-e54959f35a40",
-   "date": "2026-12-19T09:40:50.190Z",
-   "title": "La Prigione invisibile",
-   "server": "peertube.uno",
-   "duration": 500,
-   "image": "https://peertube.uno/lazy-static/thumbnails/5079d426-f086-460a-9bbf-5b334d235cf4.jpg",
-   "lang": "it",
-   "cat": 14,
-   "author": "Digital Indipendence Day",
-   "cid": 26423,
-   "uuid": "8ed2fa95-030a-4e68-9dd8-e54959f35a40",
-   "cc": [
-    "en"
-   ]
-  },
   {
    "url": "https://tilvids.com/videos/watch/e4b07da2-dfc3-423a-ad5b-441f05c7bd85",
    "date": "2026-12-19T09:21:55.750Z",
@@ -1335,93 +1258,6 @@
    "uuid": "e4b07da2-dfc3-423a-ad5b-441f05c7bd85"
   },
   {
-   "url": "https://friprogramvarusyndikatet.tv/videos/watch/444fbc32-6321-405e-b0b2-b86d02228689",
-   "date": "2026-12-17T18:48:58.573Z",
-   "title": "What’s next, Jolla? - Summary of the Roadmap Questionnaire - 2026-12-17 (uncut)",
-   "server": "friprogramvarusyndikatet.tv",
-   "duration": 5581,
-   "image": "https://friprogramvarusyndikatet.tv/lazy-static/thumbnails/51209e54-7d41-46da-8683-038950a20d51.png",
-   "lang": "en",
-   "cat": 15,
-   "author": "Jolla",
-   "cid": 2445,
-   "uuid": "444fbc32-6321-405e-b0b2-b86d02228689",
-   "cc": [
-    "en"
-   ]
-  },
-  {
-   "url": "https://friprogramvarusyndikatet.tv/videos/watch/cde68cd5-a4bc-4f66-9611-8bb0ac7b1370",
-   "date": "2026-12-17T14:43:47.758Z",
-   "title": "Roadshow: community meeting @Gothenburg, Nov 25, recap",
-   "server": "friprogramvarusyndikatet.tv",
-   "duration": 1379,
-   "image": "https://friprogramvarusyndikatet.tv/lazy-static/thumbnails/deee84cc-4b77-49d9-bafb-cc164a02df78.jpg",
-   "lang": "sv",
-   "cat": 15,
-   "author": "Friprogramvarusyndikatet",
-   "cid": 2802,
-   "uuid": "cde68cd5-a4bc-4f66-9611-8bb0ac7b1370",
-   "cc": [
-    "en"
-   ]
-  },
-  {
-   "url": "https://kino.kompot.si/videos/watch/6d3984dc-96ce-4627-9f7c-f1d865feff5e",
-   "date": "2026-12-17T10:26:49.705Z",
-   "title": "O 35 letnici prve internetne linije v Sloveniji  - pozdrav in sporočilo Michiela Leenarsa",
-   "server": "kino.kompot.si",
-   "duration": 505,
-   "image": "https://kino.kompot.si/lazy-static/thumbnails/92bb4a0e-efec-401b-8b33-eab59b61ff47.jpg",
-   "lang": "",
-   "cat": 0,
-   "author": "NGI0 Slovenia",
-   "cid": 2465,
-   "uuid": "6d3984dc-96ce-4627-9f7c-f1d865feff5e"
-  },
-  {
-   "url": "https://www.yiny.org/videos/watch/1b19f6e8-7ccb-429d-a7a3-db09e25e3e3f",
-   "date": "2026-12-16T16:44:40.171Z",
-   "title": "Shitnoise 7 - Live Report 2017",
-   "server": "www.yiny.org",
-   "duration": 401,
-   "image": "https://www.yiny.org/lazy-static/thumbnails/76bdaf6d-59c2-4c8b-a955-a32c06b656e6.webp",
-   "lang": "",
-   "cat": 0,
-   "author": "FASTxEAR",
-   "cid": 5263,
-   "uuid": "1b19f6e8-7ccb-429d-a7a3-db09e25e3e3f"
-  },
-  {
-   "url": "https://kino.kompot.si/videos/watch/f07c0b26-30c2-4b76-bc36-80b4232eb34d",
-   "date": "2026-12-16T13:04:26.895Z",
-   "title": "Razpoke bližine: fuga / plamen / krč, KŠ, 27. 11. 2026, act II",
-   "server": "kino.kompot.si",
-   "duration": 1088,
-   "image": "https://kino.kompot.si/lazy-static/thumbnails/6ca9e686-9f37-427f-9d07-3f7b689b0553.jpg",
-   "lang": "sl",
-   "cat": 4,
-   "author": "Main nechaev channel",
-   "cid": 2464,
-   "uuid": "f07c0b26-30c2-4b76-bc36-80b4232eb34d"
-  },
-  {
-   "url": "https://peertube.pnpde.social/videos/watch/12e7c241-2316-4bd2-b458-052074d2e923",
-   "date": "2026-12-15T12:20:48.420Z",
-   "title": "Blade Runner: Replicant Rebellion und Comic \"Alman\" - Late Nerd Show",
-   "server": "peertube.pnpde.social",
-   "duration": 946,
-   "image": "https://peertube.pnpde.social/lazy-static/thumbnails/f8480419-82f5-469a-93fb-0af7f0c85135.jpg",
-   "lang": "de",
-   "cat": 0,
-   "author": "Orkenspalter TV Late Nerd Shows",
-   "cid": 11955,
-   "uuid": "12e7c241-2316-4bd2-b458-052074d2e923",
-   "cc": [
-    "de"
-   ]
-  },
-  {
    "url": "https://tilvids.com/videos/watch/c6b5356b-1dd8-4075-a6b3-bee0d8be088f",
    "date": "2026-12-15T11:28:17.105Z",
    "title": "LINUX MINT 27: new apps, Wayland, Gestures, System Admin tools & a lot more!",
@@ -1433,38 +1269,6 @@
    "author": "The Linux Experiment",
    "cid": 47,
    "uuid": "c6b5356b-1dd8-4075-a6b3-bee0d8be088f"
-  },
-  {
-   "url": "https://peertube.uno/videos/watch/6c9f8c9b-6aef-4d3c-bf11-e5f268ab26f7",
-   "date": "2026-12-15T04:19:01.900Z",
-   "title": "[Il DhammapaDOS 2026] #15 - Duke Nukem",
-   "server": "peertube.uno",
-   "duration": 780,
-   "image": "https://peertube.uno/lazy-static/thumbnails/9e00fa97-9d21-4f15-8979-e225488801ad.png",
-   "lang": "it",
-   "cat": 7,
-   "author": "Il Giardino Videoludico",
-   "cid": 18636,
-   "uuid": "6c9f8c9b-6aef-4d3c-bf11-e5f268ab26f7",
-   "cc": [
-    "it"
-   ]
-  },
-  {
-   "url": "https://peertube.tv/videos/watch/b1e9e078-0f6f-47bb-82d5-18ddab18242f",
-   "date": "2026-12-15T03:04:19.278Z",
-   "title": "HMP Flash Plus - We Test Out HMP's Quickest Electric Maxi-Scooter",
-   "server": "peertube.tv",
-   "duration": 2655,
-   "image": "https://peertube.tv/lazy-static/thumbnails/25af73e8-cbf6-4f7e-89e7-8a1ae4522fcb.jpg",
-   "lang": "en",
-   "cat": 3,
-   "author": "Transport Evolved Main",
-   "cid": 3122,
-   "uuid": "b1e9e078-0f6f-47bb-82d5-18ddab18242f",
-   "cc": [
-    "en"
-   ]
   },
   {
    "url": "https://tilvids.com/videos/watch/49127043-c243-4972-a3ab-61d45226a5db",
@@ -1483,22 +1287,6 @@
    ]
   },
   {
-   "url": "https://peertube.uno/videos/watch/2be115cb-38a8-4edf-9820-438d7c1f43ff",
-   "date": "2026-12-14T07:22:13.762Z",
-   "title": "[Il DhammapaDOS 2026] #14 - Hocus Pocus",
-   "server": "peertube.uno",
-   "duration": 713,
-   "image": "https://peertube.uno/lazy-static/thumbnails/41f8e3a8-8684-405d-a462-4a198b826df5.png",
-   "lang": "it",
-   "cat": 7,
-   "author": "Il Giardino Videoludico",
-   "cid": 18636,
-   "uuid": "2be115cb-38a8-4edf-9820-438d7c1f43ff",
-   "cc": [
-    "it"
-   ]
-  },
-  {
    "url": "https://tilvids.com/videos/watch/8e74eea4-1c09-439c-b23d-e8e0c075ee67",
    "date": "2026-12-13T15:38:01.860Z",
    "title": "09 - Brazil vs. Santa Claus",
@@ -1512,144 +1300,35 @@
    "uuid": "8e74eea4-1c09-439c-b23d-e8e0c075ee67"
   },
   {
-   "url": "https://clip.place/videos/watch/f9a935b1-8a2e-4942-a152-d3bad015f26b",
-   "date": "2026-12-11T15:08:17.789Z",
-   "title": "KielCast: Interview mit Andreas Galka zum Prüner Schlag in Kiel und seinem Buch",
-   "server": "clip.place",
-   "duration": 3036,
-   "image": "",
-   "lang": "de",
-   "cat": 14,
-   "author": "Kiel Cast",
-   "cid": 22684,
-   "uuid": "f9a935b1-8a2e-4942-a152-d3bad015f26b",
-   "cc": [
-    "de"
-   ]
-  },
-  {
-   "url": "https://clip.place/videos/watch/0539b7ab-4952-4b66-8e66-07130fa451ba",
-   "date": "2026-12-10T20:42:42.066Z",
-   "title": "Purrple Cat - Cat Nap (Full Album)",
-   "server": "clip.place",
-   "duration": 1567,
-   "image": "",
-   "lang": "en",
-   "cat": 1,
-   "author": "Purrple Cat",
-   "cid": 36174,
-   "uuid": "0539b7ab-4952-4b66-8e66-07130fa451ba"
-  },
-  {
-   "url": "https://peertube.opencloud.lu/videos/watch/8e3d4c67-6e70-42e1-85ff-ecf23e318ba4",
-   "date": "2026-12-09T21:16:29.740Z",
-   "title": "Filippo Della Bianca: Portare persone e comunità dai social delle Big Tech al Fediverso",
-   "server": "peertube.opencloud.lu",
-   "duration": 2100,
-   "image": "https://peertube.opencloud.lu/lazy-static/thumbnails/1425f2cd-3350-4922-be05-4f2d283b94bd.webp",
-   "lang": "it",
-   "cat": 15,
-   "author": "Main pnlug channel",
-   "cid": 12,
-   "uuid": "8e3d4c67-6e70-42e1-85ff-ecf23e318ba4"
-  },
-  {
-   "url": "https://clip.place/videos/watch/59494a5e-b5c5-4dca-a205-4361de1b37b2",
-   "date": "2026-12-08T10:10:54.501Z",
-   "title": "Friendica: A First Look Around",
-   "server": "clip.place",
-   "duration": 684,
-   "image": "",
-   "lang": "en",
-   "cat": 12,
-   "author": "Friendica",
-   "cid": 24678,
-   "uuid": "59494a5e-b5c5-4dca-a205-4361de1b37b2"
-  },
-  {
-   "url": "https://media.zat.im/videos/watch/8c02fd19-ff0e-4b59-8f5e-70c25426df7e",
-   "date": "2026-12-07T22:45:42.644Z",
-   "title": "NAZA | Watch the official documentary",
-   "server": "media.zat.im",
-   "duration": 4674,
-   "image": "https://media.zat.im/lazy-static/thumbnails/934f40e5-dc90-4ae6-a2b0-d825b061e285.webp",
-   "lang": "en",
+   "url": "https://skeptikon.fr/videos/watch/30dbff28-8ef0-4198-8241-4936900534bb",
+   "date": "2026-12-11T20:23:24.861Z",
+   "title": "Sarkozy, la Libye et les victimes du DC-10 - Entretien avec Constantin Maxudian",
+   "server": "skeptikon.fr",
+   "duration": 10649,
+   "image": "https://skeptikon.fr/lazy-static/thumbnails/69497dc8-8807-4471-86b8-3a65bbc89d29.jpg",
+   "lang": "fr",
    "cat": 11,
-   "author": "flux",
-   "cid": 2,
-   "uuid": "8c02fd19-ff0e-4b59-8f5e-70c25426df7e",
+   "author": "Histony",
+   "cid": 20,
+   "uuid": "30dbff28-8ef0-4198-8241-4936900534bb",
    "cc": [
-    "ar",
-    "bg",
-    "cs",
-    "da",
-    "de",
-    "el",
-    "en",
-    "fr",
-    "hr",
-    "zh"
+    "fr"
    ]
   },
   {
-   "url": "https://peertube.uno/videos/watch/bfb10500-9d83-49cb-ad65-21721a01a118",
-   "date": "2026-12-05T13:18:04.718Z",
-   "title": "Radiolinux 5 dicembre",
-   "server": "peertube.uno",
-   "duration": 1700,
-   "image": "https://peertube.uno/lazy-static/thumbnails/61f3c968-6b02-47f6-ad79-6810be41e66a.jpg",
-   "lang": "it",
+   "url": "https://makertube.net/videos/watch/2c13a89f-605e-427e-8452-202da376e27b",
+   "date": "2026-12-25T17:46:58.510Z",
+   "title": "New TAC=2 Joystick vs original TAC-2",
+   "server": "makertube.net",
+   "duration": 1598,
+   "image": "",
+   "lang": "en",
    "cat": 15,
-   "author": "Radiolinux",
-   "cid": 19337,
-   "uuid": "bfb10500-9d83-49cb-ad65-21721a01a118",
+   "author": "Jan Beta",
+   "cid": 4233,
+   "uuid": "2c13a89f-605e-427e-8452-202da376e27b",
    "cc": [
-    "it"
-   ]
-  },
-  {
-   "url": "https://peertube.kx.studio/videos/watch/f1d793d9-870f-409e-bee8-bb642feede76",
-   "date": "2026-11-29T16:15:31.545Z",
-   "title": "unfa - TAPES",
-   "server": "peertube.kx.studio",
-   "duration": 193,
-   "image": "https://peertube.kx.studio/static/thumbnails/40048590-cea4-4d66-961c-e27cc28685ac.jpg",
-   "lang": "fi",
-   "cat": 1,
-   "author": "unfa",
-   "cid": 3,
-   "uuid": "f1d793d9-870f-409e-bee8-bb642feede76"
-  },
-  {
-   "url": "https://tube.tchncs.de/videos/watch/d912c3e6-8a04-4978-905e-c5a30718d2c9",
-   "date": "2026-12-19T19:49:23.651Z",
-   "title": "Eigene Cloud für 0€ - Die standard Nextcloud-Installation",
-   "server": "tube.tchncs.de",
-   "duration": 1280,
-   "image": "https://tube.tchncs.de/lazy-static/thumbnails/d1abf572-4e3e-49ce-91e2-10385073a5f6.jpg",
-   "lang": "de",
-   "cat": 12,
-   "author": "Fmutix",
-   "cid": 8056,
-   "uuid": "d912c3e6-8a04-4978-905e-c5a30718d2c9",
-   "cc": [
-    "de"
-   ]
-  },
-  {
-   "url": "https://tube.tchncs.de/videos/watch/9469f3fd-9654-4ea9-8ba1-56894669528e",
-   "date": "2026-12-06T19:29:37.015Z",
-   "title": "Katja zu Gast bei Sarah Bosetti",
-   "server": "tube.tchncs.de",
-   "duration": 426,
-   "image": "https://tube.tchncs.de/lazy-static/thumbnails/8e8e498a-283e-49b2-a414-a1ffb4a3ba95.jpg",
-   "lang": "de",
-   "cat": 3,
-   "author": "Katja Diehl",
-   "cid": 4497,
-   "uuid": "9469f3fd-9654-4ea9-8ba1-56894669528e",
-   "cc": [
-    "de"
+    "en"
    ]
   },
   {
@@ -1664,6 +1343,38 @@
    "author": "Linux User Space",
    "cid": 4776,
    "uuid": "214f00b5-542d-45da-ab17-41837cd3cd83",
+   "cc": [
+    "en"
+   ]
+  },
+  {
+   "url": "https://makertube.net/videos/watch/921a3d54-b602-4974-9fa9-f1c14b98fa3a",
+   "date": "2026-12-23T05:46:26.922Z",
+   "title": "I can't tell you what device I hacked into.",
+   "server": "makertube.net",
+   "duration": 797,
+   "image": "",
+   "lang": "en",
+   "cat": 15,
+   "author": "Veronica Explains",
+   "cid": 30760,
+   "uuid": "921a3d54-b602-4974-9fa9-f1c14b98fa3a",
+   "cc": [
+    "en"
+   ]
+  },
+  {
+   "url": "https://makertube.net/videos/watch/519d1b7e-3599-43a8-b9f2-30009fafd8b8",
+   "date": "2026-12-22T22:57:00.825Z",
+   "title": "Claude Ruined my Fun, but here's what I'm doing about it...",
+   "server": "makertube.net",
+   "duration": 1112,
+   "image": "",
+   "lang": "en",
+   "cat": 0,
+   "author": "NCoT Technology",
+   "cid": 14627,
+   "uuid": "519d1b7e-3599-43a8-b9f2-30009fafd8b8",
    "cc": [
     "en"
    ]
@@ -1699,6 +1410,22 @@
    "uuid": "b79cb999-6598-4140-a34a-3672bfdee3ee"
   },
   {
+   "url": "https://makertube.net/videos/watch/07c76607-7620-430e-b0cd-d101242d20b5",
+   "date": "2026-12-06T18:04:16.395Z",
+   "title": "CHUNK: your own samples in Eurorack",
+   "server": "makertube.net",
+   "duration": 61,
+   "image": "",
+   "lang": "en",
+   "cat": 0,
+   "author": "polykitsynth",
+   "cid": 2,
+   "uuid": "07c76607-7620-430e-b0cd-d101242d20b5",
+   "cc": [
+    "en"
+   ]
+  },
+  {
    "url": "https://makertube.net/videos/watch/994aee19-3009-4963-9715-86f845abb476",
    "date": "2026-12-02T09:23:05.784Z",
    "title": "What’s It To You",
@@ -1731,20 +1458,19 @@
    ]
   },
   {
-   "url": "https://makertube.net/videos/watch/bb1c86f9-2436-44e1-b311-0c2cb8c80ec9",
-   "date": "2026-12-24T19:39:22.908Z",
-   "title": "X-mas eve snack time 🌟 24/12/2026",
-   "server": "makertube.net",
-   "duration": 120,
-   "image": "",
-   "lang": "en",
-   "cat": 16,
-   "author": "Pixy's Journey",
-   "cid": 7566,
-   "uuid": "bb1c86f9-2436-44e1-b311-0c2cb8c80ec9",
+   "url": "https://fair.tube/videos/watch/068608d3-8226-4000-a473-22a8e5d1ed28",
+   "date": "2026-12-03T14:52:36.981Z",
+   "title": "#npa162 - Sollen sie doch 2FA nutzen – Stefan Bartsch & Jasper Schulte",
+   "server": "fair.tube",
+   "duration": 1793,
+   "image": "https://fair.tube/lazy-static/thumbnails/8cd261e1-c669-4a3d-b9aa-3d180026787d.png",
+   "lang": "de",
+   "cat": 13,
+   "author": "Netzpolitischer Abend",
+   "cid": 4172,
+   "uuid": "068608d3-8226-4000-a473-22a8e5d1ed28",
    "cc": [
-    "en",
-    "nl"
+    "de"
    ]
   },
   {
@@ -1759,22 +1485,6 @@
    "author": "Netzpolitischer Abend",
    "cid": 4172,
    "uuid": "b8836cc4-b0d0-4202-8d6c-d8feaaae517e",
-   "cc": [
-    "de"
-   ]
-  },
-  {
-   "url": "https://fair.tube/videos/watch/068608d3-8226-4000-a473-22a8e5d1ed28",
-   "date": "2026-12-03T14:52:36.981Z",
-   "title": "#npa162 - Sollen sie doch 2FA nutzen – Stefan Bartsch & Jasper Schulte",
-   "server": "fair.tube",
-   "duration": 1793,
-   "image": "https://fair.tube/lazy-static/thumbnails/8cd261e1-c669-4a3d-b9aa-3d180026787d.png",
-   "lang": "de",
-   "cat": 13,
-   "author": "Netzpolitischer Abend",
-   "cid": 4172,
-   "uuid": "068608d3-8226-4000-a473-22a8e5d1ed28",
    "cc": [
     "de"
    ]
@@ -1796,6 +1506,141 @@
    ]
   },
   {
+   "url": "https://framatube.org/videos/watch/24ebdaa4-07b6-4553-895c-54d96208b323",
+   "date": "2026-12-09T20:39:00.136Z",
+   "title": "Richard M. Stallman (RMS) - Freedom, encryption, and privacy",
+   "server": "framatube.org",
+   "duration": 339,
+   "image": "https://framatube.org/lazy-static/thumbnails/4826c956-d63d-4e71-b238-5146505f21f8.jpg",
+   "lang": "en",
+   "cat": 14,
+   "author": "Free Software Foundation channel",
+   "cid": 333,
+   "uuid": "24ebdaa4-07b6-4553-895c-54d96208b323",
+   "cc": [
+    "en"
+   ]
+  },
+  {
+   "url": "https://framatube.org/videos/watch/44b952f8-b95b-479b-ae99-317bc02324e5",
+   "date": "2026-12-18T14:43:59.466Z",
+   "title": "Masutti-ENMI2026",
+   "server": "framatube.org",
+   "duration": 1243,
+   "image": "https://framatube.org/lazy-static/thumbnails/c37c100c-e834-4e47-b456-bfa148cc21f7.jpg",
+   "lang": "fr",
+   "cat": 15,
+   "author": "FramaConf",
+   "cid": 2214,
+   "uuid": "44b952f8-b95b-479b-ae99-317bc02324e5",
+   "cc": [
+    "fr"
+   ]
+  },
+  {
+   "url": "https://skeptikon.fr/videos/watch/9122bffc-9a51-428d-a3f3-d7e81d30faba",
+   "date": "2026-12-03T07:00:44.762Z",
+   "title": "La Marche à Suivre : à qui profite le « ni droite ni gauche » ?",
+   "server": "skeptikon.fr",
+   "duration": 3108,
+   "image": "https://skeptikon.fr/lazy-static/thumbnails/cced6ada-0013-4710-88f6-668ba1e71838.png",
+   "lang": "fr",
+   "cat": 11,
+   "author": "L'Extracteur",
+   "cid": 1585,
+   "uuid": "9122bffc-9a51-428d-a3f3-d7e81d30faba"
+  },
+  {
+   "url": "https://skeptikon.fr/videos/watch/c5e80814-7b1d-4b8c-8c7b-7f061bd7f87b",
+   "date": "2026-12-10T18:54:12.577Z",
+   "title": "Et si les anarchistes avaient raison ? - L'anarchisme (TJ 7.1)",
+   "server": "skeptikon.fr",
+   "duration": 2210,
+   "image": "https://skeptikon.fr/lazy-static/thumbnails/1a58d5ac-4ed3-452a-a14d-9f4114a80d74.webp",
+   "lang": "fr",
+   "cat": 13,
+   "author": "Philoxime",
+   "cid": 5634,
+   "uuid": "c5e80814-7b1d-4b8c-8c7b-7f061bd7f87b",
+   "cc": [
+    "fr"
+   ]
+  },
+  {
+   "url": "https://skeptikon.fr/videos/watch/bd56f1aa-212b-4a79-bcfd-d1a5fb199e4b",
+   "date": "2026-11-29T12:44:59.773Z",
+   "title": "Un temps d'apprentissages - De 1848 à 1870, épisode 8",
+   "server": "skeptikon.fr",
+   "duration": 4399,
+   "image": "https://skeptikon.fr/lazy-static/thumbnails/de1903a3-3607-490c-880b-3ef1938c1b65.jpg",
+   "lang": "fr",
+   "cat": 13,
+   "author": "Histony",
+   "cid": 20,
+   "uuid": "bd56f1aa-212b-4a79-bcfd-d1a5fb199e4b",
+   "cc": [
+    "fr"
+   ]
+  },
+  {
+   "url": "https://www.yiny.org/videos/watch/1b19f6e8-7ccb-429d-a7a3-db09e25e3e3f",
+   "date": "2026-12-16T16:44:40.171Z",
+   "title": "Shitnoise 7 - Live Report 2017",
+   "server": "www.yiny.org",
+   "duration": 401,
+   "image": "https://www.yiny.org/lazy-static/thumbnails/76bdaf6d-59c2-4c8b-a955-a32c06b656e6.webp",
+   "lang": "",
+   "cat": 0,
+   "author": "FASTxEAR",
+   "cid": 5263,
+   "uuid": "1b19f6e8-7ccb-429d-a7a3-db09e25e3e3f"
+  },
+  {
+   "url": "https://www.yiny.org/videos/watch/8317dcd1-df2e-488a-99ef-a4eec1963e5d",
+   "date": "2026-12-06T13:38:29.077Z",
+   "title": "Qonbine Léruines, Carré Carré, le clip",
+   "server": "www.yiny.org",
+   "duration": 265,
+   "image": "https://www.yiny.org/lazy-static/thumbnails/43d771d6-7096-4451-8804-0529d98e571c.jpg",
+   "lang": "fr",
+   "cat": 0,
+   "author": "Qonbine Léruines",
+   "cid": 1654,
+   "uuid": "8317dcd1-df2e-488a-99ef-a4eec1963e5d"
+  },
+  {
+   "url": "https://indymotion.fr/videos/watch/a2e29b19-ec8b-4279-bac5-b022d5424921",
+   "date": "2026-12-26T13:10:00.775Z",
+   "title": "Ils CENSURENT LES IMAGES alors ON VOUS MONTRE TOUT ce qu'on a capturé",
+   "server": "indymotion.fr",
+   "duration": 1840,
+   "image": "https://indymotion.fr/lazy-static/thumbnails/1459fc92-70a6-484a-a569-48a42046d35a.jpg",
+   "lang": "fr",
+   "cat": 0,
+   "author": "elucid_media",
+   "cid": 2238,
+   "uuid": "a2e29b19-ec8b-4279-bac5-b022d5424921",
+   "cc": [
+    "fr"
+   ]
+  },
+  {
+   "url": "https://indymotion.fr/videos/watch/2a88ff06-3ff6-44b0-94a5-88f2b28b72b0",
+   "date": "2026-12-20T18:14:51.604Z",
+   "title": "La FIN des MONSTRES ?",
+   "server": "indymotion.fr",
+   "duration": 3504,
+   "image": "https://indymotion.fr/lazy-static/thumbnails/fffa235e-df70-49e9-89d5-9b0f2ce68961.jpg",
+   "lang": "fr",
+   "cat": 0,
+   "author": "bolchegeek",
+   "cid": 8956,
+   "uuid": "2a88ff06-3ff6-44b0-94a5-88f2b28b72b0",
+   "cc": [
+    "fr"
+   ]
+  },
+  {
    "url": "https://indymotion.fr/videos/watch/a90e07dc-9c20-4a5b-9c29-5acb5b12e114",
    "date": "2026-12-20T13:08:01.669Z",
    "title": "Ils auraient pas dû y aller - Les Goguettes (en trio mais à quatre)",
@@ -1812,19 +1657,115 @@
    ]
   },
   {
-   "url": "https://indymotion.fr/videos/watch/24902825-bb96-434b-8f7d-8956a74b7cb5",
-   "date": "2026-12-08T18:07:37.181Z",
-   "title": "Les Goguettes (en trio mais à quatre)",
+   "url": "https://indymotion.fr/videos/watch/564c4b39-6a4a-436b-97e7-cf5271a78317",
+   "date": "2026-12-14T17:06:09.010Z",
+   "title": "Jean-Luc revient - Les Goguettes (en trio mais à quatre)",
    "server": "indymotion.fr",
-   "duration": 185,
-   "image": "https://indymotion.fr/lazy-static/thumbnails/b99c100e-93bb-4468-9f16-a6f1d399963d.webp",
+   "duration": 180,
+   "image": "https://indymotion.fr/lazy-static/thumbnails/3601fc26-b4df-48b2-a2a4-b4e68d23af13.webp",
    "lang": "fr",
    "cat": 9,
    "author": "goguettesentrio-maisaquatre",
    "cid": 11977,
-   "uuid": "24902825-bb96-434b-8f7d-8956a74b7cb5",
+   "uuid": "564c4b39-6a4a-436b-97e7-cf5271a78317",
    "cc": [
     "fr"
+   ]
+  },
+  {
+   "url": "https://tube.tchncs.de/videos/watch/d912c3e6-8a04-4978-905e-c5a30718d2c9",
+   "date": "2026-12-19T19:49:23.651Z",
+   "title": "Eigene Cloud für 0€ - Die standard Nextcloud-Installation",
+   "server": "tube.tchncs.de",
+   "duration": 1280,
+   "image": "https://tube.tchncs.de/lazy-static/thumbnails/d1abf572-4e3e-49ce-91e2-10385073a5f6.jpg",
+   "lang": "de",
+   "cat": 12,
+   "author": "Fmutix",
+   "cid": 8056,
+   "uuid": "d912c3e6-8a04-4978-905e-c5a30718d2c9",
+   "cc": [
+    "de"
+   ]
+  },
+  {
+   "url": "https://tube.tchncs.de/videos/watch/9469f3fd-9654-4ea9-8ba1-56894669528e",
+   "date": "2026-12-06T19:29:37.015Z",
+   "title": "Katja zu Gast bei Sarah Bosetti",
+   "server": "tube.tchncs.de",
+   "duration": 426,
+   "image": "https://tube.tchncs.de/lazy-static/thumbnails/8e8e498a-283e-49b2-a414-a1ffb4a3ba95.jpg",
+   "lang": "de",
+   "cat": 3,
+   "author": "Katja Diehl",
+   "cid": 4497,
+   "uuid": "9469f3fd-9654-4ea9-8ba1-56894669528e",
+   "cc": [
+    "de"
+   ]
+  },
+  {
+   "url": "https://peertube.uno/videos/watch/161ea2e7-55b3-42a1-9a51-1ffc2637ced7",
+   "date": "2026-12-25T19:46:21.119Z",
+   "title": "[Il DhammapaDOS 2026] #25 - Auguri di Buon Natale con Fire and Ice e La Lega Adventistica della Classe '26",
+   "server": "peertube.uno",
+   "duration": 1198,
+   "image": "https://peertube.uno/lazy-static/thumbnails/96c7f595-dd90-497d-a847-c547e49b7636.png",
+   "lang": "it",
+   "cat": 7,
+   "author": "Il Giardino Videoludico",
+   "cid": 18636,
+   "uuid": "161ea2e7-55b3-42a1-9a51-1ffc2637ced7",
+   "cc": [
+    "it"
+   ]
+  },
+  {
+   "url": "https://peertube.uno/videos/watch/fa5bad87-0c5a-44cf-80c3-fb267d958b54",
+   "date": "2026-12-24T07:40:21.985Z",
+   "title": "[Il DhammapaDOS 2026] #24 - Prince of Persia (con introduzione di Lordotor80)",
+   "server": "peertube.uno",
+   "duration": 1120,
+   "image": "https://peertube.uno/lazy-static/thumbnails/c75c3c7f-00ad-4c88-9a8e-042549f72135.png",
+   "lang": "it",
+   "cat": 7,
+   "author": "Il Giardino Videoludico",
+   "cid": 18636,
+   "uuid": "fa5bad87-0c5a-44cf-80c3-fb267d958b54",
+   "cc": [
+    "it"
+   ]
+  },
+  {
+   "url": "https://peertube.uno/videos/watch/8ed2fa95-030a-4e68-9dd8-e54959f35a40",
+   "date": "2026-12-19T09:40:50.190Z",
+   "title": "La Prigione invisibile",
+   "server": "peertube.uno",
+   "duration": 500,
+   "image": "https://peertube.uno/lazy-static/thumbnails/5079d426-f086-460a-9bbf-5b334d235cf4.jpg",
+   "lang": "it",
+   "cat": 14,
+   "author": "Digital Indipendence Day",
+   "cid": 26423,
+   "uuid": "8ed2fa95-030a-4e68-9dd8-e54959f35a40",
+   "cc": [
+    "en"
+   ]
+  },
+  {
+   "url": "https://peertube.uno/videos/watch/08b7a342-e556-4ac1-be76-6a9759e63f9c",
+   "date": "2026-12-19T12:59:20.011Z",
+   "title": "Radiolinux 19 dicembre",
+   "server": "peertube.uno",
+   "duration": 2581,
+   "image": "https://peertube.uno/lazy-static/thumbnails/14e420ab-8518-4072-a7db-ae000d984a5d.jpg",
+   "lang": "it",
+   "cat": 15,
+   "author": "Radiolinux",
+   "cid": 19337,
+   "uuid": "08b7a342-e556-4ac1-be76-6a9759e63f9c",
+   "cc": [
+    "it"
    ]
   },
   {
@@ -1890,22 +1831,6 @@
    ]
   },
   {
-   "url": "https://kolektiva.media/videos/watch/95140384-efcc-44ef-bd0b-785bd6905490",
-   "date": "2026-12-04T18:00:00.000Z",
-   "title": "¡Preses a la Calle!",
-   "server": "kolektiva.media",
-   "duration": 374,
-   "image": "https://kolektiva.media/lazy-static/thumbnails/4fc2f8ce-4150-464b-9c94-f3fbe88cc820.png",
-   "lang": "es",
-   "cat": 13,
-   "author": "subMedia en español",
-   "cid": 4818,
-   "uuid": "95140384-efcc-44ef-bd0b-785bd6905490",
-   "cc": [
-    "es-419"
-   ]
-  },
-  {
    "url": "https://tube.jeena.net/videos/watch/ab569e12-e140-4d38-8beb-ac2a6315290f",
    "date": "2026-12-17T10:56:30.336Z",
    "title": "Fired at 48 in Korea, now what?",
@@ -1928,6 +1853,22 @@
    ]
   },
   {
+   "url": "https://peertube.stream/videos/watch/c23adf91-9b86-4e69-a573-38fe20ed7bab",
+   "date": "2026-12-16T17:58:39.615Z",
+   "title": "Pourquoi Pedro Sanchez a perdu en Espagne",
+   "server": "peertube.stream",
+   "duration": 570,
+   "image": "https://peertube.stream/lazy-static/thumbnails/7bfb851c-f145-4ebd-9968-79e130f54652.jpg",
+   "lang": "fr",
+   "cat": 11,
+   "author": "Analyses politiques",
+   "cid": 30513,
+   "uuid": "c23adf91-9b86-4e69-a573-38fe20ed7bab",
+   "cc": [
+    "fr"
+   ]
+  },
+  {
    "url": "https://peertube.stream/videos/watch/a098db15-1e73-4f6e-88f2-81bdd7211354",
    "date": "2026-12-15T17:13:00.338Z",
    "title": "Dominique de Villepin est-il devenu de gauche ?",
@@ -1944,38 +1885,6 @@
    ]
   },
   {
-   "url": "https://peertube.stream/videos/watch/727fdc5a-2978-4b95-99e4-d51e9f48025c",
-   "date": "2026-12-11T12:58:57.242Z",
-   "title": "Le fameux David Lisnard - Le journal des briques #146",
-   "server": "peertube.stream",
-   "duration": 272,
-   "image": "https://peertube.stream/lazy-static/thumbnails/1fe054ed-4f23-4f06-ad7a-b34dca518a1e.jpg",
-   "lang": "fr",
-   "cat": 11,
-   "author": "Le journal des briques",
-   "cid": 19755,
-   "uuid": "727fdc5a-2978-4b95-99e4-d51e9f48025c",
-   "cc": [
-    "fr"
-   ]
-  },
-  {
-   "url": "https://video.dresden.network/videos/watch/bb5d8699-7b0b-4a38-b4c1-f641247521ff",
-   "date": "2026-12-16T14:40:01.537Z",
-   "title": "Haushalt 27/28: Wir sind raus.  #dresden #staddrat #haushalt #piraten  #volt #diepartei",
-   "server": "video.dresden.network",
-   "duration": 178,
-   "image": "https://video.dresden.network/lazy-static/thumbnails/afa1dc19-d31a-4004-9f91-3dbb279a4ab7.jpg",
-   "lang": "de",
-   "cat": 11,
-   "author": "PVP-Kooperation StaDDrats-Insights",
-   "cid": 3005,
-   "uuid": "bb5d8699-7b0b-4a38-b4c1-f641247521ff",
-   "cc": [
-    "de"
-   ]
-  },
-  {
    "url": "https://video.dresden.network/videos/watch/d01f5a06-8a29-42ae-8e4f-e053e8faf14d",
    "date": "2026-11-28T19:54:17.073Z",
    "title": "Der Stadtratsstream läuft jetzt auf PeerTube!",
@@ -1987,6 +1896,22 @@
    "author": "Dresdner Piratencast",
    "cid": 423,
    "uuid": "d01f5a06-8a29-42ae-8e4f-e053e8faf14d",
+   "cc": [
+    "de"
+   ]
+  },
+  {
+   "url": "https://video.dresden.network/videos/watch/9d4c48d2-dcc5-4ed2-9f54-7a2afca5ee99",
+   "date": "2026-12-03T14:36:59.107Z",
+   "title": "Bestehender Wohnraum darf nicht immer weiter verschwinden!",
+   "server": "video.dresden.network",
+   "duration": 266,
+   "image": "https://video.dresden.network/lazy-static/thumbnails/af390a32-b2f6-4c04-905f-bd612703f15b.jpg",
+   "lang": "de",
+   "cat": 11,
+   "author": "Piraten im StaDDrat",
+   "cid": 422,
+   "uuid": "9d4c48d2-dcc5-4ed2-9f54-7a2afca5ee99",
    "cc": [
     "de"
    ]
@@ -2008,59 +1933,75 @@
    ]
   },
   {
-   "url": "https://media.fsfe.org/videos/watch/edc98780-4ff0-4cb6-bf9f-75b72f24cae0",
-   "date": "2026-12-07T11:53:25.788Z",
-   "title": "Kaj je prosto programje (odprta koda)? Svoboda programja razložena v manj kot treh minutah!",
-   "server": "media.fsfe.org",
-   "duration": 156,
-   "image": "https://media.fsfe.org/lazy-static/thumbnails/f5bfc45f-70ea-402d-bd1c-71ccc36d9f22.jpg",
-   "lang": "",
-   "cat": 13,
-   "author": "FSFE Main Channel",
+   "url": "https://peertube.kx.studio/videos/watch/f1d793d9-870f-409e-bee8-bb642feede76",
+   "date": "2026-11-29T16:15:31.545Z",
+   "title": "unfa - TAPES",
+   "server": "peertube.kx.studio",
+   "duration": 193,
+   "image": "https://peertube.kx.studio/static/thumbnails/40048590-cea4-4d66-961c-e27cc28685ac.jpg",
+   "lang": "fi",
+   "cat": 1,
+   "author": "unfa",
    "cid": 3,
-   "uuid": "edc98780-4ff0-4cb6-bf9f-75b72f24cae0"
+   "uuid": "f1d793d9-870f-409e-bee8-bb642feede76"
   },
   {
-   "url": "https://video.davduf.net/videos/watch/cc63ddf4-75e6-4451-b3f7-e739218e0ae0",
-   "date": "2026-12-21T15:59:02.360Z",
-   "title": "Datacenter ? Porcherie ! Loran, ex-Bérurier Noir, et Bruno, d'Ozans dire non, chez Julien Le Guet",
-   "server": "video.davduf.net",
-   "duration": 5899,
-   "image": "https://video.davduf.net/lazy-static/thumbnails/8a514485-850a-425f-80d1-5571ec15dac8.jpg",
-   "lang": "fr",
-   "cat": 11,
-   "author": "Au Poste",
-   "cid": 2,
-   "uuid": "cc63ddf4-75e6-4451-b3f7-e739218e0ae0",
+   "url": "https://kino.kompot.si/videos/watch/f07c0b26-30c2-4b76-bc36-80b4232eb34d",
+   "date": "2026-12-16T13:04:26.895Z",
+   "title": "Razpoke bližine: fuga / plamen / krč, KŠ, 27. 11. 2026, act II",
+   "server": "kino.kompot.si",
+   "duration": 1088,
+   "image": "https://kino.kompot.si/lazy-static/thumbnails/6ca9e686-9f37-427f-9d07-3f7b689b0553.jpg",
+   "lang": "sl",
+   "cat": 4,
+   "author": "Main nechaev channel",
+   "cid": 2464,
+   "uuid": "f07c0b26-30c2-4b76-bc36-80b4232eb34d"
+  },
+  {
+   "url": "https://video.thepolarbear.co.uk/videos/watch/060115e7-dba7-40de-a1da-d48f57221669",
+   "date": "2026-12-18T00:10:59.090Z",
+   "title": "Ours top games of 2026",
+   "server": "video.thepolarbear.co.uk",
+   "duration": 8676,
+   "image": "https://video.thepolarbear.co.uk/lazy-static/thumbnails/2078cd3f-b4da-43fe-a0bc-6b9a013852cd.jpg",
+   "lang": "en",
+   "cat": 7,
+   "author": "Freebooters",
+   "cid": 6097,
+   "uuid": "060115e7-dba7-40de-a1da-d48f57221669"
+  },
+  {
+   "url": "https://garr.tv/videos/watch/3894b96e-a32d-4fd9-854d-4bbf42e101e5",
+   "date": "2026-12-10T15:21:17.585Z",
+   "title": "Chi decide sui dati? Regole, incentivi e autonomia nella scienza collaborativa - 10 dicembre 2026",
+   "server": "garr.tv",
+   "duration": 3677,
+   "image": "https://garr.tv/lazy-static/thumbnails/21d000b6-e93b-4f2f-9542-1b4a48b15281.jpg",
+   "lang": "it",
+   "cat": 38,
+   "author": "LearningGARR",
+   "cid": 8,
+   "uuid": "3894b96e-a32d-4fd9-854d-4bbf42e101e5",
    "cc": [
-    "fr"
+    "it"
    ]
   },
   {
-   "url": "https://rankett.net/videos/watch/d47b632c-a32e-45d0-b74f-1c55b4ee1a05",
-   "date": "2026-12-20T06:29:48.731Z",
-   "title": "Ann Mounsey Bartholomew: Andante pastorale",
-   "server": "rankett.net",
-   "duration": 185,
-   "image": "https://rankett.net/lazy-static/thumbnails/bfbc2fc9-5bf9-4e0b-aadc-f8ab764d27fe.jpg",
+   "url": "https://peertube.tv/videos/watch/b1e9e078-0f6f-47bb-82d5-18ddab18242f",
+   "date": "2026-12-15T03:04:19.278Z",
+   "title": "HMP Flash Plus - We Test Out HMP's Quickest Electric Maxi-Scooter",
+   "server": "peertube.tv",
+   "duration": 2655,
+   "image": "https://peertube.tv/lazy-static/thumbnails/25af73e8-cbf6-4f7e-89e7-8a1ae4522fcb.jpg",
    "lang": "en",
-   "cat": 1,
-   "author": "Organ music from various centuries",
-   "cid": 2568,
-   "uuid": "d47b632c-a32e-45d0-b74f-1c55b4ee1a05"
-  },
-  {
-   "url": "https://rankett.net/videos/watch/625bdf5f-2463-4ef3-be84-a405cd4d0a76",
-   "date": "2026-12-13T06:24:42.502Z",
-   "title": "Pietro Cattaneo: Adagio 'Maria durch ein Dornwald ging'",
-   "server": "rankett.net",
-   "duration": 197,
-   "image": "https://rankett.net/lazy-static/thumbnails/a34b4ba5-8909-479b-952f-02af0b94ee44.jpg",
-   "lang": "zxx",
-   "cat": 1,
-   "author": "Organ music from various centuries",
-   "cid": 2568,
-   "uuid": "625bdf5f-2463-4ef3-be84-a405cd4d0a76"
+   "cat": 3,
+   "author": "Transport Evolved Main",
+   "cid": 3122,
+   "uuid": "b1e9e078-0f6f-47bb-82d5-18ddab18242f",
+   "cc": [
+    "en"
+   ]
   },
   {
    "url": "https://peertube.tv/videos/watch/459e1ccb-33b6-464c-abfb-c9c7ade46cb1",
@@ -2079,20 +2020,17 @@
    ]
   },
   {
-   "url": "https://garr.tv/videos/watch/3894b96e-a32d-4fd9-854d-4bbf42e101e5",
-   "date": "2026-12-10T15:21:17.585Z",
-   "title": "Chi decide sui dati? Regole, incentivi e autonomia nella scienza collaborativa - 10 dicembre 2026",
-   "server": "garr.tv",
-   "duration": 3677,
-   "image": "https://garr.tv/lazy-static/thumbnails/21d000b6-e93b-4f2f-9542-1b4a48b15281.jpg",
-   "lang": "it",
-   "cat": 38,
-   "author": "LearningGARR",
-   "cid": 8,
-   "uuid": "3894b96e-a32d-4fd9-854d-4bbf42e101e5",
-   "cc": [
-    "it"
-   ]
+   "url": "https://veedeo.org/videos/watch/3be2931d-85bf-4f1f-804c-31e40079f05d",
+   "date": "2026-12-20T12:16:45.668Z",
+   "title": "Construir esperanza juntas - En Marsella, Francia",
+   "server": "veedeo.org",
+   "duration": 88,
+   "image": "https://veedeo.org/lazy-static/thumbnails/53b6d381-9487-468d-84c7-dabdfbfa3ba8.jpg",
+   "lang": "es",
+   "cat": 14,
+   "author": "Tu Nube Seca Mi Río",
+   "cid": 15388,
+   "uuid": "3be2931d-85bf-4f1f-804c-31e40079f05d"
   },
   {
    "url": "https://tube.sekretaerbaer.net/videos/watch/9ab224a8-eb87-4faa-89d1-ab7c5a357299",
@@ -2134,30 +2072,30 @@
    "uuid": "7eeee656-cf04-4527-9f08-f03d2d0a3d76"
   },
   {
-   "url": "https://video.thepolarbear.co.uk/videos/watch/060115e7-dba7-40de-a1da-d48f57221669",
-   "date": "2026-12-18T00:10:59.090Z",
-   "title": "Ours top games of 2026",
-   "server": "video.thepolarbear.co.uk",
-   "duration": 8676,
-   "image": "https://video.thepolarbear.co.uk/lazy-static/thumbnails/2078cd3f-b4da-43fe-a0bc-6b9a013852cd.jpg",
-   "lang": "en",
-   "cat": 7,
-   "author": "Freebooters",
-   "cid": 6097,
-   "uuid": "060115e7-dba7-40de-a1da-d48f57221669"
-  },
-  {
    "url": "https://peertube.doesstuff.social/videos/watch/5fd8517c-daf1-4c2a-bc44-08ab5a8f8a53",
    "date": "2026-12-07T23:55:45.049Z",
    "title": "Lety Does Eating the Bang Bang Shrimp & Chips From the West End Galley",
    "server": "peertube.doesstuff.social",
    "duration": 360,
-   "image": "https://peertube.doesstuff.social/lazy-static/thumbnails/21164fd8-dda2-4e35-96e8-6aee26540429.jpg",
+   "image": "",
    "lang": "en",
    "cat": 18,
    "author": "Lety Does Stuff 🔕",
    "cid": 2,
    "uuid": "5fd8517c-daf1-4c2a-bc44-08ab5a8f8a53"
+  },
+  {
+   "url": "https://video.fedi.bzh/videos/watch/1db1da4b-7db4-4120-930c-932c30fc2ea1",
+   "date": "2026-12-23T19:36:43.188Z",
+   "title": "Gavotte - Kloastr-Plourin - 2026-12-21",
+   "server": "video.fedi.bzh",
+   "duration": 157,
+   "image": "https://video.fedi.bzh/lazy-static/thumbnails/5f36da78-b540-4320-a520-61b74e1f14c2.jpg",
+   "lang": "zxx",
+   "cat": 1,
+   "author": "Hej da Ru",
+   "cid": 2,
+   "uuid": "1db1da4b-7db4-4120-930c-932c30fc2ea1"
   },
   {
    "url": "https://video.canadiancivil.com/videos/watch/6c4ed553-ba98-4743-a1ba-4ac8752fd0b4",
@@ -2190,6 +2128,19 @@
    "cc": [
     "en"
    ]
+  },
+  {
+   "url": "https://friprogramvarusyndikatet.tv/videos/watch/5d492508-0981-4a65-aae1-52ae5f38f524",
+   "date": "2026-12-24T23:00:00.000Z",
+   "title": "Eine ganz besondere Weihnachtsgeschichte: Die Rettung von Rehbekka und ihrem Sohn Robin Wood ❤️",
+   "server": "friprogramvarusyndikatet.tv",
+   "duration": 63,
+   "image": "https://friprogramvarusyndikatet.tv/lazy-static/thumbnails/ee32c2b1-ee33-49e5-9c94-71b23f8c24d7.jpg",
+   "lang": "de",
+   "cat": 16,
+   "author": "Land der Tiere",
+   "cid": 2807,
+   "uuid": "5d492508-0981-4a65-aae1-52ae5f38f524"
   },
   {
    "url": "https://peertube.eus/videos/watch/264e8529-3528-4901-84e4-be75646c6930",
@@ -2248,6 +2199,101 @@
    "author": "Furbland Channel",
    "cid": 3226,
    "uuid": "3ed27b25-5238-4305-af79-8cb7a01fc1af",
+   "cc": [
+    "en"
+   ]
+  },
+  {
+   "url": "https://lone.earth/videos/watch/20b66b46-a419-46f7-bea5-8afd3f6582d9",
+   "date": "2026-12-08T19:52:48.906Z",
+   "title": "Fruit Fly",
+   "server": "lone.earth",
+   "duration": 267,
+   "image": "https://lone.earth/lazy-static/thumbnails/4aa4c64d-9b57-415c-8373-2eef0b5d63f6.jpg",
+   "lang": "en",
+   "cat": 1,
+   "author": "Raff’s Music Channel",
+   "cid": 11572,
+   "uuid": "20b66b46-a419-46f7-bea5-8afd3f6582d9"
+  },
+  {
+   "url": "https://vhsky.cz/videos/watch/59cb2cfd-1baf-491e-8f03-56c87ebf2986",
+   "date": "2026-12-05T09:04:06.711Z",
+   "title": "Konec barevných dní - listopad 2026",
+   "server": "vhsky.cz",
+   "duration": 558,
+   "image": "",
+   "lang": "cs",
+   "cat": 14,
+   "author": "1.0 HPV",
+   "cid": 3105,
+   "uuid": "59cb2cfd-1baf-491e-8f03-56c87ebf2986",
+   "cc": [
+    "cs"
+   ]
+  },
+  {
+   "url": "https://blurt.media/videos/watch/a39c8e0a-c7be-422d-8319-39217d2a2ff9",
+   "date": "2026-12-27T15:03:48.208Z",
+   "title": "Świąteczne przesłanie Putina: „Satanistyczne elity planują noworoczną masakrę – musicie się obudzić!”",
+   "server": "blurt.media",
+   "duration": 803,
+   "image": "https://blurt.media/lazy-static/thumbnails/6f5ff51f-1356-4836-9627-bb67f955694a.jpg",
+   "lang": "pl",
+   "cat": 2,
+   "author": "Kimbook",
+   "cid": 1517,
+   "uuid": "a39c8e0a-c7be-422d-8319-39217d2a2ff9",
+   "cc": [
+    "ar",
+    "ca",
+    "cs",
+    "da",
+    "de",
+    "el",
+    "en",
+    "eo",
+    "es",
+    "eu",
+    "fa",
+    "fi",
+    "fr",
+    "gl",
+    "hu",
+    "it",
+    "ja",
+    "ko",
+    "nb",
+    "nl",
+    "pl",
+    "pt-BR",
+    "pt-PT",
+    "ro",
+    "ru",
+    "sk",
+    "sl",
+    "sq",
+    "sv",
+    "th",
+    "tr",
+    "uk",
+    "vi",
+    "zh-Hans",
+    "zh-Hant"
+   ]
+  },
+  {
+   "url": "https://blurt.media/videos/watch/226007b7-0552-4c8a-9769-56df3598b624",
+   "date": "2026-12-25T22:47:09.257Z",
+   "title": "Brandon O Bailey - The Art of Harmonica Looping (Live Set)",
+   "server": "blurt.media",
+   "duration": 136,
+   "image": "https://blurt.media/lazy-static/thumbnails/2ed01b09-63ed-4f1b-a9a5-6c5218d80d44.jpg",
+   "lang": "ro",
+   "cat": 1,
+   "author": "Brave-Smoke Plays",
+   "cid": 54,
+   "uuid": "226007b7-0552-4c8a-9769-56df3598b624",
    "cc": [
     "en"
    ]
@@ -2353,56 +2399,6 @@
    ]
   },
   {
-   "url": "https://blurt.media/videos/watch/746213e4-9532-48b1-a2e1-c95a79eb4ce8",
-   "date": "2026-12-23T17:06:33.207Z",
-   "title": "Wheels Up Wednesday - Angels Crest Motorcycle Tai Chi with the ACH Crew   🏍️  🐍",
-   "server": "blurt.media",
-   "duration": 118,
-   "image": "https://blurt.media/lazy-static/thumbnails/54b799a3-78f7-4fdd-bd3a-b02c97bfc1d5.jpg",
-   "lang": "en",
-   "cat": 5,
-   "author": "Garro",
-   "cid": 40,
-   "uuid": "746213e4-9532-48b1-a2e1-c95a79eb4ce8",
-   "cc": [
-    "ar",
-    "ca",
-    "cs",
-    "da",
-    "de",
-    "el",
-    "en",
-    "eo",
-    "es",
-    "eu",
-    "fa",
-    "fi",
-    "fr",
-    "gl",
-    "hu",
-    "it",
-    "ja",
-    "ko",
-    "nb",
-    "nl",
-    "pl",
-    "pt-BR",
-    "pt-PT",
-    "ro",
-    "ru",
-    "sk",
-    "sl",
-    "sq",
-    "sv",
-    "th",
-    "tr",
-    "uk",
-    "vi",
-    "zh-Hans",
-    "zh-Hant"
-   ]
-  },
-  {
    "url": "https://blurt.media/videos/watch/12f99fd0-7fc4-41ef-9ad8-ede6ace7a255",
    "date": "2026-12-22T16:40:51.313Z",
    "title": "You Won’t Believe This Is in Bangalore _ Bangalore Palace in 4K 1080P",
@@ -2414,54 +2410,6 @@
    "author": "rawfootage",
    "cid": 1520,
    "uuid": "12f99fd0-7fc4-41ef-9ad8-ede6ace7a255",
-   "cc": [
-    "en"
-   ]
-  },
-  {
-   "url": "https://blurt.media/videos/watch/8610277f-3678-4c79-b9a2-0fe5b05fc2c4",
-   "date": "2026-12-21T16:58:45.071Z",
-   "title": "Bengaluru Traffic in Stunning 4K  🚍🔥 _ Bangalore Streets #shorts 1080P",
-   "server": "blurt.media",
-   "duration": 691,
-   "image": "https://blurt.media/lazy-static/thumbnails/9a2d90fe-2cb4-4b63-9fa7-26003589e84b.jpg",
-   "lang": "",
-   "cat": 6,
-   "author": "rawfootage",
-   "cid": 1520,
-   "uuid": "8610277f-3678-4c79-b9a2-0fe5b05fc2c4",
-   "cc": [
-    "en"
-   ]
-  },
-  {
-   "url": "https://vhsky.cz/videos/watch/59cb2cfd-1baf-491e-8f03-56c87ebf2986",
-   "date": "2026-12-05T09:04:06.711Z",
-   "title": "Konec barevných dní - listopad 2026",
-   "server": "vhsky.cz",
-   "duration": 558,
-   "image": "",
-   "lang": "cs",
-   "cat": 14,
-   "author": "1.0 HPV",
-   "cid": 3105,
-   "uuid": "59cb2cfd-1baf-491e-8f03-56c87ebf2986",
-   "cc": [
-    "cs"
-   ]
-  },
-  {
-   "url": "https://blurt.media/videos/watch/7218dede-e918-4c05-9db5-7d4e0a57b38b",
-   "date": "2026-12-24T17:58:45.500Z",
-   "title": "🎄❄️Merry Christmas 🎄❄️☃️🎅🤙🏼 Glendora Ridge Road 🐍 Motorcycle Tai Chi with the Azusa Crew   🏍️",
-   "server": "blurt.media",
-   "duration": 122,
-   "image": "https://blurt.media/lazy-static/thumbnails/8dbb111b-c8de-475f-b6a9-fc0292659c23.jpg",
-   "lang": "en",
-   "cat": 5,
-   "author": "Garro",
-   "cid": 40,
-   "uuid": "7218dede-e918-4c05-9db5-7d4e0a57b38b",
    "cc": [
     "en"
    ]
@@ -2517,17 +2465,49 @@
    ]
   },
   {
-   "url": "https://blurt.media/videos/watch/10b76d53-641c-409c-9049-b25e275d36f8",
-   "date": "2026-12-12T02:49:42.962Z",
-   "title": "Zabrałam Teslę, Einsteina i Hitlera na godzinę do przyszłości, żeby zobaczyli, do czego doprowadziły ich działania",
+   "url": "https://blurt.media/videos/watch/7218dede-e918-4c05-9db5-7d4e0a57b38b",
+   "date": "2026-12-24T17:58:45.500Z",
+   "title": "🎄❄️Merry Christmas 🎄❄️☃️🎅🤙🏼 Glendora Ridge Road 🐍 Motorcycle Tai Chi with the Azusa Crew   🏍️",
    "server": "blurt.media",
-   "duration": 668,
-   "image": "https://blurt.media/lazy-static/thumbnails/e0ab11c9-66b4-45c8-a3e7-57f73fc544ea.png",
-   "lang": "pl",
-   "cat": 2,
-   "author": "Kimbook",
-   "cid": 1517,
-   "uuid": "10b76d53-641c-409c-9049-b25e275d36f8",
+   "duration": 122,
+   "image": "https://blurt.media/lazy-static/thumbnails/8dbb111b-c8de-475f-b6a9-fc0292659c23.jpg",
+   "lang": "en",
+   "cat": 5,
+   "author": "Garro",
+   "cid": 40,
+   "uuid": "7218dede-e918-4c05-9db5-7d4e0a57b38b",
+   "cc": [
+    "en"
+   ]
+  },
+  {
+   "url": "https://blurt.media/videos/watch/4b32a672-93b9-4e90-93fc-cc9908bea650",
+   "date": "2026-12-24T14:30:45.253Z",
+   "title": "Walking Through Bangalore in 4K _ Real Streets, Traffic & City Life 1080P",
+   "server": "blurt.media",
+   "duration": 304,
+   "image": "https://blurt.media/lazy-static/thumbnails/58d76757-e79f-4e0e-b831-dcd1c8e61812.jpg",
+   "lang": "",
+   "cat": 6,
+   "author": "rawfootage",
+   "cid": 1520,
+   "uuid": "4b32a672-93b9-4e90-93fc-cc9908bea650",
+   "cc": [
+    "en"
+   ]
+  },
+  {
+   "url": "https://blurt.media/videos/watch/746213e4-9532-48b1-a2e1-c95a79eb4ce8",
+   "date": "2026-12-23T17:06:33.207Z",
+   "title": "Wheels Up Wednesday - Angels Crest Motorcycle Tai Chi with the ACH Crew   🏍️  🐍",
+   "server": "blurt.media",
+   "duration": 118,
+   "image": "https://blurt.media/lazy-static/thumbnails/54b799a3-78f7-4fdd-bd3a-b02c97bfc1d5.jpg",
+   "lang": "en",
+   "cat": 5,
+   "author": "Garro",
+   "cid": 40,
+   "uuid": "746213e4-9532-48b1-a2e1-c95a79eb4ce8",
    "cc": [
     "ar",
     "ca",
@@ -2617,6 +2597,19 @@
    ]
   },
   {
+   "url": "https://clip.place/videos/watch/59494a5e-b5c5-4dca-a205-4361de1b37b2",
+   "date": "2026-12-08T10:10:54.501Z",
+   "title": "Friendica: A First Look Around",
+   "server": "clip.place",
+   "duration": 684,
+   "image": "",
+   "lang": "en",
+   "cat": 12,
+   "author": "Friendica",
+   "cid": 24678,
+   "uuid": "59494a5e-b5c5-4dca-a205-4361de1b37b2"
+  },
+  {
    "url": "https://video.franzgraf.de/videos/watch/8dd4e820-a794-45cd-bc9a-58955e00eaf5",
    "date": "2026-12-23T18:12:19.355Z",
    "title": "Brünnsteinumrundung",
@@ -2628,19 +2621,6 @@
    "author": "Adventures",
    "cid": 5,
    "uuid": "8dd4e820-a794-45cd-bc9a-58955e00eaf5"
-  },
-  {
-   "url": "https://meyon.com.ye/videos/watch/5edf1292-f9e2-4c68-8e44-4759b98fce87",
-   "date": "2026-12-17T14:17:00.492Z",
-   "title": "تعز العز🫡برنامج الحاصل 🔹 الموسم الثامن 8️⃣ الحلقة الثالثة عشرة 1️⃣3️⃣",
-   "server": "meyon.com.ye",
-   "duration": 2511,
-   "image": "https://meyon.com.ye/lazy-static/thumbnails/8ac2464c-994c-417d-a854-60d44b61adc8.jpg",
-   "lang": "ar",
-   "cat": 27,
-   "author": "برنامج الحاصل - Alhasil",
-   "cid": 4681,
-   "uuid": "5edf1292-f9e2-4c68-8e44-4759b98fce87"
   },
   {
    "url": "https://peertube.heise.de/videos/watch/b20b3e0f-5132-4e6b-8559-d32679d5f530",
@@ -2701,6 +2681,19 @@
    ]
   },
   {
+   "url": "https://fediverse.tv/videos/watch/96248d2e-db52-4741-82a5-e46effe03b5f",
+   "date": "2026-12-21T15:25:38.714Z",
+   "title": "Migración de linuxmint 22.3 a la versión 27 Adrien",
+   "server": "fediverse.tv",
+   "duration": 2488,
+   "image": "https://fediverse.tv/lazy-static/thumbnails/f37ffd3b-a44b-451b-9246-981a6b970559.jpg",
+   "lang": "es",
+   "cat": 12,
+   "author": "Gnuxero el canal de Rikylinux",
+   "cid": 45,
+   "uuid": "96248d2e-db52-4741-82a5-e46effe03b5f"
+  },
+  {
    "url": "https://pony.tube/videos/watch/5fd19333-eeef-4cd4-8f59-849354afa372",
    "date": "2026-12-25T00:00:15.339Z",
    "title": "Initial D 5th Stage OP but ponified",
@@ -2743,19 +2736,6 @@
    "uuid": "206df794-6bf0-483e-8ea8-b6f8d1f14cbf"
   },
   {
-   "url": "https://tube.undernet.uy/videos/watch/36294c1c-c5a6-4c5e-ac6e-cd820ad294e0",
-   "date": "2026-12-01T11:46:57.446Z",
-   "title": "Documental Cybercirujas Zona Oeste",
-   "server": "tube.undernet.uy",
-   "duration": 1050,
-   "image": "https://tube.undernet.uy/lazy-static/thumbnails/5d00dd64-4aa8-47f7-be24-a11339562061.jpg",
-   "lang": "es",
-   "cat": 14,
-   "author": "cybercirujas",
-   "cid": 11334,
-   "uuid": "36294c1c-c5a6-4c5e-ac6e-cd820ad294e0"
-  },
-  {
    "url": "https://lokalmedial.de/videos/watch/217b4a10-ec33-4970-b513-8de761a49b34",
    "date": "2026-12-10T03:14:26.000Z",
    "title": "antifascist noise dessau/magdeburg",
@@ -2772,20 +2752,33 @@
    ]
   },
   {
-   "url": "https://peertube.watch/videos/watch/2fff8d66-c3db-42af-adc2-c8aa3f0c15fd",
-   "date": "2026-11-27T14:24:41.021Z",
-   "title": "Un Romance Perfecto (A Perfect Romance) | Woman Walks Ahead (2017). Analysis with English Subtitles.",
+   "url": "https://peertube.watch/videos/watch/c27571ce-b83a-41ed-9e7d-44ba88a2b39a",
+   "date": "2026-12-13T16:31:57.449Z",
+   "title": "Operation Mincemeat: Original Cast Final Show 2026",
    "server": "peertube.watch",
-   "duration": 2056,
-   "image": "https://peertube.watch/lazy-static/thumbnails/bb711025-ba35-4664-9022-a697624f0afc.jpg",
-   "lang": "es",
+   "duration": 9379,
+   "image": "",
+   "lang": "en",
    "cat": 2,
-   "author": "Clara Rodriguez Valero",
-   "cid": 7874,
-   "uuid": "2fff8d66-c3db-42af-adc2-c8aa3f0c15fd",
+   "author": "Mincemeat Fan",
+   "cid": 8687,
+   "uuid": "c27571ce-b83a-41ed-9e7d-44ba88a2b39a",
    "cc": [
-    "es"
+    "en"
    ]
+  },
+  {
+   "url": "https://tube.move-it-online.net/videos/watch/3aa4c045-f51a-4224-8dd1-4c129d50efbf",
+   "date": "2026-12-27T20:40:53.382Z",
+   "title": "Night Ride",
+   "server": "tube.move-it-online.net",
+   "duration": 83,
+   "image": "https://tube.move-it-online.net/lazy-static/thumbnails/1d511897-ff22-4b7a-9f09-b2aafd7134e0.jpg",
+   "lang": "zxx",
+   "cat": 3,
+   "author": "move IT Planet",
+   "cid": 2,
+   "uuid": "3aa4c045-f51a-4224-8dd1-4c129d50efbf"
   },
   {
    "url": "https://tube.move-it-online.net/videos/watch/282edf4a-48b3-44f5-967d-8aafe98971d8",
@@ -2801,85 +2794,17 @@
    "uuid": "282edf4a-48b3-44f5-967d-8aafe98971d8"
   },
   {
-   "url": "https://aitv.hulo.site/videos/watch/1ae83b57-13ca-479d-896d-5323723a91ef",
-   "date": "2026-12-18T19:11:04.103Z",
-   "title": "ELA FOI TRAÍDA PELO MARIDO, MAS DESCOBRIU UM SEGREDO QUE PODE DESTRUIR TUDO! 😱",
-   "server": "aitv.hulo.site",
-   "duration": 309,
-   "image": "https://aitv.hulo.site/lazy-static/thumbnails/bdd9e8b0-7185-4918-b0cd-226db5d261c9.jpg",
-   "lang": "pt",
+   "url": "https://peertube.org/videos/watch/e4cb8474-0887-47a8-a504-c1c0b5fb5398",
+   "date": "2026-12-16T14:20:36.537Z",
+   "title": "Short film - The Spark",
+   "server": "peertube.org",
+   "duration": 705,
+   "image": "",
+   "lang": "en",
    "cat": 2,
-   "author": "DORAMA SÉRIES E FILMES",
-   "cid": 6319,
-   "uuid": "1ae83b57-13ca-479d-896d-5323723a91ef"
-  },
-  {
-   "url": "https://aitv.hulo.site/videos/watch/92f32e59-2c5e-47be-b191-a59d7316e613",
-   "date": "2026-12-18T12:16:07.154Z",
-   "title": "Paulo e Pedro: Fé e Coragem | Filme Bíblico Completo Dublado em Português",
-   "server": "aitv.hulo.site",
-   "duration": 11825,
-   "image": "",
-   "lang": "pt",
-   "cat": 2,
-   "author": "Universo do Cinema",
-   "cid": 3795,
-   "uuid": "92f32e59-2c5e-47be-b191-a59d7316e613"
-  },
-  {
-   "url": "https://aitv.hulo.site/videos/watch/94fb8987-af38-4474-93a0-9b0bf4951613",
-   "date": "2026-12-24T06:32:02.554Z",
-   "title": "Seu Gato é Esperto ou Preguiçoso  Faça o Teste",
-   "server": "aitv.hulo.site",
-   "duration": 396,
-   "image": "https://aitv.hulo.site/lazy-static/thumbnails/e30982cd-3194-43bd-b6eb-a926841bc58a.jpg",
-   "lang": "pt",
-   "cat": 16,
-   "author": "Meu Pet Revela",
-   "cid": 4951,
-   "uuid": "94fb8987-af38-4474-93a0-9b0bf4951613"
-  },
-  {
-   "url": "https://aitv.hulo.site/videos/watch/dd487028-c3ab-48c2-8e6b-72ec7ba6fa84",
-   "date": "2026-12-20T23:54:29.986Z",
-   "title": "As Aventuras de Plico | Onde Tudo Começou + O Peixinho Preso | Duas Aventuras Encantadoras",
-   "server": "aitv.hulo.site",
-   "duration": 607,
-   "image": "",
-   "lang": "pt",
-   "cat": 16,
-   "author": "O Gênio das Minhas Emoções TV",
-   "cid": 1090,
-   "uuid": "dd487028-c3ab-48c2-8e6b-72ec7ba6fa84"
-  },
-  {
-   "url": "https://aitv.hulo.site/videos/watch/f09cb713-ba6a-4919-842f-21037b20b831",
-   "date": "2026-12-18T04:22:38.088Z",
-   "title": "De Natal a Gargalheiras em uma fz25 uma Jornada Incrível!",
-   "server": "aitv.hulo.site",
-   "duration": 1240,
-   "image": "",
-   "lang": "pt",
-   "cat": 6,
-   "author": "Passaportenordestino",
-   "cid": 4816,
-   "uuid": "f09cb713-ba6a-4919-842f-21037b20b831"
-  },
-  {
-   "url": "https://aitv.hulo.site/videos/watch/01939dda-b350-47c9-b295-aa5071331810",
-   "date": "2026-12-15T22:19:12.812Z",
-   "title": "Musical de Natal INFANTIL | O Melhor Presente | Deles é o Reino",
-   "server": "aitv.hulo.site",
-   "duration": 976,
-   "image": "https://aitv.hulo.site/lazy-static/thumbnails/059f339c-c2b1-4a3d-a2fd-40065f724b43.jpg",
-   "lang": "pt",
-   "cat": 17,
-   "author": "Deles é o Reino",
-   "cid": 1733,
-   "uuid": "01939dda-b350-47c9-b295-aa5071331810",
-   "cc": [
-    "pt"
-   ]
+   "author": "Movies",
+   "cid": 9722,
+   "uuid": "e4cb8474-0887-47a8-a504-c1c0b5fb5398"
   },
   {
    "url": "https://peertube.org/videos/watch/fde66b85-038d-492d-88f0-f0cd770c3e75",
@@ -2896,6 +2821,74 @@
    "cc": [
     "en"
    ]
+  },
+  {
+   "url": "https://aitv.hulo.site/videos/watch/dd487028-c3ab-48c2-8e6b-72ec7ba6fa84",
+   "date": "2026-12-20T23:54:29.986Z",
+   "title": "As Aventuras de Plico | Onde Tudo Começou + O Peixinho Preso | Duas Aventuras Encantadoras",
+   "server": "aitv.hulo.site",
+   "duration": 607,
+   "image": "https://aitv.hulo.site/lazy-static/thumbnails/7dd76232-e800-4825-9980-e3817d68c112.png",
+   "lang": "pt",
+   "cat": 16,
+   "author": "O Gênio das Minhas Emoções TV",
+   "cid": 1090,
+   "uuid": "dd487028-c3ab-48c2-8e6b-72ec7ba6fa84"
+  },
+  {
+   "url": "https://aitv.hulo.site/videos/watch/1ae83b57-13ca-479d-896d-5323723a91ef",
+   "date": "2026-12-18T19:11:04.103Z",
+   "title": "ELA FOI TRAÍDA PELO MARIDO, MAS DESCOBRIU UM SEGREDO QUE PODE DESTRUIR TUDO! 😱",
+   "server": "aitv.hulo.site",
+   "duration": 309,
+   "image": "https://aitv.hulo.site/lazy-static/thumbnails/bdd9e8b0-7185-4918-b0cd-226db5d261c9.jpg",
+   "lang": "pt",
+   "cat": 2,
+   "author": "DORAMA SÉRIES E FILMES",
+   "cid": 6319,
+   "uuid": "1ae83b57-13ca-479d-896d-5323723a91ef"
+  },
+  {
+   "url": "https://aitv.hulo.site/videos/watch/f09cb713-ba6a-4919-842f-21037b20b831",
+   "date": "2026-12-18T04:22:38.088Z",
+   "title": "De Natal a Gargalheiras em uma fz25 uma Jornada Incrível!",
+   "server": "aitv.hulo.site",
+   "duration": 1240,
+   "image": "https://aitv.hulo.site/lazy-static/thumbnails/d20f2fba-b172-4736-a4b4-e066a99ed012.jpg",
+   "lang": "pt",
+   "cat": 6,
+   "author": "Passaportenordestino",
+   "cid": 4816,
+   "uuid": "f09cb713-ba6a-4919-842f-21037b20b831"
+  },
+  {
+   "url": "https://aitv.hulo.site/videos/watch/e0a1256c-7bfd-4912-8f35-1bf6656a4954",
+   "date": "2026-12-17T14:53:16.182Z",
+   "title": "aviso de deus para o brasil",
+   "server": "aitv.hulo.site",
+   "duration": 985,
+   "image": "https://aitv.hulo.site/lazy-static/thumbnails/0b76b803-1147-4721-ab73-0bc2442bda0c.jpg",
+   "lang": "pt",
+   "cat": 16,
+   "author": "Vejemprestimosefinanciamento",
+   "cid": 5180,
+   "uuid": "e0a1256c-7bfd-4912-8f35-1bf6656a4954"
+  },
+  {
+   "url": "https://aitv.hulo.site/videos/watch/01939dda-b350-47c9-b295-aa5071331810",
+   "date": "2026-12-15T22:19:12.812Z",
+   "title": "Musical de Natal INFANTIL | O Melhor Presente | Deles é o Reino",
+   "server": "aitv.hulo.site",
+   "duration": 976,
+   "image": "https://aitv.hulo.site/lazy-static/thumbnails/059f339c-c2b1-4a3d-a2fd-40065f724b43.jpg",
+   "lang": "pt",
+   "cat": 17,
+   "author": "Deles é o Reino",
+   "cid": 1733,
+   "uuid": "01939dda-b350-47c9-b295-aa5071331810",
+   "cc": [
+    "pt"
+   ]
   }
  ],
  "languages": {
@@ -2903,37 +2896,37 @@
   "fi": 1,
   "de": 60,
   "fr": 60,
-  "nl": 24,
-  "eu": 15,
+  "eu": 14,
   "el": 5,
-  "ar": 15,
-  "it": 36,
+  "it": 37,
   "pl": 9,
   "pt": 60,
-  "es": 32,
-  "ro": 5,
-  "cs": 5,
+  "tr": 6,
+  "es": 47,
+  "nl": 29,
+  "ro": 8,
+  "cs": 6,
   "zh": 4,
   "da": 2,
-  "ru": 11,
+  "ru": 10,
   "sv": 2,
   "eo": 3,
   "sl": 1,
   "fa": 1,
+  "ar": 4,
+  "hy": 1,
   "ko": 1,
   "ja": 1,
   "sk": 1,
   "lt": 2,
-  "tr": 4,
+  "ca": 1,
   "uk": 1,
-  "hy": 1,
   "tok": 17,
   "mi": 1,
   "fsl": 1,
-  "ca": 2,
   "vi": 1,
   "no": 3,
-  "nn": 2,
+  "nn": 3,
   "oc": 2,
   "yi": 3,
   "sn": 1,
@@ -2942,27 +2935,27 @@
   "id": 1,
   "bn": 1
  },
- "instances": 1571,
+ "instances": 1605,
  "errors": [
+  "tube.fede.re: 502 https://tube.fede.re/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
   "peertube.ichigo.everydayimshuflin.com: fetch failed",
   "peertube2.cpy.re: The operation was aborted due to timeout",
-  "framatube.org: The operation was aborted due to timeout",
-  "skeptikon.fr: The operation was aborted due to timeout",
+  "peertube.pcservice46.fr: The operation was aborted due to timeout",
+  "film.k-prod.fr: fetch failed",
   "toobnix.org: The operation was aborted due to timeout",
-  "tube.hoga.fr: The operation was aborted due to timeout",
   "videos.cloudron.io: 502 https://videos.cloudron.io/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
   "peertube.luckow.org: fetch failed",
-  "peertube.luga.at: The operation was aborted due to timeout",
+  "tube.aquilenet.fr: The operation was aborted due to timeout",
   "spectra.video: The operation was aborted due to timeout",
-  "twctube.twc-zone.eu: fetch failed",
+  "tube.pilgerweg-21.de: fetch failed",
   "video.anartist.org: The operation was aborted due to timeout",
-  "tube.nogafa.org: The operation was aborted due to timeout",
+  "twctube.twc-zone.eu: fetch failed",
+  "videos.fsci.in: The operation was aborted due to timeout",
+  "phijkchu.com: The operation was aborted due to timeout",
   "video.ut0pia.org: The operation was aborted due to timeout",
-  "veedeo.org: 502 https://veedeo.org/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
+  "rankett.net: The operation was aborted due to timeout",
+  "videos.jacksonchen666.com: The operation was aborted due to timeout",
   "syrteplay.obspm.fr: The operation was aborted due to timeout",
-  "tv.arns.lt: 404 https://tv.arns.lt/api/v1/videos?count=100&sort=-trending&isLocal=true&nsfw=false",
-  "tube.croustifed.net: fetch failed",
-  "mytube.cooltux.net: fetch failed",
-  "play.dfri.se: fetch failed"
+  "video.lono.space: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
  ]
 }
