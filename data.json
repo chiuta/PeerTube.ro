@@ -92,9 +92,13 @@
   [
    "radioul",
    1
+  ],
+  [
+   "ai",
+   1
   ]
  ],
- "generatedAt": "2026-12-28T22:28:58.742Z",
+ "generatedAt": "2026-12-29T07:08:09.614Z",
  "lang": "ro",
  "popularDays": 365,
  "instances": [
@@ -104,7 +108,7 @@
    "software": "PeerTube",
    "version": "9.0.1",
    "signup": "approval",
-   "roVideos": 26,
+   "roVideos": 21,
    "up": true,
    "url": "https://makertube.net/"
   },
@@ -114,19 +118,19 @@
    "software": "PeerTube",
    "version": "9.0.1",
    "signup": "closed",
-   "roVideos": 17,
+   "roVideos": 16,
    "up": true,
    "url": "https://utube.ro/"
   },
   {
-   "host": "tubedu.org",
-   "name": "TubEdu",
+   "host": "tube.flokinet.is",
+   "name": "FlokiTube",
    "software": "PeerTube",
    "version": "9.0.1",
-   "signup": "approval",
-   "roVideos": 9,
+   "signup": "closed",
+   "roVideos": 15,
    "up": true,
-   "url": "https://tubedu.org/"
+   "url": "https://tube.flokinet.is/"
   },
   {
    "host": "videos.trom.tf",
@@ -150,6 +154,62 @@
   }
  ],
  "newest": [
+  {
+   "id": "90f8bb60-2a5a-4a70-9fab-0c74636a258f",
+   "title": "Digital Services Act, part 4",
+   "url": "https://tube.flokinet.is/videos/watch/90f8bb60-2a5a-4a70-9fab-0c74636a258f",
+   "thumb": "https://sepiasearch.org/images-proxy/Noieium6a18FRQ7vEQ-VBg/dHViZS5mbG9raW5ldC5pcw/aHR0cHM6Ly90dWJlLmZsb2tpbmV0LmlzL2xhenktc3RhdGljL3RodW1ibmFpbHMvNTM3MTVjMWMtZDZkYy00ZWVmLTllY2UtZmM3MzJjYTNlZmZiLmpwZw",
+   "licence": "Attribution - Share Alike",
+   "duration": 83,
+   "views": 1,
+   "likes": 0,
+   "publishedAt": "2026-12-07T12:07:25.409Z",
+   "tags": [],
+   "channel": "drepturi_digitale",
+   "host": "tube.flokinet.is"
+  },
+  {
+   "id": "62b39e19-da89-4f08-9dc3-430d77575055",
+   "title": "Care-i faza cu AI-ul? O discuție despre mituri, riscuri reale și imaginare | ApTI | Podcast",
+   "url": "https://tube.flokinet.is/videos/watch/62b39e19-da89-4f08-9dc3-430d77575055",
+   "thumb": "https://sepiasearch.org/images-proxy/iMOCWm0XkyW9DPtshTDhaA/dHViZS5mbG9raW5ldC5pcw/aHR0cHM6Ly90dWJlLmZsb2tpbmV0LmlzL2xhenktc3RhdGljL3RodW1ibmFpbHMvNTljYWY5ZTEtYTJiZC00NzRhLTkxYzgtMmMyZTU4NTU0ZmE2LmpwZw",
+   "licence": "Attribution - Share Alike",
+   "duration": 3916,
+   "views": 1,
+   "likes": 1,
+   "publishedAt": "2026-12-04T12:21:32.830Z",
+   "tags": [],
+   "channel": "drepturi_digitale",
+   "host": "tube.flokinet.is"
+  },
+  {
+   "id": "a6bf413a-8b0d-4154-bdcf-01c99a370edf",
+   "title": "Digital Services Act, part 3",
+   "url": "https://tube.flokinet.is/videos/watch/a6bf413a-8b0d-4154-bdcf-01c99a370edf",
+   "thumb": "https://sepiasearch.org/images-proxy/2H5rCQ2BCWO8Dd73GgRYEA/dHViZS5mbG9raW5ldC5pcw/aHR0cHM6Ly90dWJlLmZsb2tpbmV0LmlzL2xhenktc3RhdGljL3RodW1ibmFpbHMvMjQ4NTI4NjYtZGIwZC00NmYyLThiNTMtYTkzODhjYWI0MTE4LmpwZw",
+   "licence": "Attribution - Share Alike",
+   "duration": 157,
+   "views": 1,
+   "likes": 1,
+   "publishedAt": "2026-12-02T10:45:22.837Z",
+   "tags": [],
+   "channel": "drepturi_digitale",
+   "host": "tube.flokinet.is"
+  },
+  {
+   "id": "42aecf94-96de-4e55-95e4-ac249b3800d4",
+   "title": "Digital Services Act, part 2",
+   "url": "https://tube.flokinet.is/videos/watch/42aecf94-96de-4e55-95e4-ac249b3800d4",
+   "thumb": "https://sepiasearch.org/images-proxy/fyUulVwxX2ImyHtvKiL6eA/dHViZS5mbG9raW5ldC5pcw/aHR0cHM6Ly90dWJlLmZsb2tpbmV0LmlzL2xhenktc3RhdGljL3RodW1ibmFpbHMvM2JkMmQ0NGEtN2Q3MC00NTk0LWE4NjAtNmYxNzJlNjljN2U4LmpwZw",
+   "licence": "",
+   "duration": 95,
+   "views": 1,
+   "likes": 1,
+   "publishedAt": "2026-11-24T09:46:02.871Z",
+   "tags": [],
+   "channel": "drepturi_digitale",
+   "host": "tube.flokinet.is"
+  },
   {
    "id": "5b367a30-0fa9-4b61-a670-a8419326276c",
    "title": "Voyager - Mesagerii spre stele 2D",
@@ -327,62 +387,6 @@
    "host": "makertube.net"
   },
   {
-   "id": "19e69a6a-63dc-459c-af85-4579bd640461",
-   "title": "Art For Autism - Virtual Stories Library - interviu cu Nicoleta Cramaruc",
-   "url": "https://tubedu.org/videos/watch/19e69a6a-63dc-459c-af85-4579bd640461",
-   "thumb": "https://sepiasearch.org/images-proxy/E028S6UlW8kiFYryZ_Q1dw/dHViZWR1Lm9yZw/aHR0cHM6Ly90dWJlZHUub3JnL2xhenktc3RhdGljL3RodW1ibmFpbHMvYTNkMzAxZDQtNzRhYi00ZGU4LWFkODEtMDY1YmFmMmE3ODBiLmpwZw",
-   "licence": "Attribution - Non Commercial - Share Alike",
-   "duration": 152,
-   "views": 4,
-   "likes": 0,
-   "publishedAt": "2025-09-20T15:21:03.738Z",
-   "tags": [],
-   "channel": "Polo Europeo della Conoscenza",
-   "host": "tubedu.org"
-  },
-  {
-   "id": "accd4d5f-71b6-401c-9586-44e4e230c09d",
-   "title": "Art For Autism - Virtual Stories Library - interviu cu Mihaela Grasu",
-   "url": "https://tubedu.org/videos/watch/accd4d5f-71b6-401c-9586-44e4e230c09d",
-   "thumb": "https://sepiasearch.org/images-proxy/F1TXnoV_KzQwRKSICJxcrQ/dHViZWR1Lm9yZw/aHR0cHM6Ly90dWJlZHUub3JnL2xhenktc3RhdGljL3RodW1ibmFpbHMvMDI3NDhmYzYtZmU0Yy00NGFlLWJmMmEtNmVlODM2NzRiNTc2LmpwZw",
-   "licence": "Attribution - Non Commercial - Share Alike",
-   "duration": 115,
-   "views": 0,
-   "likes": 0,
-   "publishedAt": "2025-09-20T15:20:22.104Z",
-   "tags": [],
-   "channel": "Polo Europeo della Conoscenza",
-   "host": "tubedu.org"
-  },
-  {
-   "id": "d78ee78e-33c1-4ef4-b816-1c37bf6dd00e",
-   "title": "Art For Autism - Virtual Stories Library - interviu cu Lavinia Aradoaie",
-   "url": "https://tubedu.org/videos/watch/d78ee78e-33c1-4ef4-b816-1c37bf6dd00e",
-   "thumb": "https://sepiasearch.org/images-proxy/ia0QajhDM9-QDalM3TmX6Q/dHViZWR1Lm9yZw/aHR0cHM6Ly90dWJlZHUub3JnL2xhenktc3RhdGljL3RodW1ibmFpbHMvMTlmOWE4OWUtYWJkMC00ZDYwLThjYmQtMWNjYjIxOTYxMjhkLmpwZw",
-   "licence": "Attribution - Non Commercial - Share Alike",
-   "duration": 177,
-   "views": 7,
-   "likes": 0,
-   "publishedAt": "2025-09-20T15:15:37.373Z",
-   "tags": [],
-   "channel": "Polo Europeo della Conoscenza",
-   "host": "tubedu.org"
-  },
-  {
-   "id": "55836b6a-89f4-4867-a414-f9edd8e68d2a",
-   "title": "Art For Autism - Virtual Stories Library - interviu cu Irina Macovei",
-   "url": "https://tubedu.org/videos/watch/55836b6a-89f4-4867-a414-f9edd8e68d2a",
-   "thumb": "https://sepiasearch.org/images-proxy/-RdqIf0u5m5oI0RpAeBiig/dHViZWR1Lm9yZw/aHR0cHM6Ly90dWJlZHUub3JnL2xhenktc3RhdGljL3RodW1ibmFpbHMvZjI1MGZlNDAtYmMxNy00NzI2LWFlZTgtMGNkNzg4OTVhOGNhLmpwZw",
-   "licence": "Attribution - Non Commercial - Share Alike",
-   "duration": 187,
-   "views": 2,
-   "likes": 0,
-   "publishedAt": "2025-09-20T15:14:26.696Z",
-   "tags": [],
-   "channel": "Polo Europeo della Conoscenza",
-   "host": "tubedu.org"
-  },
-  {
    "id": "f3cdd57b-1659-4f81-9a66-da7e9cbcf773",
    "title": "Ursii de la Rotunda - Tradiții Nemuritoare din Bucovina și Maramureș",
    "url": "https://tube.blueben.net/videos/watch/f3cdd57b-1659-4f81-9a66-da7e9cbcf773",
@@ -471,6 +475,26 @@
    "host": "makertube.net"
   },
   {
+   "id": "75a57b0b-7b9b-4eae-b191-3cf99f576f5a",
+   "title": "Clasat (2024)",
+   "url": "https://clip.place/videos/watch/75a57b0b-7b9b-4eae-b191-3cf99f576f5a",
+   "thumb": "https://sepiasearch.org/images-proxy/EEhy7kYLjrG0bYOg9b9Vgw/Y2xpcC5wbGFjZQ/aHR0cHM6Ly9jbGlwLnBsYWNlL2xhenktc3RhdGljL3RodW1ibmFpbHMvNWM1Mjg3NjAtYWVjZi00MjYwLTk1NWQtZmZiYTMyZTA1Y2E3LmpwZw",
+   "licence": "Public Domain Dedication",
+   "duration": 5508,
+   "views": 3,
+   "likes": 0,
+   "publishedAt": "2025-04-27T20:41:08.454Z",
+   "tags": [
+    "ai",
+    "clasat",
+    "film",
+    "filmul_clasat",
+    "incendiu"
+   ],
+   "channel": "clasat",
+   "host": "clip.place"
+  },
+  {
    "id": "9f3030c4-66ef-4c84-aff6-c7b31d2ad152",
    "title": "Irina Rimes - Nu Stii Tu Sa Fii Barbat (Live @ Radio ZU)",
    "url": "https://videos.trom.tf/videos/watch/9f3030c4-66ef-4c84-aff6-c7b31d2ad152",
@@ -511,23 +535,51 @@
    "tags": [],
    "channel": "Music",
    "host": "videos.trom.tf"
-  },
-  {
-   "id": "d5afcbeb-ea3a-4d0d-bdce-d2ec20e4bc9a",
-   "title": "Irina Rimes - Nu Stii Tu Sa Fii Barbat (Live @ Radio ZU)",
-   "url": "https://bark.video/videos/watch/d5afcbeb-ea3a-4d0d-bdce-d2ec20e4bc9a",
-   "thumb": "https://sepiasearch.org/images-proxy/McZvqO94oNZ8QeGYDEm-bA/YmFyay52aWRlbw/aHR0cHM6Ly9iYXJrLnZpZGVvL2xhenktc3RhdGljL3RodW1ibmFpbHMvZjBkYjk4OWMtMzhlMy00Nzk4LWE5MTctZWJkZGUxMjUwNGVlLmpwZw",
-   "licence": "",
-   "duration": 235,
-   "views": 0,
-   "likes": 0,
-   "publishedAt": "2024-11-23T19:06:06.854Z",
-   "tags": [],
-   "channel": "My Music",
-   "host": "bark.video"
   }
  ],
  "popular": [
+  {
+   "id": "84293c02-1b0c-45b7-8c79-9ce97fabdda7",
+   "title": "O introducere în drepturi digitale: ce citim, ce facem și cum ne putem implica | ApTI | Podcast",
+   "url": "https://tube.flokinet.is/videos/watch/84293c02-1b0c-45b7-8c79-9ce97fabdda7",
+   "thumb": "https://sepiasearch.org/images-proxy/wZ9iIICL-LNJYIfVuv16Ng/dHViZS5mbG9raW5ldC5pcw/aHR0cHM6Ly90dWJlLmZsb2tpbmV0LmlzL2xhenktc3RhdGljL3RodW1ibmFpbHMvMDZjYTA5MTEtY2YyYS00Y2NhLWE0NDItOWFhZDdmOTFiNmMxLmpwZw",
+   "licence": "Attribution - Share Alike",
+   "duration": 3957,
+   "views": 5,
+   "likes": 4,
+   "publishedAt": "2026-11-23T06:52:14.799Z",
+   "tags": [],
+   "channel": "drepturi_digitale",
+   "host": "tube.flokinet.is"
+  },
+  {
+   "id": "44fee531-a935-4cc4-8dbe-e9c146ed9a33",
+   "title": "Maria Angele - Who Will Remember Us When The Servers Go Dark?",
+   "url": "https://tube.flokinet.is/videos/watch/44fee531-a935-4cc4-8dbe-e9c146ed9a33",
+   "thumb": "https://sepiasearch.org/images-proxy/o6VF1gZ7wJ5vAuo_Df3ScQ/dHViZS5mbG9raW5ldC5pcw/aHR0cHM6Ly90dWJlLmZsb2tpbmV0LmlzL2xhenktc3RhdGljL3RodW1ibmFpbHMvMzA1MGQyZmEtMmRmYS00YjhmLWI3YzEtNzZhMzBiZGVjZDAyLmpwZw",
+   "licence": "",
+   "duration": 171,
+   "views": 36,
+   "likes": 1,
+   "publishedAt": "2026-08-11T08:09:41.819Z",
+   "tags": [],
+   "channel": "drepturi_digitale",
+   "host": "tube.flokinet.is"
+  },
+  {
+   "id": "8f49d27a-b8e4-40da-9b0b-fe2a29f7c607",
+   "title": "Maria Angele - I'll Miss You When I Scroll & Marafeturi Digitale #2",
+   "url": "https://tube.flokinet.is/videos/watch/8f49d27a-b8e4-40da-9b0b-fe2a29f7c607",
+   "thumb": "https://sepiasearch.org/images-proxy/vyEE_pPLXpj2bQRej441-A/dHViZS5mbG9raW5ldC5pcw/aHR0cHM6Ly90dWJlLmZsb2tpbmV0LmlzL2xhenktc3RhdGljL3RodW1ibmFpbHMvZWM3ZTNmMDItMGNhNi00NGYxLWIxYmItYTgxNDQ1NjllZWE3LmpwZw",
+   "licence": "",
+   "duration": 76,
+   "views": 7,
+   "likes": 2,
+   "publishedAt": "2026-08-19T09:25:24.314Z",
+   "tags": [],
+   "channel": "drepturi_digitale",
+   "host": "tube.flokinet.is"
+  },
   {
    "id": "615ac92f-8ff0-42a7-b1c4-69a3f08490f2",
    "title": "Ambasada pentru conexiune - S.O.S, apel la Umanitate",
